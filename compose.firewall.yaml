@@ -1,0 +1,70 @@
+services:
+  frontend:
+    networks: [web_net]
+  api:
+    networks: [web_net, db_net, cache_net, mq_net]
+  worker:
+    networks: [db_net, mq_net]
+  postgres:
+    networks: [db_net]
+  redis:
+    networks: [cache_net]
+  rabbitmq:
+    networks: [mq_net]
+
+  firewall_frontend:
+    build: ./infrastructure/firewall
+    network_mode: "service:frontend"
+    cap_add: [NET_ADMIN]
+    command: ["python", "/rules/apply.py", "frontend"]
+    depends_on:
+      frontend:
+        condition: service_healthy
+    restart: on-failure
+    healthcheck:
+      test: ["CMD", "nft", "list", "table", "inet", "sim_firewall"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  firewall_api:
+    build: ./infrastructure/firewall
+    network_mode: "service:api"
+    cap_add: [NET_ADMIN]
+    command: ["python", "/rules/apply.py", "api"]
+    depends_on:
+      api:
+        condition: service_healthy
+      frontend:
+        condition: service_healthy
+    restart: on-failure
+    healthcheck:
+      test: ["CMD", "nft", "list", "table", "inet", "sim_firewall"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  firewall_worker:
+    build: ./infrastructure/firewall
+    network_mode: "service:worker"
+    cap_add: [NET_ADMIN]
+    command: ["python", "/rules/apply.py", "worker"]
+    depends_on:
+      worker:
+        condition: service_healthy
+    restart: on-failure
+    healthcheck:
+      test: ["CMD", "nft", "list", "table", "inet", "sim_firewall"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+networks:
+  web_net: {}
+  db_net:
+    internal: true
+  cache_net:
+    internal: true
+  mq_net:
+    internal: true
+

@@ -1,0 +1,250 @@
+name: security-incident-manager-ha
+
+x-app-environment: &app-environment
+  POSTGRES_HOST: pg-router
+  POSTGRES_DB: ${POSTGRES_DB:-sim}
+  POSTGRES_USER: ${POSTGRES_USER:-sim}
+  POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run python3 scripts/create_env.py}
+  RABBITMQ_HOSTS: rabbit1,rabbit2,rabbit3
+  RABBITMQ_HOST: rabbit1
+  RABBITMQ_USER: ${RABBITMQ_USER:?Run python3 scripts/create_env.py}
+  RABBITMQ_PASSWORD: ${RABBITMQ_PASSWORD:?Run python3 scripts/create_env.py}
+  RABBITMQ_QUEUE_TYPE: quorum
+  RABBITMQ_QUORUM_SIZE: "3"
+  RABBITMQ_HELLO_QUEUE: demo.hello.quorum
+
+x-etcd-health: &etcd-health
+  test: ["CMD", "/usr/local/bin/etcdctl", "--endpoints=http://127.0.0.1:2379", "endpoint", "health"]
+  interval: 5s
+  timeout: 3s
+  retries: 20
+
+x-patroni-health: &patroni-health
+  test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8008/patroni', timeout=2).read()"]
+  interval: 5s
+  timeout: 3s
+  retries: 30
+  start_period: 15s
+
+x-rabbit-health: &rabbit-health
+  test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+  interval: 10s
+  timeout: 5s
+  retries: 18
+  start_period: 30s
+
+services:
+  etcd1:
+    image: quay.io/coreos/etcd:v3.5.21
+    command:
+      - /usr/local/bin/etcd
+      - --name=etcd1
+      - --data-dir=/etcd-data
+      - --listen-client-urls=http://0.0.0.0:2379
+      - --advertise-client-urls=http://etcd1:2379
+      - --listen-peer-urls=http://0.0.0.0:2380
+      - --initial-advertise-peer-urls=http://etcd1:2380
+      - --initial-cluster=etcd1=http://etcd1:2380,etcd2=http://etcd2:2380,etcd3=http://etcd3:2380
+      - --initial-cluster-state=new
+      - --initial-cluster-token=sim-ha-etcd
+    volumes: [etcd1_data:/etcd-data]
+    restart: unless-stopped
+    healthcheck: *etcd-health
+  etcd2:
+    image: quay.io/coreos/etcd:v3.5.21
+    command:
+      - /usr/local/bin/etcd
+      - --name=etcd2
+      - --data-dir=/etcd-data
+      - --listen-client-urls=http://0.0.0.0:2379
+      - --advertise-client-urls=http://etcd2:2379
+      - --listen-peer-urls=http://0.0.0.0:2380
+      - --initial-advertise-peer-urls=http://etcd2:2380
+      - --initial-cluster=etcd1=http://etcd1:2380,etcd2=http://etcd2:2380,etcd3=http://etcd3:2380
+      - --initial-cluster-state=new
+      - --initial-cluster-token=sim-ha-etcd
+    volumes: [etcd2_data:/etcd-data]
+    restart: unless-stopped
+    healthcheck: *etcd-health
+  etcd3:
+    image: quay.io/coreos/etcd:v3.5.21
+    command:
+      - /usr/local/bin/etcd
+      - --name=etcd3
+      - --data-dir=/etcd-data
+      - --listen-client-urls=http://0.0.0.0:2379
+      - --advertise-client-urls=http://etcd3:2379
+      - --listen-peer-urls=http://0.0.0.0:2380
+      - --initial-advertise-peer-urls=http://etcd3:2380
+      - --initial-cluster=etcd1=http://etcd1:2380,etcd2=http://etcd2:2380,etcd3=http://etcd3:2380
+      - --initial-cluster-state=new
+      - --initial-cluster-token=sim-ha-etcd
+    volumes: [etcd3_data:/etcd-data]
+    restart: unless-stopped
+    healthcheck: *etcd-health
+
+  pg1:
+    build:
+      context: .
+      dockerfile: infrastructure/ha/patroni/Dockerfile
+    environment:
+      PATRONI_NAME: pg1
+      SIM_DB_NAME: ${POSTGRES_DB:-sim}
+      SIM_DB_USER: ${POSTGRES_USER:-sim}
+      SIM_DB_PASSWORD: ${POSTGRES_PASSWORD:?Run python3 scripts/create_env.py}
+    volumes: [pg1_data:/var/lib/postgresql/data]
+    depends_on:
+      etcd1: {condition: service_healthy}
+      etcd2: {condition: service_healthy}
+      etcd3: {condition: service_healthy}
+    restart: unless-stopped
+    healthcheck: *patroni-health
+  pg2:
+    build:
+      context: .
+      dockerfile: infrastructure/ha/patroni/Dockerfile
+    environment:
+      PATRONI_NAME: pg2
+      SIM_DB_NAME: ${POSTGRES_DB:-sim}
+      SIM_DB_USER: ${POSTGRES_USER:-sim}
+      SIM_DB_PASSWORD: ${POSTGRES_PASSWORD:?Run python3 scripts/create_env.py}
+    volumes: [pg2_data:/var/lib/postgresql/data]
+    depends_on:
+      etcd1: {condition: service_healthy}
+      etcd2: {condition: service_healthy}
+      etcd3: {condition: service_healthy}
+    restart: unless-stopped
+    healthcheck: *patroni-health
+  pg-router:
+    image: haproxy:3.2-alpine
+    volumes:
+      - ./infrastructure/ha/haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
+    depends_on:
+      pg1: {condition: service_healthy}
+      pg2: {condition: service_healthy}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "haproxy", "-c", "-f", "/usr/local/etc/haproxy/haproxy.cfg"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  pg-tools:
+    image: postgres:16.15-alpine
+    command: ["sleep", "infinity"]
+    environment:
+      PGHOST: pg-router
+      PGUSER: ${POSTGRES_USER:-sim}
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Run python3 scripts/create_env.py}
+      PGDATABASE: ${POSTGRES_DB:-sim}
+    depends_on:
+      pg-router: {condition: service_healthy}
+    restart: unless-stopped
+
+  rabbit1:
+    image: rabbitmq:4.4.0-management-alpine
+    hostname: rabbit1
+    environment:
+      RABBITMQ_NODENAME: rabbit@rabbit1
+      RABBITMQ_ERLANG_COOKIE: ${RABBITMQ_ERLANG_COOKIE:?Run python3 scripts/create_env.py}
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER:?Run python3 scripts/create_env.py}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:?Run python3 scripts/create_env.py}
+    volumes:
+      - rabbit1_data:/var/lib/rabbitmq
+      - ./infrastructure/ha/rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf:ro
+    restart: unless-stopped
+    healthcheck: *rabbit-health
+  rabbit2:
+    image: rabbitmq:4.4.0-management-alpine
+    hostname: rabbit2
+    environment:
+      RABBITMQ_NODENAME: rabbit@rabbit2
+      RABBITMQ_ERLANG_COOKIE: ${RABBITMQ_ERLANG_COOKIE:?Run python3 scripts/create_env.py}
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER:?Run python3 scripts/create_env.py}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:?Run python3 scripts/create_env.py}
+    volumes:
+      - rabbit2_data:/var/lib/rabbitmq
+      - ./infrastructure/ha/rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf:ro
+    depends_on:
+      rabbit1: {condition: service_healthy}
+    restart: unless-stopped
+    healthcheck: *rabbit-health
+  rabbit3:
+    image: rabbitmq:4.4.0-management-alpine
+    hostname: rabbit3
+    environment:
+      RABBITMQ_NODENAME: rabbit@rabbit3
+      RABBITMQ_ERLANG_COOKIE: ${RABBITMQ_ERLANG_COOKIE:?Run python3 scripts/create_env.py}
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER:?Run python3 scripts/create_env.py}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:?Run python3 scripts/create_env.py}
+    volumes:
+      - rabbit3_data:/var/lib/rabbitmq
+      - ./infrastructure/ha/rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf:ro
+    depends_on:
+      rabbit2: {condition: service_healthy}
+    restart: unless-stopped
+    healthcheck: *rabbit-health
+
+  redis:
+    image: redis:7.4.7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: [redis_ha_data:/data]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      <<: *app-environment
+      REDIS_HOST: redis
+    depends_on:
+      pg-router: {condition: service_healthy}
+      rabbit3: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health/db', timeout=2).read()"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  worker:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    command: ["python", "-m", "app.worker"]
+    environment: *app-environment
+    depends_on:
+      api: {condition: service_healthy}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-m", "app.worker", "--check"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+  frontend:
+    build: ./frontend
+    ports: ["127.0.0.1:${SIM_HA_HTTP_PORT:-8081}:80"]
+    depends_on:
+      api: {condition: service_healthy}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+volumes:
+  etcd1_data:
+  etcd2_data:
+  etcd3_data:
+  pg1_data:
+  pg2_data:
+  rabbit1_data:
+  rabbit2_data:
+  rabbit3_data:
+  redis_ha_data:

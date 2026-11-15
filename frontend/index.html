@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru" data-type="software">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="page-type" content="software">
+    <meta name="site-kind" content="software">
+    <meta name="description" content="Реестр инцидентов, статусы и история изменений.">
+    <meta name="theme-color" content="#f5f8fd">
+    <title>Security Incident Manager</title>
+    <link rel="stylesheet" href="/style.css?v=2">
+    <script src="/app.js?v=2" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+    <main id="main-content" class="shell" tabindex="-1">
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">SIM</span><span class="brand-name">Security Incident Manager</span></div>
+        <span id="api-status" class="service-status">Проверка API…</span>
+      </header>
+
+      <section class="intro">
+        <div>
+          <p class="eyebrow">Реестр инцидентов</p>
+          <h1>Инциденты</h1>
+          <p>Все записи, их статусы и история изменений.</p>
+        </div>
+        <button id="new-button" class="primary" type="button">+ Новый инцидент</button>
+      </section>
+
+      <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+
+      <nav class="tabs" aria-label="Разделы">
+        <button id="incidents-tab" class="tab active" type="button" aria-current="page">Инциденты</button>
+        <button id="audit-tab" class="tab" type="button">Журнал событий</button>
+      </nav>
+
+      <section id="incidents-view" aria-label="Список инцидентов">
+        <div class="stats">
+          <div class="stat"><span>Всего</span><strong id="total-count">—</strong></div>
+          <div class="stat"><span>Активных</span><strong id="active-count">—</strong></div>
+          <div class="stat"><span>Критичных</span><strong id="critical-count">—</strong></div>
+        </div>
+
+        <div class="toolbar">
+          <label class="search-field">Поиск по ID или названию
+            <input id="search-input" type="search" placeholder="Например, сбой доступа">
+          </label>
+          <label>Статус
+            <select id="status-filter">
+              <option value="">Все статусы</option>
+              <option value="new">Новый</option>
+              <option value="in_progress">В работе</option>
+              <option value="resolved">Решён</option>
+            </select>
+          </label>
+          <button id="refresh-incidents" class="secondary" type="button">Обновить</button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>Название</th><th>Категория</th><th>Критичность</th><th>Статус</th><th>Изменён</th></tr></thead>
+            <tbody id="incidents-body"></tbody>
+          </table>
+          <p id="empty-state" class="empty" hidden>Инцидентов по выбранным условиям нет.</p>
+        </div>
+      </section>
+
+      <section id="audit-view" aria-label="Журнал событий" hidden>
+        <div class="audit-heading">
+          <div><h2>Журнал событий</h2><p>Новые события могут появиться с небольшой задержкой.</p></div>
+          <button id="refresh-audit" class="secondary" type="button">Обновить журнал</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Время обработки</th><th>Инцидент</th><th>Событие</th><th>Изменение</th></tr></thead>
+            <tbody id="audit-body"></tbody>
+          </table>
+          <p id="audit-empty" class="empty" hidden>Обработанных событий пока нет.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <dialog id="form-dialog" class="modal">
+      <form id="incident-form">
+        <div class="modal-head"><h2 id="form-title">Новый инцидент</h2><button class="icon-button" type="button" data-close="form-dialog" aria-label="Закрыть">×</button></div>
+        <label><span class="field-label">Название <span class="required">*</span></span>
+          <input id="title-field" name="title" maxlength="200" required>
+        </label>
+        <label><span class="field-label">Описание <span class="required">*</span></span>
+          <textarea id="description-field" name="description" rows="4" maxlength="4000" required></textarea>
+        </label>
+        <div class="form-grid">
+          <label>Категория
+            <select id="category-field" name="category">
+              <option value="access">Доступ</option>
+              <option value="availability">Доступность</option>
+              <option value="configuration">Конфигурация</option>
+              <option value="other">Другое</option>
+            </select>
+          </label>
+          <label>Критичность
+            <select id="severity-field" name="severity">
+              <option value="low">Низкая</option>
+              <option value="medium">Средняя</option>
+              <option value="high">Высокая</option>
+              <option value="critical">Критичная</option>
+            </select>
+          </label>
+        </div>
+        <label id="status-field-wrap" hidden>Статус
+          <select id="status-field" name="status">
+            <option value="new">Новый</option>
+            <option value="in_progress">В работе</option>
+            <option value="resolved">Решён</option>
+          </select>
+        </label>
+        <div class="modal-actions"><button class="secondary" type="button" data-close="form-dialog">Отмена</button><button id="save-button" class="primary" type="submit">Сохранить</button></div>
+      </form>
+    </dialog>
+
+    <dialog id="detail-dialog" class="modal">
+      <div class="modal-head"><h2 id="detail-title">Инцидент</h2><button class="icon-button" type="button" data-close="detail-dialog" aria-label="Закрыть">×</button></div>
+      <p id="detail-description" class="detail-description"></p>
+      <dl class="details">
+        <div><dt>ID</dt><dd id="detail-id"></dd></div>
+        <div><dt>Категория</dt><dd id="detail-category"></dd></div>
+        <div><dt>Критичность</dt><dd id="detail-severity"></dd></div>
+        <div><dt>Статус</dt><dd id="detail-status"></dd></div>
+        <div><dt>Создан</dt><dd id="detail-created"></dd></div>
+        <div><dt>Изменён</dt><dd id="detail-updated"></dd></div>
+      </dl>
+      <div class="modal-actions"><button id="delete-button" class="danger" type="button">Удалить</button><button id="edit-button" class="primary" type="button">Изменить</button></div>
+    </dialog>
+
+    <dialog id="delete-dialog" class="modal confirm-modal">
+      <div class="modal-head"><h2>Удалить инцидент?</h2><button class="icon-button" type="button" data-close="delete-dialog" aria-label="Закрыть">×</button></div>
+      <p id="delete-message">Запись будет удалена. Событие останется в журнале.</p>
+      <div class="modal-actions"><button class="secondary" type="button" data-close="delete-dialog">Отмена</button><button id="confirm-delete" class="danger" type="button">Удалить инцидент</button></div>
+    </dialog>
+  </body>
+</html>
