@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: Security Incident Manager
+    folder: Security Incident Manager
+    type: file
+    options:
+      path: /etc/grafana/dashboards

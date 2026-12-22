@@ -1,0 +1,34 @@
+NAME                        READY   IMAGE
+frontend-779b9ff465-v9mmr   true    sha256:6589017cfe4dc4ca0b3b55b3397ac2183491ca6794157e86561e5518f7c203cb
+sim-api-0                   true    sha256:5c994a623289f6f1b3277c428230086ae7bd6c31dfbcaa78a4a1b0884d9228be
+sim-api-1                   true    sha256:5c994a623289f6f1b3277c428230086ae7bd6c31dfbcaa78a4a1b0884d9228be
+worker-54b44845c-2mvq4      true    sha256:5c994a623289f6f1b3277c428230086ae7bd6c31dfbcaa78a4a1b0884d9228be
+
+statefulset.apps/sim-api scaled
+Waiting for statefulset spec update to be observed...
+partitioned roll out complete: 2 new pods have been updated...
+Ответили через Nginx и HAProxy: sim-api-0 sim-api-0 sim-api-0 sim-api-0 sim-api-0 sim-api-0
+Подов API: 1. Нагрузка: 50 запросов/с в течение 10 с
+Requests      [total, rate, throughput]         500, 50.10, 50.08
+Duration      [total, attack, wait]             9.984s, 9.98s, 3.99ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  3.074ms, 91.698ms, 4.506ms, 15.959ms, 1.006s, 1.012s, 1.037s
+Bytes In      [total, mean]                     338500, 677.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:500
+Error Set:
+PASS: 500 из 500 запросов вернули HTTP 200
+statefulset.apps/sim-api scaled
+Waiting for 1 pods to be ready...
+partitioned roll out complete: 2 new pods have been updated...
+Ответили через Nginx и HAProxy: sim-api-1 sim-api-0 sim-api-1 sim-api-0 sim-api-1 sim-api-0
+Подов API: 2. Нагрузка: 50 запросов/с в течение 10 с
+Requests      [total, rate, throughput]         500, 50.10, 50.08
+Duration      [total, attack, wait]             9.984s, 9.98s, 4.375ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  3.43ms, 5.121ms, 4.677ms, 6.142ms, 7.111ms, 16.192ms, 23.603ms
+Bytes In      [total, mean]                     338500, 677.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:500
+Error Set:
+PASS: 500 из 500 запросов вернули HTTP 200

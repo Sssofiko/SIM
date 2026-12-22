@@ -10,8 +10,10 @@ const elements = {
   notice: document.getElementById("notice"),
   incidentsView: document.getElementById("incidents-view"),
   auditView: document.getElementById("audit-view"),
+  usersView: document.getElementById("users-view"),
   incidentsTab: document.getElementById("incidents-tab"),
   auditTab: document.getElementById("audit-tab"),
+  usersTab: document.getElementById("users-tab"),
   incidentsBody: document.getElementById("incidents-body"),
   auditBody: document.getElementById("audit-body"),
   empty: document.getElementById("empty-state"),
@@ -27,6 +29,9 @@ const elements = {
 let incidents = [];
 let selectedIncident = null;
 let editingId = null;
+let authRequired = false;
+let authHeader = "";
+let currentRole = "admin";
 
 function showNotice(message, isError) {
   elements.notice.textContent = message;
@@ -35,7 +40,12 @@ function showNotice(message, isError) {
 }
 
 async function api(path, options) {
-  const response = await fetch(path, options);
+  const request = { ...options, headers: { ...(options && options.headers) } };
+  if (authHeader) request.headers.Authorization = authHeader;
+  const response = await fetch(path, request);
+  if (response.status === 401 && authRequired && !document.getElementById("login-dialog").open) {
+    document.getElementById("login-dialog").showModal();
+  }
   if (response.status === 204) return null;
   const data = await response.json();
   if (!response.ok) {
@@ -135,13 +145,72 @@ async function loadAudit() {
 
 function showTab(tab) {
   const audit = tab === "audit";
-  elements.incidentsView.hidden = audit;
+  const users = tab === "users";
+  elements.incidentsView.hidden = audit || users;
   elements.auditView.hidden = !audit;
-  elements.incidentsTab.classList.toggle("active", !audit);
+  elements.usersView.hidden = !users;
+  elements.incidentsTab.classList.toggle("active", !audit && !users);
   elements.auditTab.classList.toggle("active", audit);
-  elements.incidentsTab.toggleAttribute("aria-current", !audit);
+  elements.usersTab.classList.toggle("active", users);
+  elements.incidentsTab.toggleAttribute("aria-current", !audit && !users);
   elements.auditTab.toggleAttribute("aria-current", audit);
+  elements.usersTab.toggleAttribute("aria-current", users);
   if (audit) loadAudit();
+  if (users) loadUsers();
+}
+
+async function loadUsers() {
+  try {
+    const users = await api("/api/users");
+    const body = document.getElementById("users-body");
+    body.replaceChildren();
+    users.forEach((user) => {
+      const row = document.createElement("tr");
+      cell(row, user.username, "Логин");
+      const roleCell = cell(row, "", "Роль");
+      const role = document.createElement("select");
+      role.className = "user-role";
+      [["viewer", "Чтение"], ["editor", "Редактор"], ["admin", "Администратор"]].forEach(([value, label]) => {
+        const option = document.createElement("option");
+        option.value = value;
+        option.textContent = label;
+        role.append(option);
+      });
+      role.value = user.role;
+      roleCell.append(role);
+      const activeCell = cell(row, "", "Активен");
+      const active = document.createElement("input");
+      active.type = "checkbox";
+      active.checked = user.active;
+      activeCell.append(active);
+      const actionCell = cell(row, "", "Действие");
+      const save = document.createElement("button");
+      save.type = "button";
+      save.className = "secondary";
+      save.textContent = "Сохранить";
+      save.addEventListener("click", async () => {
+        try {
+          await api("/api/users/" + encodeURIComponent(user.username), { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ role: role.value, active: active.checked }) });
+          showNotice("Права пользователя обновлены.", false);
+          await loadUsers();
+        } catch (error) { showNotice(error.message, true); }
+      });
+      actionCell.append(save);
+      body.append(row);
+    });
+  } catch (error) { showNotice("Не удалось загрузить пользователей: " + error.message, true); }
+}
+
+function setRole(user) {
+  currentRole = user.role;
+  const editor = currentRole === "editor" || currentRole === "admin";
+  document.getElementById("new-button").hidden = !editor;
+  document.getElementById("edit-button").hidden = !editor;
+  document.getElementById("delete-button").hidden = currentRole !== "admin";
+  elements.usersTab.hidden = currentRole !== "admin" || !authRequired;
+  const sessionButton = document.getElementById("session-button");
+  sessionButton.hidden = !authRequired;
+  sessionButton.textContent = user.username + " · Выйти";
 }
 
 function openForm(item) {
@@ -236,6 +305,39 @@ elements.search.addEventListener("input", renderIncidents);
 elements.filter.addEventListener("change", renderIncidents);
 elements.incidentsTab.addEventListener("click", () => showTab("incidents"));
 elements.auditTab.addEventListener("click", () => showTab("audit"));
+elements.usersTab.addEventListener("click", () => showTab("users"));
+document.getElementById("session-button").addEventListener("click", () => {
+  authHeader = "";
+  showTab("incidents");
+  document.getElementById("login-dialog").showModal();
+});
+document.getElementById("login-form").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const username = form.elements.username.value.trim();
+  const password = form.elements.password.value;
+  authHeader = "Basic " + btoa(String.fromCharCode(...new TextEncoder().encode(username + ":" + password)));
+  form.elements.password.value = "";
+  try {
+    const user = await api("/api/auth/me");
+    setRole(user);
+    document.getElementById("login-dialog").close();
+    await loadIncidents();
+  } catch (error) {
+    authHeader = "";
+    showNotice("Не удалось войти: " + error.message, true);
+  }
+});
+document.getElementById("user-form").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  try {
+    await api("/api/users", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ username: form.elements.username.value.trim(), password: form.elements.password.value, role: form.elements.role.value }) });
+    form.reset();
+    showNotice("Пользователь создан.", false);
+    await loadUsers();
+  } catch (error) { showNotice("Не удалось создать пользователя: " + error.message, true); }
+});
 document.querySelectorAll("[data-close]").forEach((button) => {
   button.addEventListener("click", () => document.getElementById(button.dataset.close).close());
 });
@@ -247,4 +349,8 @@ api("/api/health").then(() => {
   elements.status.textContent = "API недоступен";
   elements.status.classList.add("error");
 });
-loadIncidents();
+api("/api/auth/config").then((config) => {
+  authRequired = config.required;
+  if (authRequired) document.getElementById("login-dialog").showModal();
+  else loadIncidents();
+}).catch(() => showNotice("Не удалось проверить режим доступа", true));

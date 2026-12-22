@@ -1,0 +1,10 @@
+До отказа:
+  rabbit1  leader   voter
+  rabbit2  follower voter
+  rabbit3  follower voter
+После отказа:
+  rabbit1  follower voter
+  rabbit2  follower voter
+  rabbit3  leader   voter
+
+PASS: quorum queue rabbit1 -> rabbit3; инцидент и hello обработаны после SIGKILL; leader-election=0.5s; kill-to-audit-and-hello=3.8s

@@ -1,0 +1,29 @@
+СЕМИНАР 7 — кластер и минимальная роль
+
+$ kubectl --context seminar7 get nodes
+NAME       STATUS   ROLES           AGE   VERSION
+seminar7   Ready    control-plane   99s   v1.37.0
+
+$ kubectl --context seminar7 describe role pod-reader -n demo
+Name:         pod-reader
+Labels:       <none>
+Annotations:  <none>
+PolicyRule:
+  Resources  Non-Resource URLs  Resource Names  Verbs
+  ---------  -----------------  --------------  -----
+  pods       []                 []              [get list watch]
+
+$ kubectl --context seminar7 describe rolebinding read-pods -n demo
+Name:         read-pods
+Labels:       <none>
+Annotations:  <none>
+Role:
+  Kind:  Role
+  Name:  pod-reader
+Subjects:
+  Kind            Name    Namespace
+  ----            ----    ---------
+  ServiceAccount  app-sa  demo
+
+ПРОВЕРКА ЗАВЕРШЕНА
+sofiaberdus@sofiaberdus-osx ~ % 

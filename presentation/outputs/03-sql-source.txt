@@ -1,0 +1,5 @@
+117:            rows = db.execute("SELECT * FROM incidents ORDER BY created_at DESC, id DESC").fetchall()
+133:            row = db.execute("SELECT * FROM incidents WHERE id = %s", (incident_id,)).fetchone()
+148:                """INSERT INTO incidents (title, description, category, severity)
+176:                f"UPDATE incidents SET {assignments}, updated_at = now() WHERE id = %s RETURNING *",
+195:            row = db.execute("DELETE FROM incidents WHERE id = %s RETURNING *", (incident_id,)).fetchone()

@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 22:04:35 MSK
+Хост: sofiaberdus-osx
+Команда: docker load -i /private/tmp/sim-kicbase-oci.tar
+
+Loaded image: kicbase/stable:v0.0.51

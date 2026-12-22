@@ -1,0 +1,4 @@
+Дата (Москва): 2026-11-12 22:31:36 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh minikube image load istio/proxyv2:1.32.0 --profile sim-seminar6 --daemon
+

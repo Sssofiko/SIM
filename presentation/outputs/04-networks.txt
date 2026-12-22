@@ -1,0 +1,4 @@
+security-incident-manager_web_net: internal=False; контейнеры=security-incident-manager-api-1, security-incident-manager-frontend-1
+security-incident-manager_db_net: internal=True; контейнеры=security-incident-manager-api-1, security-incident-manager-postgres-1, security-incident-manager-worker-1
+security-incident-manager_cache_net: internal=True; контейнеры=security-incident-manager-api-1, security-incident-manager-redis-1
+security-incident-manager_mq_net: internal=True; контейнеры=security-incident-manager-api-1, security-incident-manager-rabbitmq-1, security-incident-manager-worker-1

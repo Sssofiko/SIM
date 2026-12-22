@@ -1,0 +1,6 @@
+worker-1  | 2026-11-14 23:23:39,250 INFO EVENT PROCESSED type=incident.created event_id=76a3a2f7-d9f9-49a7-a868-8468283b1aab incident_id=18
+worker-1  | 2026-11-14 23:23:39,288 INFO EVENT PROCESSED type=incident.updated event_id=2aa19793-4e66-4b57-9171-ee0b9962d6a3 incident_id=18
+worker-1  | 2026-11-14 23:23:39,319 INFO EVENT PROCESSED type=incident.deleted event_id=26f4fffd-b018-40e3-9f20-e7f6308e3255 incident_id=18
+api-1     | 2026-11-14 23:23:39,243 INFO EVENT PUBLISHED type=incident.created event_id=76a3a2f7-d9f9-49a7-a868-8468283b1aab
+api-1     | 2026-11-14 23:23:39,283 INFO EVENT PUBLISHED type=incident.updated event_id=2aa19793-4e66-4b57-9171-ee0b9962d6a3
+api-1     | 2026-11-14 23:23:39,314 INFO EVENT PUBLISHED type=incident.deleted event_id=26f4fffd-b018-40e3-9f20-e7f6308e3255

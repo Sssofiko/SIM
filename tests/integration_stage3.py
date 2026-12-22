@@ -28,7 +28,10 @@ def main() -> None:
     title = "Тестовый инцидент " + uuid4().hex[:8]
     incident_id = None
     deleted = False
-    with httpx.Client(base_url=BASE_URL, timeout=10) as client:
+    auth = None
+    if os.environ.get("SIM_ADMIN_USER") and os.environ.get("SIM_ADMIN_PASSWORD"):
+        auth = (os.environ["SIM_ADMIN_USER"], os.environ["SIM_ADMIN_PASSWORD"])
+    with httpx.Client(base_url=BASE_URL, timeout=10, auth=auth) as client:
         expect(client.get("/api/health/db"), 200)
         try:
             created = expect(client.post("/api/incidents", json={

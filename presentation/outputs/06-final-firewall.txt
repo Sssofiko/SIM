@@ -1,0 +1,11 @@
+api:8000 expected=allow actual=allow
+postgres:5432 expected=allow actual=allow
+redis:6379 expected=allow actual=allow
+rabbitmq:5672 expected=allow actual=allow
+postgres:5432 expected=allow actual=allow
+rabbitmq:5672 expected=allow actual=allow
+rabbitmq:15672 expected=deny actual=deny
+api:8000 expected=deny actual=deny
+postgres:5432 expected=deny actual=deny
+redis:6379 expected=deny actual=deny
+PASS: 6 allow и 4 deny

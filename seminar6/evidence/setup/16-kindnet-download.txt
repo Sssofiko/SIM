@@ -1,0 +1,8 @@
+Дата (Москва): 2026-11-12 22:23:39 MSK
+Хост: sofiaberdus-osx
+Команда: python3 seminar6/tools/pull_dockerhub_parallel.py kindest/kindnetd v20260820-69b56db7 /private/tmp/sim-kindnet-oci.tar
+
+downloading sha256:8e13ccc0aaa682502a49e5f98b88acf75fbf5f724875058b3e7a78b1f38a11e7 (1276 bytes, 24 connections)
+  1/1 parts in 4s
+verified sha256:8e13ccc0aaa682502a49e5f98b88acf75fbf5f724875058b3e7a78b1f38a11e7
+downloading sha256:9b11900825b441f3a44033ac69ff83d5dd4b9b43821ae2fb4fd0da409cfc4623 (9764870 bytes, 24 connections)

@@ -1,0 +1,20 @@
+СЕМИНАР 7 — оповещение и восстановление
+
+$ curl "http://localhost:8000/fail?mode=off"
+fail_mode=false
+
+$ curl -s http://localhost:9090/api/v1/alerts
+{"status":"success","data":{"alerts":[]}}
+
+$ docker compose logs --tail=20 webhook
+webhook-1  | 21:35:48 firing HighErrorRate - Рост 5xx: открыть логи app
+webhook-1  | 21:40:48 resolved HighErrorRate - Рост 5xx: открыть логи app
+
+$ curl -s http://localhost:8000/metrics
+# HELP http_requests_total Requests by status class.
+# TYPE http_requests_total counter
+http_requests_total{status="2xx"} 10
+http_requests_total{status="5xx"} 121
+
+ПРОВЕРКА ЗАВЕРШЕНА
+sofiaberdus@sofiaberdus-osx ~ % 

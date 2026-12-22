@@ -1,0 +1,6 @@
+Timeout: 60.0 seconds ...
+Listing queues for vhost / ...
+name	type	leader	messages_ready	messages_unacknowledged
+demo.hello	classic	rabbit@rabbit1	0	0
+incident.events	quorum	rabbit@rabbit3	0	0
+demo.hello.quorum	quorum	rabbit@rabbit3	0	0

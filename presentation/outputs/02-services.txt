@@ -1,0 +1,6 @@
+postgres
+api
+frontend
+rabbitmq
+redis
+worker

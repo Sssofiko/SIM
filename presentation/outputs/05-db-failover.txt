@@ -1,0 +1,1 @@
+PASS: PostgreSQL pg1 -> pg2; данные до/после доступны; stop-to-health=22.5s; replication=streaming|sync

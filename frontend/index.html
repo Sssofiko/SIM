@@ -8,15 +8,15 @@
     <meta name="description" content="Реестр инцидентов, статусы и история изменений.">
     <meta name="theme-color" content="#f5f8fd">
     <title>Security Incident Manager</title>
-    <link rel="stylesheet" href="/style.css?v=2">
-    <script src="/app.js?v=2" defer></script>
+    <link rel="stylesheet" href="/style.css?v=3">
+    <script src="/app.js?v=3" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Перейти к содержимому</a>
     <main id="main-content" class="shell" tabindex="-1">
       <header class="topbar">
         <div class="brand"><span class="brand-mark">SIM</span><span class="brand-name">Security Incident Manager</span></div>
-        <span id="api-status" class="service-status">Проверка API…</span>
+        <div class="topbar-actions"><span id="api-status" class="service-status">Проверка API…</span><button id="session-button" class="secondary" type="button" hidden>Выйти</button></div>
       </header>
 
       <section class="intro">
@@ -33,6 +33,7 @@
       <nav class="tabs" aria-label="Разделы">
         <button id="incidents-tab" class="tab active" type="button" aria-current="page">Инциденты</button>
         <button id="audit-tab" class="tab" type="button">Журнал событий</button>
+        <button id="users-tab" class="tab" type="button" hidden>Пользователи</button>
       </nav>
 
       <section id="incidents-view" aria-label="Список инцидентов">
@@ -78,6 +79,17 @@
           </table>
           <p id="audit-empty" class="empty" hidden>Обработанных событий пока нет.</p>
         </div>
+      </section>
+
+      <section id="users-view" aria-label="Пользователи" hidden>
+        <div class="audit-heading"><div><h2>Пользователи</h2><p>Роль определяет доступ к чтению, изменению и удалению.</p></div></div>
+        <form id="user-form" class="user-form">
+          <label>Логин<input name="username" pattern="[A-Za-z0-9._-]{3,32}" required></label>
+          <label>Пароль<input name="password" type="password" minlength="12" required></label>
+          <label>Роль<select name="role"><option value="viewer">Чтение</option><option value="editor">Редактор</option><option value="admin">Администратор</option></select></label>
+          <button class="primary" type="submit">Создать</button>
+        </form>
+        <div class="table-wrap"><table><thead><tr><th>Логин</th><th>Роль</th><th>Активен</th><th>Действие</th></tr></thead><tbody id="users-body"></tbody></table></div>
       </section>
 
     </main>
@@ -138,6 +150,16 @@
       <div class="modal-head"><h2>Удалить инцидент?</h2><button class="icon-button" type="button" data-close="delete-dialog" aria-label="Закрыть">×</button></div>
       <p id="delete-message">Запись будет удалена. Событие останется в журнале.</p>
       <div class="modal-actions"><button class="secondary" type="button" data-close="delete-dialog">Отмена</button><button id="confirm-delete" class="danger" type="button">Удалить инцидент</button></div>
+    </dialog>
+
+    <dialog id="login-dialog" class="modal login-modal">
+      <form id="login-form">
+        <div class="modal-head"><h2>Вход в систему</h2></div>
+        <p>Введите учётные данные пользователя.</p>
+        <label>Логин<input name="username" autocomplete="username" required></label>
+        <label>Пароль<input name="password" type="password" autocomplete="current-password" required></label>
+        <div class="modal-actions"><button class="primary" type="submit">Войти</button></div>
+      </form>
     </dialog>
   </body>
 </html>

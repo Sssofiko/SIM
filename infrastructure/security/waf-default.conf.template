@@ -1,0 +1,40 @@
+server {
+    listen ${SSL_PORT} ssl default_server;
+    server_name localhost;
+    ssl_certificate ${SSL_CERT_FILE};
+    ssl_certificate_key ${SSL_KEY_FILE};
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_session_tickets off;
+
+    location / {
+        deny 172.30.90.21;
+        allow 127.0.0.1;
+        allow 172.30.90.0/24;
+        deny all;
+
+        auth_request /_rate_check;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_pass ${BACKEND};
+    }
+
+    location = /_rate_check {
+        internal;
+        proxy_pass http://rate-guard:8088/check;
+        proxy_pass_request_body off;
+        proxy_set_header Content-Length "";
+        proxy_set_header X-Client-IP $remote_addr;
+    }
+
+    location = /nginx_status {
+        return 404;
+    }
+
+    location = /metrics/nginx {
+        allow 172.30.90.15;
+        deny all;
+        stub_status;
+    }
+}

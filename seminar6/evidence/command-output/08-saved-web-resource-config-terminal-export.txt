@@ -1,0 +1,43 @@
+
+
+
+
+
+
+
+
+
+
+Хост: sofiaberdus-osx  Время: 2026-11-13 11:39:27 MSK
+
+$ sed -n '38,45p;62,68p' seminar6/evidence/command-output/06-failed-web-replicaset.txt
+      containers:
+      - args:
+        - |
+          dd if=/dev/zero of=/memory/ballast bs=1M count=180 2>/dev/null
+          exec nginx -g 'daemon off;'
+        command:
+        - /bin/sh
+        - -c
+        resources:
+          limits:
+            cpu: 500m
+            memory: 128Mi
+          requests:
+            cpu: 100m
+            memory: 64Mi
+
+$ sed -n '35,42p;59,65p' seminar6/evidence/command-output/07-recovered-web-deployment.txt
+      containers:
+      - args:
+        - |
+          dd if=/dev/zero of=/memory/ballast bs=1M count=180 2>/dev/null
+          exec nginx -g 'daemon off;'
+        command:
+        - /bin/sh
+        - -c
+        resources:
+          limits:
+            cpu: 500m
+            memory: 256Mi
+

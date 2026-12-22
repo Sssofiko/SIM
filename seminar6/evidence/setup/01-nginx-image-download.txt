@@ -1,0 +1,32 @@
+Дата (Москва): 2026-11-12 21:47:04 MSK
+Хост: sofiaberdus-osx
+Команда: python3 seminar6/tools/pull_dockerhub_parallel.py nginx alpine /private/tmp/sim-nginx-oci.tar
+
+downloading sha256:0759823471bfe675b4dd2e786faed562d1fcd969d2515abf2e0e4804e96612ac (12339 bytes, 24 connections)
+  1/1 parts in 2s
+verified sha256:0759823471bfe675b4dd2e786faed562d1fcd969d2515abf2e0e4804e96612ac
+downloading sha256:b90627b8f4292fd3cb63f0f27f0b11c37f04ba88ef3b78d4948ea0ace18c85e9 (4190595 bytes, 24 connections)
+  1/1 parts in 4s
+verified sha256:b90627b8f4292fd3cb63f0f27f0b11c37f04ba88ef3b78d4948ea0ace18c85e9
+downloading sha256:66eb34db8c0498543c0923d252303d579e40f0bb457755bb61d5d8e7915720dc (1957596 bytes, 24 connections)
+  1/1 parts in 3s
+verified sha256:66eb34db8c0498543c0923d252303d579e40f0bb457755bb61d5d8e7915720dc
+downloading sha256:a6fb6399df148ab1f9108ee7045c0ad2b46f5c3cac90dbb8d2f8020be81b9d98 (629 bytes, 24 connections)
+  1/1 parts in 1s
+verified sha256:a6fb6399df148ab1f9108ee7045c0ad2b46f5c3cac90dbb8d2f8020be81b9d98
+downloading sha256:5faf28e117a4469b80f113fb06808aa5a852e89a047cdc0cc526af936c4c0171 (964 bytes, 24 connections)
+  1/1 parts in 1s
+verified sha256:5faf28e117a4469b80f113fb06808aa5a852e89a047cdc0cc526af936c4c0171
+downloading sha256:b25486411ab9275b48a1081fef3ae9492ea2660594cf6da3d9c4db35153f6f93 (405 bytes, 24 connections)
+  1/1 parts in 2s
+verified sha256:b25486411ab9275b48a1081fef3ae9492ea2660594cf6da3d9c4db35153f6f93
+downloading sha256:1b5b466c140b4f23d171a39e5939a58b1ff45918bc73e2bf96b5464865c3241d (1211 bytes, 24 connections)
+  1/1 parts in 1s
+verified sha256:1b5b466c140b4f23d171a39e5939a58b1ff45918bc73e2bf96b5464865c3241d
+downloading sha256:89c6596257b9d12ce2575004824f3e3b50c7a5a697c8ad0b35839e39948df1ab (1398 bytes, 24 connections)
+  1/1 parts in 1s
+verified sha256:89c6596257b9d12ce2575004824f3e3b50c7a5a697c8ad0b35839e39948df1ab
+downloading sha256:f4a8c3eaf8557b623e36fc679639169db4b2b08e5b5d9bc52c62504b9a7193bf (20116667 bytes, 24 connections)
+  5/5 parts in 14s
+verified sha256:f4a8c3eaf8557b623e36fc679639169db4b2b08e5b5d9bc52c62504b9a7193bf
+ready: /private/tmp/sim-nginx-oci.tar (26316800 bytes)

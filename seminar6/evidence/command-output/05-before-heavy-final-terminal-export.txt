@@ -1,0 +1,29 @@
+web-6fd74d8bf9-t72cw   2/2     Running     0          67s
+web-6fd74d8bf9-tsm4v   2/2     Running     0          67s
+web-6fd74d8bf9-v2g6q   2/2     Running     0          83s
+web-6fd74d8bf9-zf5cn   2/2     Running     0          6m32s
+
+$ kubectl get node sim-seminar6 -o jsonpath=...
+sim-seminar6 Ready=True MemoryPressure=True
+
+$ vegeta report seminar6/evidence/05-before-heavy.bin
+Requests      [total, rate, throughput]         143567, 1336.00, 1234.34
+Duration      [total, attack, wait]             1m50s, 1m47s, 3.001s
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 173.877ms, 771.463µs, 139.753ms, 1.932s, 3.001s, 3.025s
+Bytes In      [total, mean]                     122172476, 850.98
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           94.97%
+Status Codes  [code:count]                      0:7168  200:136347  502:52  
+Error Set:
+502 Bad Gateway
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+Saved screenshot /Users/sofiaberdus/Desktop/security-incident-manager/seminar6/evidence/screenshots/05-heavy-collapse.png and Terminal text /Users/sofiaberdus/Desktop/security-incident-manager/seminar6/evidence/command-output/05-heavy-collapse-terminal-export.txt
+
+Saving session...
+...copying shared history...
+...saving history...truncating history files...
+...completed.
+
+[Процесс завершен]
+
+

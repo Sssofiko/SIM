@@ -1,0 +1,31 @@
+Хост: sofiaberdus-osx
+Время (Москва): 2026-11-12 22:47:11 MSK
+
+$ kubectl get hpa web --watch
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   0/50      2         10        2          32s
+web    Deployment/web   603218m/50   2         10        2          75s
+web    Deployment/web   2166425m/50   2         10        4          90s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

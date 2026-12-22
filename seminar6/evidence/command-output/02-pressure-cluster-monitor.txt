@@ -1,0 +1,522 @@
+Дата (Москва): 2026-11-13 00:28:14 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/monitor-cluster.sh 170
+
+
+===== 2026-11-13 00:28:14 MSK =====
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   0/50      2         50        39         101m
+NAME                  READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+web-6446575b9-27bkh   2/2     Running   0          4m40s   10.244.0.77   sim-seminar6   <none>           <none>
+web-6446575b9-2l6f2   2/2     Running   0          6m10s   10.244.0.72   sim-seminar6   <none>           <none>
+web-6446575b9-52ww4   2/2     Running   0          4m40s   10.244.0.82   sim-seminar6   <none>           <none>
+web-6446575b9-5t4jw   2/2     Running   0          4m40s   10.244.0.85   sim-seminar6   <none>           <none>
+web-6446575b9-66ffd   2/2     Running   0          4m40s   10.244.0.78   sim-seminar6   <none>           <none>
+web-6446575b9-6wrbv   2/2     Running   0          4m25s   10.244.0.87   sim-seminar6   <none>           <none>
+web-6446575b9-7mz2x   2/2     Running   0          6m25s   10.244.0.64   sim-seminar6   <none>           <none>
+web-6446575b9-7th4r   2/2     Running   0          4m40s   10.244.0.80   sim-seminar6   <none>           <none>
+web-6446575b9-859bl   2/2     Running   0          5m55s   10.244.0.74   sim-seminar6   <none>           <none>
+web-6446575b9-8krxx   2/2     Running   0          4m40s   10.244.0.75   sim-seminar6   <none>           <none>
+web-6446575b9-955j4   2/2     Running   0          4m25s   10.244.0.86   sim-seminar6   <none>           <none>
+web-6446575b9-9np8f   2/2     Running   0          114m    10.244.0.9    sim-seminar6   <none>           <none>
+web-6446575b9-bmmb2   2/2     Running   0          6m40s   10.244.0.60   sim-seminar6   <none>           <none>
+web-6446575b9-gbgb7   2/2     Running   0          4m40s   10.244.0.83   sim-seminar6   <none>           <none>
+web-6446575b9-gdt9c   2/2     Running   0          4m25s   10.244.0.93   sim-seminar6   <none>           <none>
+web-6446575b9-gz2rz   2/2     Running   0          4m25s   10.244.0.89   sim-seminar6   <none>           <none>
+web-6446575b9-hl26z   2/2     Running   0          5m55s   10.244.0.73   sim-seminar6   <none>           <none>
+web-6446575b9-hrkn4   2/2     Running   0          4m25s   10.244.0.91   sim-seminar6   <none>           <none>
+web-6446575b9-jj5v4   2/2     Running   0          114m    10.244.0.10   sim-seminar6   <none>           <none>
+web-6446575b9-jv5nl   2/2     Running   0          6m10s   10.244.0.71   sim-seminar6   <none>           <none>
+web-6446575b9-kp224   2/2     Running   0          6m10s   10.244.0.67   sim-seminar6   <none>           <none>
+web-6446575b9-kvqgv   2/2     Running   0          4m40s   10.244.0.76   sim-seminar6   <none>           <none>
+web-6446575b9-l47vb   2/2     Running   0          6m10s   10.244.0.69   sim-seminar6   <none>           <none>
+web-6446575b9-llcds   2/2     Running   0          4m40s   10.244.0.79   sim-seminar6   <none>           <none>
+web-6446575b9-lljmf   2/2     Running   0          6m10s   10.244.0.68   sim-seminar6   <none>           <none>
+web-6446575b9-mj6wx   2/2     Running   0          6m25s   10.244.0.63   sim-seminar6   <none>           <none>
+web-6446575b9-nshr5   2/2     Running   0          4m25s   10.244.0.88   sim-seminar6   <none>           <none>
+web-6446575b9-p4r2n   2/2     Running   0          4m25s   10.244.0.90   sim-seminar6   <none>           <none>
+web-6446575b9-p96mx   2/2     Running   0          6m40s   10.244.0.59   sim-seminar6   <none>           <none>
+web-6446575b9-pgxql   2/2     Running   0          6m10s   10.244.0.66   sim-seminar6   <none>           <none>
+web-6446575b9-r7b5f   2/2     Running   0          4m25s   10.244.0.92   sim-seminar6   <none>           <none>
+web-6446575b9-t7c7l   2/2     Running   0          4m40s   10.244.0.84   sim-seminar6   <none>           <none>
+web-6446575b9-vcl87   2/2     Running   0          4m25s   10.244.0.94   sim-seminar6   <none>           <none>
+web-6446575b9-wbspq   2/2     Running   0          4m40s   10.244.0.81   sim-seminar6   <none>           <none>
+web-6446575b9-wthkl   2/2     Running   0          4m25s   10.244.0.95   sim-seminar6   <none>           <none>
+web-6446575b9-zhvgx   2/2     Running   0          6m10s   10.244.0.70   sim-seminar6   <none>           <none>
+web-6446575b9-zjcd5   2/2     Running   0          6m25s   10.244.0.62   sim-seminar6   <none>           <none>
+web-6446575b9-zwrqk   2/2     Running   0          6m25s   10.244.0.61   sim-seminar6   <none>           <none>
+web-6446575b9-zxj97   2/2     Running   0          6m10s   10.244.0.65   sim-seminar6   <none>           <none>
+NAME           READY   MEMORY_PRESSURE
+sim-seminar6   True    False
+
+===== 2026-11-13 00:28:24 MSK =====
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   0/50      2         50        39         101m
+NAME                  READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+web-6446575b9-27bkh   2/2     Running   0          4m50s   10.244.0.77   sim-seminar6   <none>           <none>
+web-6446575b9-2l6f2   2/2     Running   0          6m20s   10.244.0.72   sim-seminar6   <none>           <none>
+web-6446575b9-52ww4   2/2     Running   0          4m50s   10.244.0.82   sim-seminar6   <none>           <none>
+web-6446575b9-5t4jw   2/2     Running   0          4m50s   10.244.0.85   sim-seminar6   <none>           <none>
+web-6446575b9-66ffd   2/2     Running   0          4m50s   10.244.0.78   sim-seminar6   <none>           <none>
+web-6446575b9-6wrbv   2/2     Running   0          4m35s   10.244.0.87   sim-seminar6   <none>           <none>
+web-6446575b9-7mz2x   2/2     Running   0          6m35s   10.244.0.64   sim-seminar6   <none>           <none>
+web-6446575b9-7th4r   2/2     Running   0          4m50s   10.244.0.80   sim-seminar6   <none>           <none>
+web-6446575b9-859bl   2/2     Running   0          6m5s    10.244.0.74   sim-seminar6   <none>           <none>
+web-6446575b9-8krxx   2/2     Running   0          4m50s   10.244.0.75   sim-seminar6   <none>           <none>
+web-6446575b9-955j4   2/2     Running   0          4m35s   10.244.0.86   sim-seminar6   <none>           <none>
+web-6446575b9-9np8f   2/2     Running   0          114m    10.244.0.9    sim-seminar6   <none>           <none>
+web-6446575b9-bmmb2   2/2     Running   0          6m50s   10.244.0.60   sim-seminar6   <none>           <none>
+web-6446575b9-gbgb7   2/2     Running   0          4m50s   10.244.0.83   sim-seminar6   <none>           <none>
+web-6446575b9-gdt9c   2/2     Running   0          4m35s   10.244.0.93   sim-seminar6   <none>           <none>
+web-6446575b9-gz2rz   2/2     Running   0          4m35s   10.244.0.89   sim-seminar6   <none>           <none>
+web-6446575b9-hl26z   2/2     Running   0          6m5s    10.244.0.73   sim-seminar6   <none>           <none>
+web-6446575b9-hrkn4   2/2     Running   0          4m35s   10.244.0.91   sim-seminar6   <none>           <none>
+web-6446575b9-jj5v4   2/2     Running   0          114m    10.244.0.10   sim-seminar6   <none>           <none>
+web-6446575b9-jv5nl   2/2     Running   0          6m20s   10.244.0.71   sim-seminar6   <none>           <none>
+web-6446575b9-kp224   2/2     Running   0          6m20s   10.244.0.67   sim-seminar6   <none>           <none>
+web-6446575b9-kvqgv   2/2     Running   0          4m50s   10.244.0.76   sim-seminar6   <none>           <none>
+web-6446575b9-l47vb   2/2     Running   0          6m20s   10.244.0.69   sim-seminar6   <none>           <none>
+web-6446575b9-llcds   2/2     Running   0          4m50s   10.244.0.79   sim-seminar6   <none>           <none>
+web-6446575b9-lljmf   2/2     Running   0          6m20s   10.244.0.68   sim-seminar6   <none>           <none>
+web-6446575b9-mj6wx   2/2     Running   0          6m35s   10.244.0.63   sim-seminar6   <none>           <none>
+web-6446575b9-nshr5   2/2     Running   0          4m35s   10.244.0.88   sim-seminar6   <none>           <none>
+web-6446575b9-p4r2n   2/2     Running   0          4m35s   10.244.0.90   sim-seminar6   <none>           <none>
+web-6446575b9-p96mx   2/2     Running   0          6m50s   10.244.0.59   sim-seminar6   <none>           <none>
+web-6446575b9-pgxql   2/2     Running   0          6m20s   10.244.0.66   sim-seminar6   <none>           <none>
+web-6446575b9-r7b5f   2/2     Running   0          4m35s   10.244.0.92   sim-seminar6   <none>           <none>
+web-6446575b9-t7c7l   2/2     Running   0          4m50s   10.244.0.84   sim-seminar6   <none>           <none>
+web-6446575b9-vcl87   2/2     Running   0          4m35s   10.244.0.94   sim-seminar6   <none>           <none>
+web-6446575b9-wbspq   2/2     Running   0          4m50s   10.244.0.81   sim-seminar6   <none>           <none>
+web-6446575b9-wthkl   2/2     Running   0          4m35s   10.244.0.95   sim-seminar6   <none>           <none>
+web-6446575b9-zhvgx   2/2     Running   0          6m20s   10.244.0.70   sim-seminar6   <none>           <none>
+web-6446575b9-zjcd5   2/2     Running   0          6m35s   10.244.0.62   sim-seminar6   <none>           <none>
+web-6446575b9-zwrqk   2/2     Running   0          6m35s   10.244.0.61   sim-seminar6   <none>           <none>
+web-6446575b9-zxj97   2/2     Running   0          6m20s   10.244.0.65   sim-seminar6   <none>           <none>
+NAME           READY   MEMORY_PRESSURE
+sim-seminar6   True    False
+
+===== 2026-11-13 00:28:34 MSK =====
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   0/50      2         50        39         101m
+NAME                  READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+web-6446575b9-27bkh   2/2     Running   0          5m      10.244.0.77   sim-seminar6   <none>           <none>
+web-6446575b9-2l6f2   2/2     Running   0          6m30s   10.244.0.72   sim-seminar6   <none>           <none>
+web-6446575b9-52ww4   2/2     Running   0          5m      10.244.0.82   sim-seminar6   <none>           <none>
+web-6446575b9-5t4jw   2/2     Running   0          5m      10.244.0.85   sim-seminar6   <none>           <none>
+web-6446575b9-66ffd   2/2     Running   0          5m      10.244.0.78   sim-seminar6   <none>           <none>
+web-6446575b9-6wrbv   2/2     Running   0          4m45s   10.244.0.87   sim-seminar6   <none>           <none>
+web-6446575b9-7mz2x   2/2     Running   0          6m45s   10.244.0.64   sim-seminar6   <none>           <none>
+web-6446575b9-7th4r   2/2     Running   0          5m      10.244.0.80   sim-seminar6   <none>           <none>
+web-6446575b9-859bl   2/2     Running   0          6m15s   10.244.0.74   sim-seminar6   <none>           <none>
+web-6446575b9-8krxx   2/2     Running   0          5m      10.244.0.75   sim-seminar6   <none>           <none>
+web-6446575b9-955j4   2/2     Running   0          4m45s   10.244.0.86   sim-seminar6   <none>           <none>
+web-6446575b9-9np8f   2/2     Running   0          114m    10.244.0.9    sim-seminar6   <none>           <none>
+web-6446575b9-bmmb2   2/2     Running   0          7m      10.244.0.60   sim-seminar6   <none>           <none>
+web-6446575b9-gbgb7   2/2     Running   0          5m      10.244.0.83   sim-seminar6   <none>           <none>
+web-6446575b9-gdt9c   2/2     Running   0          4m45s   10.244.0.93   sim-seminar6   <none>           <none>
+web-6446575b9-gz2rz   2/2     Running   0          4m45s   10.244.0.89   sim-seminar6   <none>           <none>
+web-6446575b9-hl26z   2/2     Running   0          6m15s   10.244.0.73   sim-seminar6   <none>           <none>
+web-6446575b9-hrkn4   2/2     Running   0          4m45s   10.244.0.91   sim-seminar6   <none>           <none>
+web-6446575b9-jj5v4   2/2     Running   0          114m    10.244.0.10   sim-seminar6   <none>           <none>
+web-6446575b9-jv5nl   2/2     Running   0          6m30s   10.244.0.71   sim-seminar6   <none>           <none>
+web-6446575b9-kp224   2/2     Running   0          6m30s   10.244.0.67   sim-seminar6   <none>           <none>
+web-6446575b9-kvqgv   2/2     Running   0          5m      10.244.0.76   sim-seminar6   <none>           <none>
+web-6446575b9-l47vb   2/2     Running   0          6m30s   10.244.0.69   sim-seminar6   <none>           <none>
+web-6446575b9-llcds   2/2     Running   0          5m      10.244.0.79   sim-seminar6   <none>           <none>
+web-6446575b9-lljmf   2/2     Running   0          6m30s   10.244.0.68   sim-seminar6   <none>           <none>
+web-6446575b9-mj6wx   2/2     Running   0          6m45s   10.244.0.63   sim-seminar6   <none>           <none>
+web-6446575b9-nshr5   2/2     Running   0          4m45s   10.244.0.88   sim-seminar6   <none>           <none>
+web-6446575b9-p4r2n   2/2     Running   0          4m45s   10.244.0.90   sim-seminar6   <none>           <none>
+web-6446575b9-p96mx   2/2     Running   0          7m      10.244.0.59   sim-seminar6   <none>           <none>
+web-6446575b9-pgxql   2/2     Running   0          6m30s   10.244.0.66   sim-seminar6   <none>           <none>
+web-6446575b9-r7b5f   2/2     Running   0          4m45s   10.244.0.92   sim-seminar6   <none>           <none>
+web-6446575b9-t7c7l   2/2     Running   0          5m      10.244.0.84   sim-seminar6   <none>           <none>
+web-6446575b9-vcl87   2/2     Running   0          4m45s   10.244.0.94   sim-seminar6   <none>           <none>
+web-6446575b9-wbspq   2/2     Running   0          5m      10.244.0.81   sim-seminar6   <none>           <none>
+web-6446575b9-wthkl   2/2     Running   0          4m45s   10.244.0.95   sim-seminar6   <none>           <none>
+web-6446575b9-zhvgx   2/2     Running   0          6m30s   10.244.0.70   sim-seminar6   <none>           <none>
+web-6446575b9-zjcd5   2/2     Running   0          6m45s   10.244.0.62   sim-seminar6   <none>           <none>
+web-6446575b9-zwrqk   2/2     Running   0          6m45s   10.244.0.61   sim-seminar6   <none>           <none>
+web-6446575b9-zxj97   2/2     Running   0          6m30s   10.244.0.65   sim-seminar6   <none>           <none>
+NAME           READY   MEMORY_PRESSURE
+sim-seminar6   True    False
+
+===== 2026-11-13 00:28:44 MSK =====
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   0/50      2         50        39         102m
+NAME                  READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+web-6446575b9-27bkh   2/2     Running   0          5m11s   10.244.0.77   sim-seminar6   <none>           <none>
+web-6446575b9-2l6f2   2/2     Running   0          6m41s   10.244.0.72   sim-seminar6   <none>           <none>
+web-6446575b9-52ww4   2/2     Running   0          5m11s   10.244.0.82   sim-seminar6   <none>           <none>
+web-6446575b9-5t4jw   2/2     Running   0          5m11s   10.244.0.85   sim-seminar6   <none>           <none>
+web-6446575b9-66ffd   2/2     Running   0          5m11s   10.244.0.78   sim-seminar6   <none>           <none>
+web-6446575b9-6wrbv   2/2     Running   0          4m56s   10.244.0.87   sim-seminar6   <none>           <none>
+web-6446575b9-7mz2x   2/2     Running   0          6m56s   10.244.0.64   sim-seminar6   <none>           <none>
+web-6446575b9-7th4r   2/2     Running   0          5m11s   10.244.0.80   sim-seminar6   <none>           <none>
+web-6446575b9-859bl   2/2     Running   0          6m26s   10.244.0.74   sim-seminar6   <none>           <none>
+web-6446575b9-8krxx   2/2     Running   0          5m11s   10.244.0.75   sim-seminar6   <none>           <none>
+web-6446575b9-955j4   2/2     Running   0          4m56s   10.244.0.86   sim-seminar6   <none>           <none>
+web-6446575b9-9np8f   2/2     Running   0          114m    10.244.0.9    sim-seminar6   <none>           <none>
+web-6446575b9-bmmb2   2/2     Running   0          7m11s   10.244.0.60   sim-seminar6   <none>           <none>
+web-6446575b9-gbgb7   2/2     Running   0          5m11s   10.244.0.83   sim-seminar6   <none>           <none>
+web-6446575b9-gdt9c   2/2     Running   0          4m56s   10.244.0.93   sim-seminar6   <none>           <none>
+web-6446575b9-gz2rz   2/2     Running   0          4m56s   10.244.0.89   sim-seminar6   <none>           <none>
+web-6446575b9-hl26z   2/2     Running   0          6m26s   10.244.0.73   sim-seminar6   <none>           <none>
+web-6446575b9-hrkn4   2/2     Running   0          4m56s   10.244.0.91   sim-seminar6   <none>           <none>
+web-6446575b9-jj5v4   2/2     Running   0          114m    10.244.0.10   sim-seminar6   <none>           <none>
+web-6446575b9-jv5nl   2/2     Running   0          6m41s   10.244.0.71   sim-seminar6   <none>           <none>
+web-6446575b9-kp224   2/2     Running   0          6m41s   10.244.0.67   sim-seminar6   <none>           <none>
+web-6446575b9-kvqgv   2/2     Running   0          5m11s   10.244.0.76   sim-seminar6   <none>           <none>
+web-6446575b9-l47vb   2/2     Running   0          6m41s   10.244.0.69   sim-seminar6   <none>           <none>
+web-6446575b9-llcds   2/2     Running   0          5m11s   10.244.0.79   sim-seminar6   <none>           <none>
+web-6446575b9-lljmf   2/2     Running   0          6m41s   10.244.0.68   sim-seminar6   <none>           <none>
+web-6446575b9-mj6wx   2/2     Running   0          6m56s   10.244.0.63   sim-seminar6   <none>           <none>
+web-6446575b9-nshr5   2/2     Running   0          4m56s   10.244.0.88   sim-seminar6   <none>           <none>
+web-6446575b9-p4r2n   2/2     Running   0          4m56s   10.244.0.90   sim-seminar6   <none>           <none>
+web-6446575b9-p96mx   2/2     Running   0          7m11s   10.244.0.59   sim-seminar6   <none>           <none>
+web-6446575b9-pgxql   2/2     Running   0          6m41s   10.244.0.66   sim-seminar6   <none>           <none>
+web-6446575b9-r7b5f   2/2     Running   0          4m56s   10.244.0.92   sim-seminar6   <none>           <none>
+web-6446575b9-t7c7l   2/2     Running   0          5m11s   10.244.0.84   sim-seminar6   <none>           <none>
+web-6446575b9-vcl87   2/2     Running   0          4m56s   10.244.0.94   sim-seminar6   <none>           <none>
+web-6446575b9-wbspq   2/2     Running   0          5m11s   10.244.0.81   sim-seminar6   <none>           <none>
+web-6446575b9-wthkl   2/2     Running   0          4m56s   10.244.0.95   sim-seminar6   <none>           <none>
+web-6446575b9-zhvgx   2/2     Running   0          6m41s   10.244.0.70   sim-seminar6   <none>           <none>
+web-6446575b9-zjcd5   2/2     Running   0          6m56s   10.244.0.62   sim-seminar6   <none>           <none>
+web-6446575b9-zwrqk   2/2     Running   0          6m56s   10.244.0.61   sim-seminar6   <none>           <none>
+web-6446575b9-zxj97   2/2     Running   0          6m41s   10.244.0.65   sim-seminar6   <none>           <none>
+NAME           READY   MEMORY_PRESSURE
+sim-seminar6   True    False
+
+===== 2026-11-13 00:28:55 MSK =====
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   52m/50    2         50        39         102m
+NAME                  READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+web-6446575b9-27bkh   2/2     Running   0          5m21s   10.244.0.77   sim-seminar6   <none>           <none>
+web-6446575b9-2l6f2   2/2     Running   0          6m51s   10.244.0.72   sim-seminar6   <none>           <none>
+web-6446575b9-52ww4   2/2     Running   0          5m21s   10.244.0.82   sim-seminar6   <none>           <none>
+web-6446575b9-5t4jw   2/2     Running   0          5m21s   10.244.0.85   sim-seminar6   <none>           <none>
+web-6446575b9-66ffd   2/2     Running   0          5m21s   10.244.0.78   sim-seminar6   <none>           <none>
+web-6446575b9-6wrbv   2/2     Running   0          5m6s    10.244.0.87   sim-seminar6   <none>           <none>
+web-6446575b9-7mz2x   2/2     Running   0          7m6s    10.244.0.64   sim-seminar6   <none>           <none>
+web-6446575b9-7th4r   2/2     Running   0          5m21s   10.244.0.80   sim-seminar6   <none>           <none>
+web-6446575b9-859bl   2/2     Running   0          6m36s   10.244.0.74   sim-seminar6   <none>           <none>
+web-6446575b9-8krxx   2/2     Running   0          5m21s   10.244.0.75   sim-seminar6   <none>           <none>
+web-6446575b9-955j4   2/2     Running   0          5m6s    10.244.0.86   sim-seminar6   <none>           <none>
+web-6446575b9-9np8f   2/2     Running   0          115m    10.244.0.9    sim-seminar6   <none>           <none>
+web-6446575b9-bmmb2   2/2     Running   0          7m21s   10.244.0.60   sim-seminar6   <none>           <none>
+web-6446575b9-gbgb7   2/2     Running   0          5m21s   10.244.0.83   sim-seminar6   <none>           <none>
+web-6446575b9-gdt9c   2/2     Running   0          5m6s    10.244.0.93   sim-seminar6   <none>           <none>
+web-6446575b9-gz2rz   2/2     Running   0          5m6s    10.244.0.89   sim-seminar6   <none>           <none>
+web-6446575b9-hl26z   2/2     Running   0          6m36s   10.244.0.73   sim-seminar6   <none>           <none>
+web-6446575b9-hrkn4   2/2     Running   0          5m6s    10.244.0.91   sim-seminar6   <none>           <none>
+web-6446575b9-jj5v4   2/2     Running   0          115m    10.244.0.10   sim-seminar6   <none>           <none>
+web-6446575b9-jv5nl   2/2     Running   0          6m51s   10.244.0.71   sim-seminar6   <none>           <none>
+web-6446575b9-kp224   2/2     Running   0          6m51s   10.244.0.67   sim-seminar6   <none>           <none>
+web-6446575b9-kvqgv   2/2     Running   0          5m21s   10.244.0.76   sim-seminar6   <none>           <none>
+web-6446575b9-l47vb   2/2     Running   0          6m51s   10.244.0.69   sim-seminar6   <none>           <none>
+web-6446575b9-llcds   2/2     Running   0          5m21s   10.244.0.79   sim-seminar6   <none>           <none>
+web-6446575b9-lljmf   2/2     Running   0          6m51s   10.244.0.68   sim-seminar6   <none>           <none>
+web-6446575b9-mj6wx   2/2     Running   0          7m6s    10.244.0.63   sim-seminar6   <none>           <none>
+web-6446575b9-nshr5   2/2     Running   0          5m6s    10.244.0.88   sim-seminar6   <none>           <none>
+web-6446575b9-p4r2n   2/2     Running   0          5m6s    10.244.0.90   sim-seminar6   <none>           <none>
+web-6446575b9-p96mx   2/2     Running   0          7m21s   10.244.0.59   sim-seminar6   <none>           <none>
+web-6446575b9-pgxql   2/2     Running   0          6m51s   10.244.0.66   sim-seminar6   <none>           <none>
+web-6446575b9-r7b5f   2/2     Running   0          5m6s    10.244.0.92   sim-seminar6   <none>           <none>
+web-6446575b9-t7c7l   2/2     Running   0          5m21s   10.244.0.84   sim-seminar6   <none>           <none>
+web-6446575b9-vcl87   2/2     Running   0          5m6s    10.244.0.94   sim-seminar6   <none>           <none>
+web-6446575b9-wbspq   2/2     Running   0          5m21s   10.244.0.81   sim-seminar6   <none>           <none>
+web-6446575b9-wthkl   2/2     Running   0          5m6s    10.244.0.95   sim-seminar6   <none>           <none>
+web-6446575b9-zhvgx   2/2     Running   0          6m51s   10.244.0.70   sim-seminar6   <none>           <none>
+web-6446575b9-zjcd5   2/2     Running   0          7m6s    10.244.0.62   sim-seminar6   <none>           <none>
+web-6446575b9-zwrqk   2/2     Running   0          7m6s    10.244.0.61   sim-seminar6   <none>           <none>
+web-6446575b9-zxj97   2/2     Running   0          6m51s   10.244.0.65   sim-seminar6   <none>           <none>
+NAME           READY   MEMORY_PRESSURE
+sim-seminar6   True    False
+
+===== 2026-11-13 00:29:05 MSK =====
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   52m/50    2         50        39         102m
+NAME                  READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+web-6446575b9-27bkh   2/2     Running   0          5m31s   10.244.0.77   sim-seminar6   <none>           <none>
+web-6446575b9-2l6f2   2/2     Running   0          7m1s    10.244.0.72   sim-seminar6   <none>           <none>
+web-6446575b9-52ww4   2/2     Running   0          5m31s   10.244.0.82   sim-seminar6   <none>           <none>
+web-6446575b9-5t4jw   2/2     Running   0          5m31s   10.244.0.85   sim-seminar6   <none>           <none>
+web-6446575b9-66ffd   2/2     Running   0          5m31s   10.244.0.78   sim-seminar6   <none>           <none>
+web-6446575b9-6wrbv   2/2     Running   0          5m16s   10.244.0.87   sim-seminar6   <none>           <none>
+web-6446575b9-7mz2x   2/2     Running   0          7m16s   10.244.0.64   sim-seminar6   <none>           <none>
+web-6446575b9-7th4r   2/2     Running   0          5m31s   10.244.0.80   sim-seminar6   <none>           <none>
+web-6446575b9-859bl   2/2     Running   0          6m46s   10.244.0.74   sim-seminar6   <none>           <none>
+web-6446575b9-8krxx   2/2     Running   0          5m31s   10.244.0.75   sim-seminar6   <none>           <none>
+web-6446575b9-955j4   2/2     Running   0          5m16s   10.244.0.86   sim-seminar6   <none>           <none>
+web-6446575b9-9np8f   2/2     Running   0          115m    10.244.0.9    sim-seminar6   <none>           <none>
+web-6446575b9-bmmb2   2/2     Running   0          7m31s   10.244.0.60   sim-seminar6   <none>           <none>
+web-6446575b9-gbgb7   2/2     Running   0          5m31s   10.244.0.83   sim-seminar6   <none>           <none>
+web-6446575b9-gdt9c   2/2     Running   0          5m16s   10.244.0.93   sim-seminar6   <none>           <none>
+web-6446575b9-gz2rz   2/2     Running   0          5m16s   10.244.0.89   sim-seminar6   <none>           <none>
+web-6446575b9-hl26z   2/2     Running   0          6m46s   10.244.0.73   sim-seminar6   <none>           <none>
+web-6446575b9-hrkn4   2/2     Running   0          5m16s   10.244.0.91   sim-seminar6   <none>           <none>
+web-6446575b9-jj5v4   2/2     Running   0          115m    10.244.0.10   sim-seminar6   <none>           <none>
+web-6446575b9-jv5nl   2/2     Running   0          7m1s    10.244.0.71   sim-seminar6   <none>           <none>
+web-6446575b9-kp224   2/2     Running   0          7m1s    10.244.0.67   sim-seminar6   <none>           <none>
+web-6446575b9-kvqgv   2/2     Running   0          5m31s   10.244.0.76   sim-seminar6   <none>           <none>
+web-6446575b9-l47vb   2/2     Running   0          7m1s    10.244.0.69   sim-seminar6   <none>           <none>
+web-6446575b9-llcds   2/2     Running   0          5m31s   10.244.0.79   sim-seminar6   <none>           <none>
+web-6446575b9-lljmf   2/2     Running   0          7m1s    10.244.0.68   sim-seminar6   <none>           <none>
+web-6446575b9-mj6wx   2/2     Running   0          7m16s   10.244.0.63   sim-seminar6   <none>           <none>
+web-6446575b9-nshr5   2/2     Running   0          5m16s   10.244.0.88   sim-seminar6   <none>           <none>
+web-6446575b9-p4r2n   2/2     Running   0          5m16s   10.244.0.90   sim-seminar6   <none>           <none>
+web-6446575b9-p96mx   2/2     Running   0          7m31s   10.244.0.59   sim-seminar6   <none>           <none>
+web-6446575b9-pgxql   2/2     Running   0          7m1s    10.244.0.66   sim-seminar6   <none>           <none>
+web-6446575b9-r7b5f   2/2     Running   0          5m16s   10.244.0.92   sim-seminar6   <none>           <none>
+web-6446575b9-t7c7l   2/2     Running   0          5m31s   10.244.0.84   sim-seminar6   <none>           <none>
+web-6446575b9-vcl87   2/2     Running   0          5m16s   10.244.0.94   sim-seminar6   <none>           <none>
+web-6446575b9-wbspq   2/2     Running   0          5m31s   10.244.0.81   sim-seminar6   <none>           <none>
+web-6446575b9-wthkl   2/2     Running   0          5m16s   10.244.0.95   sim-seminar6   <none>           <none>
+web-6446575b9-zhvgx   2/2     Running   0          7m1s    10.244.0.70   sim-seminar6   <none>           <none>
+web-6446575b9-zjcd5   2/2     Running   0          7m16s   10.244.0.62   sim-seminar6   <none>           <none>
+web-6446575b9-zwrqk   2/2     Running   0          7m16s   10.244.0.61   sim-seminar6   <none>           <none>
+web-6446575b9-zxj97   2/2     Running   0          7m1s    10.244.0.65   sim-seminar6   <none>           <none>
+NAME           READY   MEMORY_PRESSURE
+sim-seminar6   True    False
+
+===== 2026-11-13 00:29:15 MSK =====
+NAME   REFERENCE        TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   10197m/50   2         50        39         102m
+NAME                  READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+web-6446575b9-27bkh   2/2     Running   0          5m41s   10.244.0.77   sim-seminar6   <none>           <none>
+web-6446575b9-2l6f2   2/2     Running   0          7m11s   10.244.0.72   sim-seminar6   <none>           <none>
+web-6446575b9-52ww4   2/2     Running   0          5m41s   10.244.0.82   sim-seminar6   <none>           <none>
+web-6446575b9-5t4jw   2/2     Running   0          5m41s   10.244.0.85   sim-seminar6   <none>           <none>
+web-6446575b9-66ffd   2/2     Running   0          5m41s   10.244.0.78   sim-seminar6   <none>           <none>
+web-6446575b9-6wrbv   2/2     Running   0          5m26s   10.244.0.87   sim-seminar6   <none>           <none>
+web-6446575b9-7mz2x   2/2     Running   0          7m26s   10.244.0.64   sim-seminar6   <none>           <none>
+web-6446575b9-7th4r   2/2     Running   0          5m41s   10.244.0.80   sim-seminar6   <none>           <none>
+web-6446575b9-859bl   2/2     Running   0          6m56s   10.244.0.74   sim-seminar6   <none>           <none>
+web-6446575b9-8krxx   2/2     Running   0          5m41s   10.244.0.75   sim-seminar6   <none>           <none>
+web-6446575b9-955j4   2/2     Running   0          5m26s   10.244.0.86   sim-seminar6   <none>           <none>
+web-6446575b9-9np8f   2/2     Running   0          115m    10.244.0.9    sim-seminar6   <none>           <none>
+web-6446575b9-bmmb2   2/2     Running   0          7m41s   10.244.0.60   sim-seminar6   <none>           <none>
+web-6446575b9-gbgb7   2/2     Running   0          5m41s   10.244.0.83   sim-seminar6   <none>           <none>
+web-6446575b9-gdt9c   2/2     Running   0          5m26s   10.244.0.93   sim-seminar6   <none>           <none>
+web-6446575b9-gz2rz   2/2     Running   0          5m26s   10.244.0.89   sim-seminar6   <none>           <none>
+web-6446575b9-hl26z   2/2     Running   0          6m56s   10.244.0.73   sim-seminar6   <none>           <none>
+web-6446575b9-hrkn4   2/2     Running   0          5m26s   10.244.0.91   sim-seminar6   <none>           <none>
+web-6446575b9-jj5v4   2/2     Running   0          115m    10.244.0.10   sim-seminar6   <none>           <none>
+web-6446575b9-jv5nl   2/2     Running   0          7m11s   10.244.0.71   sim-seminar6   <none>           <none>
+web-6446575b9-kp224   2/2     Running   0          7m11s   10.244.0.67   sim-seminar6   <none>           <none>
+web-6446575b9-kvqgv   2/2     Running   0          5m41s   10.244.0.76   sim-seminar6   <none>           <none>
+web-6446575b9-l47vb   2/2     Running   0          7m11s   10.244.0.69   sim-seminar6   <none>           <none>
+web-6446575b9-llcds   2/2     Running   0          5m41s   10.244.0.79   sim-seminar6   <none>           <none>
+web-6446575b9-lljmf   2/2     Running   0          7m11s   10.244.0.68   sim-seminar6   <none>           <none>
+web-6446575b9-mj6wx   2/2     Running   0          7m26s   10.244.0.63   sim-seminar6   <none>           <none>
+web-6446575b9-nshr5   2/2     Running   0          5m26s   10.244.0.88   sim-seminar6   <none>           <none>
+web-6446575b9-p4r2n   2/2     Running   0          5m26s   10.244.0.90   sim-seminar6   <none>           <none>
+web-6446575b9-p96mx   2/2     Running   0          7m41s   10.244.0.59   sim-seminar6   <none>           <none>
+web-6446575b9-pgxql   2/2     Running   0          7m11s   10.244.0.66   sim-seminar6   <none>           <none>
+web-6446575b9-r7b5f   2/2     Running   0          5m26s   10.244.0.92   sim-seminar6   <none>           <none>
+web-6446575b9-t7c7l   2/2     Running   0          5m41s   10.244.0.84   sim-seminar6   <none>           <none>
+web-6446575b9-vcl87   2/2     Running   0          5m26s   10.244.0.94   sim-seminar6   <none>           <none>
+web-6446575b9-wbspq   2/2     Running   0          5m41s   10.244.0.81   sim-seminar6   <none>           <none>
+web-6446575b9-wthkl   2/2     Running   0          5m26s   10.244.0.95   sim-seminar6   <none>           <none>
+web-6446575b9-zhvgx   2/2     Running   0          7m11s   10.244.0.70   sim-seminar6   <none>           <none>
+web-6446575b9-zjcd5   2/2     Running   0          7m26s   10.244.0.62   sim-seminar6   <none>           <none>
+web-6446575b9-zwrqk   2/2     Running   0          7m26s   10.244.0.61   sim-seminar6   <none>           <none>
+web-6446575b9-zxj97   2/2     Running   0          7m11s   10.244.0.65   sim-seminar6   <none>           <none>
+NAME           READY   MEMORY_PRESSURE
+sim-seminar6   True    False
+
+===== 2026-11-13 00:29:25 MSK =====
+NAME   REFERENCE        TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   27373m/50   2         50        39         102m
+NAME                  READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+web-6446575b9-27bkh   2/2     Running   0          5m51s   10.244.0.77   sim-seminar6   <none>           <none>
+web-6446575b9-2l6f2   2/2     Running   0          7m21s   10.244.0.72   sim-seminar6   <none>           <none>
+web-6446575b9-52ww4   2/2     Running   0          5m51s   10.244.0.82   sim-seminar6   <none>           <none>
+web-6446575b9-5t4jw   2/2     Running   0          5m51s   10.244.0.85   sim-seminar6   <none>           <none>
+web-6446575b9-66ffd   2/2     Running   0          5m51s   10.244.0.78   sim-seminar6   <none>           <none>
+web-6446575b9-6wrbv   2/2     Running   0          5m36s   10.244.0.87   sim-seminar6   <none>           <none>
+web-6446575b9-7mz2x   2/2     Running   0          7m36s   10.244.0.64   sim-seminar6   <none>           <none>
+web-6446575b9-7th4r   2/2     Running   0          5m51s   10.244.0.80   sim-seminar6   <none>           <none>
+web-6446575b9-859bl   2/2     Running   0          7m6s    10.244.0.74   sim-seminar6   <none>           <none>
+web-6446575b9-8krxx   2/2     Running   0          5m51s   10.244.0.75   sim-seminar6   <none>           <none>
+web-6446575b9-955j4   2/2     Running   0          5m36s   10.244.0.86   sim-seminar6   <none>           <none>
+web-6446575b9-9np8f   2/2     Running   0          115m    10.244.0.9    sim-seminar6   <none>           <none>
+web-6446575b9-bmmb2   2/2     Running   0          7m51s   10.244.0.60   sim-seminar6   <none>           <none>
+web-6446575b9-gbgb7   2/2     Running   0          5m51s   10.244.0.83   sim-seminar6   <none>           <none>
+web-6446575b9-gdt9c   2/2     Running   0          5m36s   10.244.0.93   sim-seminar6   <none>           <none>
+web-6446575b9-gz2rz   2/2     Running   0          5m36s   10.244.0.89   sim-seminar6   <none>           <none>
+web-6446575b9-hl26z   2/2     Running   0          7m6s    10.244.0.73   sim-seminar6   <none>           <none>
+web-6446575b9-hrkn4   2/2     Running   0          5m36s   10.244.0.91   sim-seminar6   <none>           <none>
+web-6446575b9-jj5v4   2/2     Running   0          115m    10.244.0.10   sim-seminar6   <none>           <none>
+web-6446575b9-jv5nl   2/2     Running   0          7m21s   10.244.0.71   sim-seminar6   <none>           <none>
+web-6446575b9-kp224   2/2     Running   0          7m21s   10.244.0.67   sim-seminar6   <none>           <none>
+web-6446575b9-kvqgv   2/2     Running   0          5m51s   10.244.0.76   sim-seminar6   <none>           <none>
+web-6446575b9-l47vb   2/2     Running   0          7m21s   10.244.0.69   sim-seminar6   <none>           <none>
+web-6446575b9-llcds   2/2     Running   0          5m51s   10.244.0.79   sim-seminar6   <none>           <none>
+web-6446575b9-lljmf   2/2     Running   0          7m21s   10.244.0.68   sim-seminar6   <none>           <none>
+web-6446575b9-mj6wx   2/2     Running   0          7m36s   10.244.0.63   sim-seminar6   <none>           <none>
+web-6446575b9-nshr5   2/2     Running   0          5m36s   10.244.0.88   sim-seminar6   <none>           <none>
+web-6446575b9-p4r2n   2/2     Running   0          5m36s   10.244.0.90   sim-seminar6   <none>           <none>
+web-6446575b9-p96mx   2/2     Running   0          7m51s   10.244.0.59   sim-seminar6   <none>           <none>
+web-6446575b9-pgxql   2/2     Running   0          7m21s   10.244.0.66   sim-seminar6   <none>           <none>
+web-6446575b9-r7b5f   2/2     Running   0          5m36s   10.244.0.92   sim-seminar6   <none>           <none>
+web-6446575b9-t7c7l   2/2     Running   0          5m51s   10.244.0.84   sim-seminar6   <none>           <none>
+web-6446575b9-vcl87   2/2     Running   0          5m36s   10.244.0.94   sim-seminar6   <none>           <none>
+web-6446575b9-wbspq   2/2     Running   0          5m51s   10.244.0.81   sim-seminar6   <none>           <none>
+web-6446575b9-wthkl   2/2     Running   0          5m36s   10.244.0.95   sim-seminar6   <none>           <none>
+web-6446575b9-zhvgx   2/2     Running   0          7m21s   10.244.0.70   sim-seminar6   <none>           <none>
+web-6446575b9-zjcd5   2/2     Running   0          7m36s   10.244.0.62   sim-seminar6   <none>           <none>
+web-6446575b9-zwrqk   2/2     Running   0          7m36s   10.244.0.61   sim-seminar6   <none>           <none>
+web-6446575b9-zxj97   2/2     Running   0          7m21s   10.244.0.65   sim-seminar6   <none>           <none>
+NAME           READY   MEMORY_PRESSURE
+sim-seminar6   True    False
+
+===== 2026-11-13 00:29:36 MSK =====
+NAME   REFERENCE        TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   44486m/50   2         50        39         102m
+NAME                  READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+web-6446575b9-27bkh   2/2     Running   0          6m2s    10.244.0.77   sim-seminar6   <none>           <none>
+web-6446575b9-2l6f2   2/2     Running   0          7m32s   10.244.0.72   sim-seminar6   <none>           <none>
+web-6446575b9-52ww4   2/2     Running   0          6m2s    10.244.0.82   sim-seminar6   <none>           <none>
+web-6446575b9-5t4jw   2/2     Running   0          6m2s    10.244.0.85   sim-seminar6   <none>           <none>
+web-6446575b9-66ffd   2/2     Running   0          6m2s    10.244.0.78   sim-seminar6   <none>           <none>
+web-6446575b9-6wrbv   2/2     Running   0          5m47s   10.244.0.87   sim-seminar6   <none>           <none>
+web-6446575b9-7mz2x   2/2     Running   0          7m47s   10.244.0.64   sim-seminar6   <none>           <none>
+web-6446575b9-7th4r   2/2     Running   0          6m2s    10.244.0.80   sim-seminar6   <none>           <none>
+web-6446575b9-859bl   2/2     Running   0          7m17s   10.244.0.74   sim-seminar6   <none>           <none>
+web-6446575b9-8krxx   2/2     Running   0          6m2s    10.244.0.75   sim-seminar6   <none>           <none>
+web-6446575b9-955j4   2/2     Running   0          5m47s   10.244.0.86   sim-seminar6   <none>           <none>
+web-6446575b9-9np8f   2/2     Running   0          115m    10.244.0.9    sim-seminar6   <none>           <none>
+web-6446575b9-bmmb2   2/2     Running   0          8m2s    10.244.0.60   sim-seminar6   <none>           <none>
+web-6446575b9-gbgb7   2/2     Running   0          6m2s    10.244.0.83   sim-seminar6   <none>           <none>
+web-6446575b9-gdt9c   2/2     Running   0          5m47s   10.244.0.93   sim-seminar6   <none>           <none>
+web-6446575b9-gz2rz   2/2     Running   0          5m47s   10.244.0.89   sim-seminar6   <none>           <none>
+web-6446575b9-hl26z   2/2     Running   0          7m17s   10.244.0.73   sim-seminar6   <none>           <none>
+web-6446575b9-hrkn4   2/2     Running   0          5m47s   10.244.0.91   sim-seminar6   <none>           <none>
+web-6446575b9-jj5v4   2/2     Running   0          115m    10.244.0.10   sim-seminar6   <none>           <none>
+web-6446575b9-jv5nl   2/2     Running   0          7m32s   10.244.0.71   sim-seminar6   <none>           <none>
+web-6446575b9-kp224   2/2     Running   0          7m32s   10.244.0.67   sim-seminar6   <none>           <none>
+web-6446575b9-kvqgv   2/2     Running   0          6m2s    10.244.0.76   sim-seminar6   <none>           <none>
+web-6446575b9-l47vb   2/2     Running   0          7m32s   10.244.0.69   sim-seminar6   <none>           <none>
+web-6446575b9-llcds   2/2     Running   0          6m2s    10.244.0.79   sim-seminar6   <none>           <none>
+web-6446575b9-lljmf   2/2     Running   0          7m32s   10.244.0.68   sim-seminar6   <none>           <none>
+web-6446575b9-mj6wx   2/2     Running   0          7m47s   10.244.0.63   sim-seminar6   <none>           <none>
+web-6446575b9-nshr5   2/2     Running   0          5m47s   10.244.0.88   sim-seminar6   <none>           <none>
+web-6446575b9-p4r2n   2/2     Running   0          5m47s   10.244.0.90   sim-seminar6   <none>           <none>
+web-6446575b9-p96mx   2/2     Running   0          8m2s    10.244.0.59   sim-seminar6   <none>           <none>
+web-6446575b9-pgxql   2/2     Running   0          7m32s   10.244.0.66   sim-seminar6   <none>           <none>
+web-6446575b9-r7b5f   2/2     Running   0          5m47s   10.244.0.92   sim-seminar6   <none>           <none>
+web-6446575b9-t7c7l   2/2     Running   0          6m2s    10.244.0.84   sim-seminar6   <none>           <none>
+web-6446575b9-vcl87   2/2     Running   0          5m47s   10.244.0.94   sim-seminar6   <none>           <none>
+web-6446575b9-wbspq   2/2     Running   0          6m2s    10.244.0.81   sim-seminar6   <none>           <none>
+web-6446575b9-wthkl   2/2     Running   0          5m47s   10.244.0.95   sim-seminar6   <none>           <none>
+web-6446575b9-zhvgx   2/2     Running   0          7m32s   10.244.0.70   sim-seminar6   <none>           <none>
+web-6446575b9-zjcd5   2/2     Running   0          7m47s   10.244.0.62   sim-seminar6   <none>           <none>
+web-6446575b9-zwrqk   2/2     Running   0          7m47s   10.244.0.61   sim-seminar6   <none>           <none>
+web-6446575b9-zxj97   2/2     Running   0          7m32s   10.244.0.65   sim-seminar6   <none>           <none>
+NAME           READY   MEMORY_PRESSURE
+sim-seminar6   True    False
+
+===== 2026-11-13 00:29:46 MSK =====
+NAME   REFERENCE        TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   44486m/50   2         50        39         103m
+NAME                  READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+web-6446575b9-27bkh   2/2     Running   0          6m12s   10.244.0.77   sim-seminar6   <none>           <none>
+web-6446575b9-2l6f2   2/2     Running   0          7m42s   10.244.0.72   sim-seminar6   <none>           <none>
+web-6446575b9-52ww4   2/2     Running   0          6m12s   10.244.0.82   sim-seminar6   <none>           <none>
+web-6446575b9-5t4jw   2/2     Running   0          6m12s   10.244.0.85   sim-seminar6   <none>           <none>
+web-6446575b9-66ffd   2/2     Running   0          6m12s   10.244.0.78   sim-seminar6   <none>           <none>
+web-6446575b9-6wrbv   2/2     Running   0          5m57s   10.244.0.87   sim-seminar6   <none>           <none>
+web-6446575b9-7mz2x   2/2     Running   0          7m57s   10.244.0.64   sim-seminar6   <none>           <none>
+web-6446575b9-7th4r   2/2     Running   0          6m12s   10.244.0.80   sim-seminar6   <none>           <none>
+web-6446575b9-859bl   2/2     Running   0          7m27s   10.244.0.74   sim-seminar6   <none>           <none>
+web-6446575b9-8krxx   2/2     Running   0          6m12s   10.244.0.75   sim-seminar6   <none>           <none>
+web-6446575b9-955j4   2/2     Running   0          5m57s   10.244.0.86   sim-seminar6   <none>           <none>
+web-6446575b9-9np8f   2/2     Running   0          115m    10.244.0.9    sim-seminar6   <none>           <none>
+web-6446575b9-bmmb2   2/2     Running   0          8m12s   10.244.0.60   sim-seminar6   <none>           <none>
+web-6446575b9-gbgb7   2/2     Running   0          6m12s   10.244.0.83   sim-seminar6   <none>           <none>
+web-6446575b9-gdt9c   2/2     Running   0          5m57s   10.244.0.93   sim-seminar6   <none>           <none>
+web-6446575b9-gz2rz   2/2     Running   0          5m57s   10.244.0.89   sim-seminar6   <none>           <none>
+web-6446575b9-hl26z   2/2     Running   0          7m27s   10.244.0.73   sim-seminar6   <none>           <none>
+web-6446575b9-hrkn4   2/2     Running   0          5m57s   10.244.0.91   sim-seminar6   <none>           <none>
+web-6446575b9-jj5v4   2/2     Running   0          115m    10.244.0.10   sim-seminar6   <none>           <none>
+web-6446575b9-jv5nl   2/2     Running   0          7m42s   10.244.0.71   sim-seminar6   <none>           <none>
+web-6446575b9-kp224   2/2     Running   0          7m42s   10.244.0.67   sim-seminar6   <none>           <none>
+web-6446575b9-kvqgv   2/2     Running   0          6m12s   10.244.0.76   sim-seminar6   <none>           <none>
+web-6446575b9-l47vb   2/2     Running   0          7m42s   10.244.0.69   sim-seminar6   <none>           <none>
+web-6446575b9-llcds   2/2     Running   0          6m12s   10.244.0.79   sim-seminar6   <none>           <none>
+web-6446575b9-lljmf   2/2     Running   0          7m42s   10.244.0.68   sim-seminar6   <none>           <none>
+web-6446575b9-mj6wx   2/2     Running   0          7m57s   10.244.0.63   sim-seminar6   <none>           <none>
+web-6446575b9-nshr5   2/2     Running   0          5m57s   10.244.0.88   sim-seminar6   <none>           <none>
+web-6446575b9-p4r2n   2/2     Running   0          5m57s   10.244.0.90   sim-seminar6   <none>           <none>
+web-6446575b9-p96mx   2/2     Running   0          8m12s   10.244.0.59   sim-seminar6   <none>           <none>
+web-6446575b9-pgxql   2/2     Running   0          7m42s   10.244.0.66   sim-seminar6   <none>           <none>
+web-6446575b9-r7b5f   2/2     Running   0          5m57s   10.244.0.92   sim-seminar6   <none>           <none>
+web-6446575b9-t7c7l   2/2     Running   0          6m12s   10.244.0.84   sim-seminar6   <none>           <none>
+web-6446575b9-vcl87   2/2     Running   0          5m57s   10.244.0.94   sim-seminar6   <none>           <none>
+web-6446575b9-wbspq   2/2     Running   0          6m12s   10.244.0.81   sim-seminar6   <none>           <none>
+web-6446575b9-wthkl   2/2     Running   0          5m57s   10.244.0.95   sim-seminar6   <none>           <none>
+web-6446575b9-zhvgx   2/2     Running   0          7m42s   10.244.0.70   sim-seminar6   <none>           <none>
+web-6446575b9-zjcd5   2/2     Running   0          7m57s   10.244.0.62   sim-seminar6   <none>           <none>
+web-6446575b9-zwrqk   2/2     Running   0          7m57s   10.244.0.61   sim-seminar6   <none>           <none>
+web-6446575b9-zxj97   2/2     Running   0          7m42s   10.244.0.65   sim-seminar6   <none>           <none>
+NAME           READY   MEMORY_PRESSURE
+sim-seminar6   True    False
+
+===== 2026-11-13 00:29:56 MSK =====
+NAME   REFERENCE        TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   51354m/50   2         50        39         103m
+NAME                  READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+web-6446575b9-27bkh   2/2     Running   0          6m22s   10.244.0.77   sim-seminar6   <none>           <none>
+web-6446575b9-2l6f2   2/2     Running   0          7m52s   10.244.0.72   sim-seminar6   <none>           <none>
+web-6446575b9-52ww4   2/2     Running   0          6m22s   10.244.0.82   sim-seminar6   <none>           <none>
+web-6446575b9-5t4jw   2/2     Running   0          6m22s   10.244.0.85   sim-seminar6   <none>           <none>
+web-6446575b9-66ffd   2/2     Running   0          6m22s   10.244.0.78   sim-seminar6   <none>           <none>
+web-6446575b9-6wrbv   2/2     Running   0          6m7s    10.244.0.87   sim-seminar6   <none>           <none>
+web-6446575b9-7mz2x   2/2     Running   0          8m7s    10.244.0.64   sim-seminar6   <none>           <none>
+web-6446575b9-7th4r   2/2     Running   0          6m22s   10.244.0.80   sim-seminar6   <none>           <none>
+web-6446575b9-859bl   2/2     Running   0          7m37s   10.244.0.74   sim-seminar6   <none>           <none>
+web-6446575b9-8krxx   2/2     Running   0          6m22s   10.244.0.75   sim-seminar6   <none>           <none>
+web-6446575b9-955j4   2/2     Running   0          6m7s    10.244.0.86   sim-seminar6   <none>           <none>
+web-6446575b9-9np8f   2/2     Running   0          116m    10.244.0.9    sim-seminar6   <none>           <none>
+web-6446575b9-bmmb2   2/2     Running   0          8m22s   10.244.0.60   sim-seminar6   <none>           <none>
+web-6446575b9-gbgb7   2/2     Running   0          6m22s   10.244.0.83   sim-seminar6   <none>           <none>
+web-6446575b9-gdt9c   2/2     Running   0          6m7s    10.244.0.93   sim-seminar6   <none>           <none>
+web-6446575b9-gz2rz   2/2     Running   0          6m7s    10.244.0.89   sim-seminar6   <none>           <none>
+web-6446575b9-hl26z   2/2     Running   0          7m37s   10.244.0.73   sim-seminar6   <none>           <none>
+web-6446575b9-hrkn4   2/2     Running   0          6m7s    10.244.0.91   sim-seminar6   <none>           <none>
+web-6446575b9-jj5v4   2/2     Running   0          116m    10.244.0.10   sim-seminar6   <none>           <none>
+web-6446575b9-jv5nl   2/2     Running   0          7m52s   10.244.0.71   sim-seminar6   <none>           <none>
+web-6446575b9-kp224   2/2     Running   0          7m52s   10.244.0.67   sim-seminar6   <none>           <none>
+web-6446575b9-kvqgv   2/2     Running   0          6m22s   10.244.0.76   sim-seminar6   <none>           <none>
+web-6446575b9-l47vb   2/2     Running   0          7m52s   10.244.0.69   sim-seminar6   <none>           <none>
+web-6446575b9-llcds   2/2     Running   0          6m22s   10.244.0.79   sim-seminar6   <none>           <none>
+web-6446575b9-lljmf   2/2     Running   0          7m52s   10.244.0.68   sim-seminar6   <none>           <none>
+web-6446575b9-mj6wx   2/2     Running   0          8m7s    10.244.0.63   sim-seminar6   <none>           <none>
+web-6446575b9-nshr5   2/2     Running   0          6m7s    10.244.0.88   sim-seminar6   <none>           <none>
+web-6446575b9-p4r2n   2/2     Running   0          6m7s    10.244.0.90   sim-seminar6   <none>           <none>
+web-6446575b9-p96mx   2/2     Running   0          8m22s   10.244.0.59   sim-seminar6   <none>           <none>
+web-6446575b9-pgxql   2/2     Running   0          7m52s   10.244.0.66   sim-seminar6   <none>           <none>
+web-6446575b9-r7b5f   2/2     Running   0          6m7s    10.244.0.92   sim-seminar6   <none>           <none>
+web-6446575b9-t7c7l   2/2     Running   0          6m22s   10.244.0.84   sim-seminar6   <none>           <none>
+web-6446575b9-vcl87   2/2     Running   0          6m7s    10.244.0.94   sim-seminar6   <none>           <none>
+web-6446575b9-wbspq   2/2     Running   0          6m22s   10.244.0.81   sim-seminar6   <none>           <none>
+web-6446575b9-wthkl   2/2     Running   0          6m7s    10.244.0.95   sim-seminar6   <none>           <none>
+web-6446575b9-zhvgx   2/2     Running   0          7m52s   10.244.0.70   sim-seminar6   <none>           <none>
+web-6446575b9-zjcd5   2/2     Running   0          8m7s    10.244.0.62   sim-seminar6   <none>           <none>
+web-6446575b9-zwrqk   2/2     Running   0          8m7s    10.244.0.61   sim-seminar6   <none>           <none>
+web-6446575b9-zxj97   2/2     Running   0          7m52s   10.244.0.65   sim-seminar6   <none>           <none>
+NAME           READY   MEMORY_PRESSURE
+sim-seminar6   True    False
+
+===== 2026-11-13 00:30:06 MSK =====
+Unable to connect to the server: net/http: TLS handshake timeout
+Unable to connect to the server: net/http: TLS handshake timeout
+NAME   READY   MEMORY_PRESSURE
+Unable to connect to the server: net/http: TLS handshake timeout
+
+===== 2026-11-13 00:30:46 MSK =====
+Unable to connect to the server: net/http: TLS handshake timeout
+Unable to connect to the server: net/http: TLS handshake timeout
+NAME   READY   MEMORY_PRESSURE
+Unable to connect to the server: net/http: TLS handshake timeout

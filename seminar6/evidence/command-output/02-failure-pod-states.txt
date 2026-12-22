@@ -1,0 +1,7 @@
+Дата (Москва): 2026-11-13 00:48:12 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl get pods -l demo=seminar6-failure -o wide
+
+NAME           READY   STATUS      RESTARTS   AGE     IP       NODE           NOMINATED NODE   READINESS GATES
+oom-demo       0/1     OOMKilled   0          9m12s   <none>   sim-seminar6   <none>           <none>
+pending-demo   0/1     Pending     0          12m     <none>   <none>         <none>           <none>

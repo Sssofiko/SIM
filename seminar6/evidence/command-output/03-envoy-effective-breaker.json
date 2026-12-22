@@ -1,0 +1,23 @@
+[
+  {
+    "name": "outbound|80||web.default.svc.cluster.local",
+    "circuitBreakers": {
+      "thresholds": [
+        {
+          "maxConnections": 100,
+          "maxPendingRequests": 50,
+          "maxRequests": 4294967295,
+          "maxRetries": 4294967295
+        }
+      ]
+    },
+    "outlierDetection": {
+      "consecutive5xx": 5,
+      "interval": "10s",
+      "baseEjectionTime": "30s",
+      "maxEjectionPercent": 50,
+      "enforcingConsecutive5xx": 100,
+      "enforcingSuccessRate": 0
+    }
+  }
+]

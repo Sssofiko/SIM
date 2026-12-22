@@ -1,0 +1,87 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  annotations:
+    deployment.kubernetes.io/desired-replicas: "10"
+    deployment.kubernetes.io/max-replicas: "13"
+    deployment.kubernetes.io/revision: "5"
+  creationTimestamp: "2026-11-12T23:16:13Z"
+  generation: 11
+  labels:
+    app: web
+    pod-template-hash: 77c8cf8984
+  name: web-77c8cf8984
+  namespace: default
+  ownerReferences:
+  - apiVersion: apps/v1
+    blockOwnerDeletion: true
+    controller: true
+    kind: Deployment
+    name: web
+    uid: dd2a9774-7556-4aa6-9556-996d6cd3ebc3
+  resourceVersion: "30382"
+  uid: 263b680d-7711-4961-9219-5a15e2372e30
+spec:
+  replicas: 0
+  selector:
+    matchLabels:
+      app: web
+      pod-template-hash: 77c8cf8984
+  template:
+    metadata:
+      annotations:
+        seminar6.example/memory-heavy: 180Mi-per-web-pod
+      labels:
+        app: web
+        pod-template-hash: 77c8cf8984
+    spec:
+      containers:
+      - args:
+        - |
+          dd if=/dev/zero of=/memory/ballast bs=1M count=180 2>/dev/null
+          exec nginx -g 'daemon off;'
+        command:
+        - /bin/sh
+        - -c
+        image: nginx:alpine
+        imagePullPolicy: IfNotPresent
+        name: app
+        ports:
+        - containerPort: 80
+          name: http
+          protocol: TCP
+        readinessProbe:
+          failureThreshold: 3
+          httpGet:
+            path: /
+            port: http
+            scheme: HTTP
+          periodSeconds: 5
+          successThreshold: 1
+          timeoutSeconds: 1
+        resources:
+          limits:
+            cpu: 500m
+            memory: 128Mi
+          requests:
+            cpu: 100m
+            memory: 64Mi
+        terminationMessagePath: /dev/termination-log
+        terminationMessagePolicy: File
+        volumeMounts:
+        - mountPath: /memory
+          name: ballast
+      dnsPolicy: ClusterFirst
+      restartPolicy: Always
+      schedulerName: default-scheduler
+      securityContext: {}
+      terminationGracePeriodSeconds: 30
+      volumes:
+      - emptyDir:
+          medium: Memory
+          sizeLimit: 192Mi
+        name: ballast
+status:
+  observedGeneration: 11
+  replicas: 0
+  terminatingReplicas: 0

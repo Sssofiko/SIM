@@ -1,0 +1,6 @@
+Дата (Москва): 2026-11-12 22:17:19 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl get nodes -o wide
+
+NAME           STATUS     ROLES           AGE   VERSION   INTERNAL-IP    EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION            CONTAINER-RUNTIME
+sim-seminar6   NotReady   control-plane   23s   v1.37.0   192.168.49.2   <none>        Debian GNU/Linux 12 (bookworm)   7.0.14-linuxkit (arm64)   containerd://2.3.4

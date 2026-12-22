@@ -1,0 +1,9 @@
+СЕМИНАР 7 — текущее состояние алерта HighErrorRate
+
+$ curl -s http://localhost:9090/api/v1/alerts | python3 -c ...
+HighErrorRate firing critical
+
+$ docker compose logs --tail=10 webhook
+
+ПРОВЕРКА ЗАВЕРШЕНА
+sofiaberdus@sofiaberdus-osx ~ % 

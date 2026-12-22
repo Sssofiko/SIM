@@ -1,0 +1,21 @@
+СЕМИНАР 7 — пять контейнеров и работающий стенд
+
+$ docker compose ps
+NAME                            IMAGE                       COMMAND                  SERVICE        CREATED          STATUS          PORTS
+seminar7-stand-alertmanager-1   prom/alertmanager:v0.27.0   "/bin/alertmanager -…"   alertmanager   12 minutes ago   Up 12 minutes   0.0.0.0:9093->9093/tcp, [::]:9093->9093/tcp
+seminar7-stand-app-1            python:3.12-alpine          "python /app/app.py"     app            12 minutes ago   Up 12 minutes   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
+seminar7-stand-nginx-1          nginx:alpine                "/docker-entrypoint.…"   nginx          12 minutes ago   Up 9 minutes    0.0.0.0:8443->443/tcp, [::]:8443->443/tcp
+seminar7-stand-prometheus-1     prom/prometheus:v2.54.1     "/bin/prometheus --c…"   prometheus     12 minutes ago   Up 12 minutes   0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp
+seminar7-stand-webhook-1        python:3.12-alpine          "python /app/webhook…"   webhook        12 minutes ago   Up 12 minutes   
+
+$ curl http://localhost:8000/
+ok
+
+$ curl -k --cert certs/client.crt --key certs/client.key https://localhost:8443/
+ok
+
+$ curl -s http://localhost:9090/api/v1/rules | python3 -c ...
+HighErrorRate ok inactive
+
+ПРОВЕРКА ЗАВЕРШЕНА
+sofiaberdus@sofiaberdus-osx ~ % 

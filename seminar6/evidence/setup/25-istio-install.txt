@@ -1,0 +1,31 @@
+Дата (Москва): 2026-11-12 22:32:06 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh istioctl install --set profile=demo -y
+
+        |\          
+        | \         
+        |  \        
+        |   \       
+      /||    \      
+     / ||     \     
+    /  ||      \    
+   /   ||       \   
+  /    ||        \  
+ /     ||         \ 
+/______||__________\
+____________________
+  \__       _____/  
+     \_____/        
+
+
+- Processing resources for Istio core.
+✔ Istio core installed ⛵️
+- Processing resources for Istiod.
+- Processing resources for Istiod. Waiting for Deployment/istio-system/istiod
+✔ Istiod installed 🧠
+- Processing resources for Egress gateways, Ingress gateways.
+- Processing resources for Egress gateways, Ingress gateways. Waiting for Deployment/istio-system...
+✔ Ingress gateways installed 🛬
+✔ Egress gateways installed 🛫
+- Pruning removed resources
+✔ Installation complete

@@ -1,0 +1,7 @@
+СЕМИНАР 7 — окно for: 30s перед срабатыванием
+
+$ curl -s http://localhost:9090/api/v1/alerts | python3 -c ...
+HighErrorRate pending critical
+
+ПРОВЕРКА ЗАВЕРШЕНА
+sofiaberdus@sofiaberdus-osx ~ % 

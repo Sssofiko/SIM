@@ -38,6 +38,14 @@ CREATE TABLE IF NOT EXISTS app_meta (
     value TEXT NOT NULL
 );
 
+CREATE TABLE IF NOT EXISTS app_users (
+    username TEXT PRIMARY KEY CHECK (username ~ '^[A-Za-z0-9._-]{3,32}$'),
+    password_hash TEXT NOT NULL,
+    role TEXT NOT NULL CHECK (role IN ('viewer', 'editor', 'admin')),
+    active BOOLEAN NOT NULL DEFAULT TRUE,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+
 UPDATE incidents
 SET title = 'Сбой доступа к порталу',
     description = 'После смены пароля пользователь не смог войти в портал.'

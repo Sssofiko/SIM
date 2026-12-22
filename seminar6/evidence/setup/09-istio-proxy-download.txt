@@ -1,0 +1,26 @@
+Дата (Москва): 2026-11-12 22:10:52 MSK
+Хост: sofiaberdus-osx
+Команда: python3 seminar6/tools/pull_dockerhub_parallel.py istio/proxyv2 1.32.0 /private/tmp/sim-istio-proxy.tar
+
+downloading sha256:31a08f0676e4c161df9288cf5bb9558865129eb3c86963bbf1b69ccd80944995 (4427 bytes, 24 connections)
+  1/1 parts in 4s
+verified sha256:31a08f0676e4c161df9288cf5bb9558865129eb3c86963bbf1b69ccd80944995
+downloading sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 (28940126 bytes, 24 connections)
+  7/7 parts in 128s
+verified sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607
+downloading sha256:db5c3de43d81f7b5c367b66551a0a939ee4a9684ecc3c4d8686d0da9ac74d8c5 (11743926 bytes, 24 connections)
+  3/3 parts in 61s
+verified sha256:db5c3de43d81f7b5c367b66551a0a939ee4a9684ecc3c4d8686d0da9ac74d8c5
+downloading sha256:7bb5c7d9a1bd7071a57bcf6f35c71af2a3492464ff02b80a0d559949c853fa73 (4491 bytes, 24 connections)
+  1/1 parts in 4s
+verified sha256:7bb5c7d9a1bd7071a57bcf6f35c71af2a3492464ff02b80a0d559949c853fa73
+downloading sha256:db2ee4167d448b073e42becfbead70b2604934145828da8d15709f5555a0b849 (4733 bytes, 24 connections)
+  1/1 parts in 77s
+verified sha256:db2ee4167d448b073e42becfbead70b2604934145828da8d15709f5555a0b849
+downloading sha256:19fca3fb09e34b8c71ed21b65e6ce4cf97069da57cccc5dcfe6e53f8300e1fa8 (41159235 bytes, 24 connections)
+  10/10 parts in 102s
+verified sha256:19fca3fb09e34b8c71ed21b65e6ce4cf97069da57cccc5dcfe6e53f8300e1fa8
+downloading sha256:85e18e5be9b3ab7679d5b44aa247ec73f81664b86d871d59c32a4c08b1a1a679 (9726897 bytes, 24 connections)
+  3/3 parts in 144s
+verified sha256:85e18e5be9b3ab7679d5b44aa247ec73f81664b86d871d59c32a4c08b1a1a679
+ready: /private/tmp/sim-istio-proxy.tar (91607040 bytes)

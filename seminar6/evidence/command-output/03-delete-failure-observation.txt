@@ -1,0 +1,6 @@
+Дата (Москва): 2026-11-13 00:48:33 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl delete -f seminar6/manifests/failure-observation.yaml --wait=false
+
+pod "pending-demo" deleted from default namespace
+pod "oom-demo" deleted from default namespace

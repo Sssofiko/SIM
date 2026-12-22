@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 22:50:27 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl patch hpa web --type merge -p \{\"spec\":\{\"maxReplicas\":50\}\}
+
+horizontalpodautoscaler.autoscaling/web patched

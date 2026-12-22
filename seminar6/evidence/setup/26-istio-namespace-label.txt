@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 22:32:36 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl label namespace default istio-injection=enabled --overwrite
+
+namespace/default labeled

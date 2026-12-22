@@ -3,6 +3,7 @@ import os
 from pathlib import Path
 import pwd
 import shutil
+import tempfile
 
 
 def quoted(value: str) -> str:
@@ -69,8 +70,10 @@ postgresql:
     - host replication replicator 0.0.0.0/0 scram-sha-256
     - host all all 0.0.0.0/0 scram-sha-256
 """
-    config_path = Path("/tmp/patroni.yml")
-    config_path.write_text(config, encoding="utf-8")
+    descriptor, filename = tempfile.mkstemp(prefix="patroni-", suffix=".yml")
+    config_path = Path(filename)
+    with os.fdopen(descriptor, "w", encoding="utf-8") as target:
+        target.write(config)
     os.chmod(config_path, 0o600)
     os.chown(config_path, postgres.pw_uid, postgres.pw_gid)
     gosu = shutil.which("gosu")

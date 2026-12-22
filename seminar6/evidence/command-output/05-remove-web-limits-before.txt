@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-13 02:05:58 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl patch deployment web --type=json -p \[\{\"op\":\"remove\"\,\"path\":\"/spec/template/spec/containers/0/resources\"\}\]
+
+deployment.apps/web patched

@@ -1,0 +1,204 @@
+ Image security-incident-manager-firewall_frontend Building 
+ Image security-incident-manager-firewall_api Building 
+ Image security-incident-manager-api Building 
+ Image security-incident-manager-firewall_worker Building 
+ Image security-incident-manager-worker Building 
+ Image security-incident-manager-frontend Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 3.40kB done
+#1 DONE 0.0s
+
+#2 [frontend internal] load build definition from Dockerfile
+#2 transferring dockerfile: 169B done
+#2 DONE 0.0s
+
+#3 [firewall_api internal] load build definition from Dockerfile
+#3 transferring dockerfile: 116B done
+#3 DONE 0.0s
+
+#4 [worker internal] load build definition from Dockerfile
+#4 transferring dockerfile: 335B done
+#4 DONE 0.0s
+
+#5 [firewall_worker internal] load metadata for docker.io/library/python:3.12-alpine
+#5 ...
+
+#6 [frontend internal] load metadata for docker.io/library/nginx:stable-alpine
+#6 DONE 1.6s
+
+#7 [frontend internal] load .dockerignore
+#7 transferring context: 2B done
+#7 DONE 0.0s
+
+#5 [firewall_frontend internal] load metadata for docker.io/library/python:3.12-alpine
+#5 DONE 1.6s
+
+#8 [api internal] load metadata for docker.io/library/python:3.12-slim
+#8 DONE 1.6s
+
+#9 [frontend internal] load build context
+#9 transferring context: 117B done
+#9 DONE 0.0s
+
+#10 [firewall_api internal] load .dockerignore
+#10 transferring context: 2B done
+#10 DONE 0.0s
+
+#11 [api internal] load .dockerignore
+#11 transferring context: 126B done
+#11 DONE 0.0s
+
+#12 [frontend 1/3] FROM docker.io/library/nginx:stable-alpine@sha256:901e593c95dc85f5a729f5765516321366ef4ac401821431d408897e95287d0a
+#12 resolve docker.io/library/nginx:stable-alpine@sha256:901e593c95dc85f5a729f5765516321366ef4ac401821431d408897e95287d0a 0.0s done
+#12 DONE 0.0s
+
+#13 [frontend 2/3] COPY nginx.conf /etc/nginx/conf.d/default.conf
+#13 CACHED
+
+#14 [frontend 3/3] COPY index.html app.js style.css /usr/share/nginx/html/
+#14 CACHED
+
+#15 [firewall_api internal] load build context
+#15 transferring context: 3.54kB done
+#15 DONE 0.0s
+
+#16 [api internal] load build context
+#16 transferring context: 23.47kB done
+#16 DONE 0.0s
+
+#17 [firewall_api 1/3] FROM docker.io/library/python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+#17 resolve docker.io/library/python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89 0.0s done
+#17 DONE 0.0s
+
+#18 [firewall_frontend 2/3] RUN apk add --no-cache nftables
+#18 CACHED
+
+#19 [firewall_frontend 3/3] COPY apply.py /rules/
+#19 CACHED
+
+#20 [worker 1/6] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+#20 resolve docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b 0.0s done
+#20 DONE 0.0s
+
+#21 [worker 3/6] COPY backend/requirements.txt .
+#21 CACHED
+
+#22 [worker 5/6] COPY backend/app ./app
+#22 CACHED
+
+#23 [worker 2/6] WORKDIR /app
+#23 CACHED
+
+#24 [worker 4/6] RUN pip install --no-cache-dir -r requirements.txt
+#24 CACHED
+
+#25 [worker 6/6] COPY database ./database
+#25 CACHED
+
+#26 [frontend] exporting to image
+#26 exporting layers done
+#26 exporting manifest sha256:e940b0c4bdd9f75f6d6726efba7e1cc70cad7c60a31c9e733e37c77473753e9f done
+#26 exporting config sha256:31a6c6c6995617be98dce06b1dd21a98afe76b6267fcbcd48cc6d8d84ae9601a done
+#26 exporting attestation manifest sha256:7fcc31526c3c27f4198c3f7c33a11da51b28b0154aa4fbc5d95f113fb2ff662d 0.0s done
+#26 exporting manifest list sha256:70590eb8c57be45f4dbd42d3dffeb883a2d6aab3f0b466f533797ad59ad621e1 0.0s done
+#26 naming to docker.io/library/security-incident-manager-frontend:latest done
+#26 unpacking to docker.io/library/security-incident-manager-frontend:latest 0.0s done
+#26 DONE 0.1s
+
+#27 [firewall_frontend] exporting to image
+#27 exporting layers done
+#27 exporting manifest sha256:613bbf55b541a5dd3c9443dd412fa7ba00fc5ea09a8f883e082cb155bbec9fcc done
+#27 exporting config sha256:dff8b4ba18808f691728eadc3415102593a39240922ee3ce5cd2eef851fab2ae done
+#27 exporting attestation manifest sha256:fd06fc3e4b4291b18a9d7f1aced4674cbd82f6d42ec03f757a7b867df07fd140 0.0s done
+#27 exporting manifest list sha256:0b9735047c54d8488d765923846a52284a824491a273aace1d9be92c84667244 0.0s done
+#27 naming to docker.io/library/security-incident-manager-firewall_frontend:latest 0.0s done
+#27 unpacking to docker.io/library/security-incident-manager-firewall_frontend:latest
+#27 unpacking to docker.io/library/security-incident-manager-firewall_frontend:latest 0.0s done
+#27 DONE 0.1s
+
+#28 [firewall_api] exporting to image
+#28 exporting layers done
+#28 exporting manifest sha256:69dee15d3ade921365cd1ffbee70d2124dbcf222e3e4d805021b528c646a6a1d done
+#28 exporting config sha256:8370ff28faa7fa733b9c0f1ad23d7ed3e1e047c1cd1d06238751fd390be50a3f done
+#28 exporting attestation manifest sha256:dcfff7031c98216beda99c0a020029a2c8366e50c1acb2ecb20437811a86d575 0.0s done
+#28 exporting manifest list sha256:8071f8ba5368f47f4f72fa9bf13fbeb00d303e911ac58f795d08f05e05258e80 0.0s done
+#28 naming to docker.io/library/security-incident-manager-firewall_api:latest 0.0s done
+#28 unpacking to docker.io/library/security-incident-manager-firewall_api:latest 0.0s done
+#28 DONE 0.1s
+
+#29 [firewall_worker] exporting to image
+#29 exporting layers done
+#29 exporting manifest sha256:a9864120ba2808444ea2b914d2c56fd7e5a64e8d8a542e3af0be84edb8993979 done
+#29 exporting config sha256:5338af705c4f5c0d1cdab7f694bf3a81c3edcae1406d1197a5ded1dca78492b2 done
+#29 exporting attestation manifest sha256:a7c0eb6a4a29ad3bfb647e610cecad36b9eb8c5e564f95d9598c1829e8e875e2 0.0s done
+#29 exporting manifest list sha256:4d42411ec35fa03b17e6577a27dc899dc59085b8b92b417904025e4735416a22 0.0s done
+#29 naming to docker.io/library/security-incident-manager-firewall_worker:latest done
+#29 unpacking to docker.io/library/security-incident-manager-firewall_worker:latest 0.0s done
+#29 DONE 0.1s
+
+#30 [worker] exporting to image
+#30 exporting layers done
+#30 exporting manifest sha256:3257788e7c8125054b5544a8e986308355f72258b79fffd92909fbb32334e46b done
+#30 exporting config sha256:3790fc54b807972fa67b590c3bac3caa82215b585881bd0d2cb5fca9f8c8d0e4 done
+#30 exporting attestation manifest sha256:69db5743d72f37c4b114c5cbd6a9fc4ae612ffffbb3e717bc58e6656f89e9dec 0.0s done
+#30 exporting manifest list sha256:d99b1a33c868b160eed028614e422364da0555cf57b0a37f7b04a6c3ce178761 0.0s done
+#30 naming to docker.io/library/security-incident-manager-worker:latest done
+#30 unpacking to docker.io/library/security-incident-manager-worker:latest done
+#30 DONE 0.1s
+
+#31 [api] exporting to image
+#31 exporting layers done
+#31 exporting manifest sha256:796da703b1860e94c2dcb8d2e03c31b873e347a8010940be785afd5084df40c9 done
+#31 exporting config sha256:6fa220276693d97fac657e146aa69f1181d2f7dc6506c75c192a2f168c9f7da2 done
+#31 exporting attestation manifest sha256:b982075cf8f6bca0242222fb4ed0c95633aa14870abc33293530879aec4ee385 0.0s done
+#31 exporting manifest list sha256:bfddcbc14d036da6441b02c2ae38664003ff49349672d8e62c4b68044b137820 0.0s done
+#31 naming to docker.io/library/security-incident-manager-api:latest done
+#31 unpacking to docker.io/library/security-incident-manager-api:latest done
+#31 DONE 0.1s
+
+#32 [frontend] resolving provenance for metadata file
+#32 DONE 0.0s
+
+#33 [firewall_frontend] resolving provenance for metadata file
+#33 DONE 0.0s
+
+#34 [firewall_worker] resolving provenance for metadata file
+#34 DONE 0.0s
+
+#35 [firewall_api] resolving provenance for metadata file
+#35 DONE 0.0s
+
+#36 [worker] resolving provenance for metadata file
+#36 DONE 0.0s
+
+#37 [api] resolving provenance for metadata file
+#37 DONE 0.0s
+ Image security-incident-manager-firewall_worker Built 
+ Image security-incident-manager-frontend Built 
+ Image security-incident-manager-firewall_frontend Built 
+ Image security-incident-manager-firewall_api Built 
+ Image security-incident-manager-api Built 
+ Image security-incident-manager-worker Built 
+ Container security-incident-manager-firewall_worker-1 Running 
+ Container security-incident-manager-worker-1 Running 
+ Container security-incident-manager-api-1 Running 
+ Container security-incident-manager-rabbitmq-1 Running 
+ Container security-incident-manager-postgres-1 Running 
+ Container security-incident-manager-redis-1 Running 
+ Container security-incident-manager-firewall_api-1 Running 
+ Container security-incident-manager-firewall_frontend-1 Running 
+ Container security-incident-manager-frontend-1 Running 
+ Container security-incident-manager-postgres-1 Waiting 
+ Container security-incident-manager-postgres-1 Healthy 
+ Container security-incident-manager-api-1 Waiting 
+ Container security-incident-manager-api-1 Waiting 
+ Container security-incident-manager-api-1 Healthy 
+ Container security-incident-manager-worker-1 Waiting 
+ Container security-incident-manager-api-1 Healthy 
+ Container security-incident-manager-frontend-1 Waiting 
+ Container security-incident-manager-api-1 Waiting 
+ Container security-incident-manager-frontend-1 Waiting 
+ Container security-incident-manager-frontend-1 Healthy 
+ Container security-incident-manager-api-1 Healthy 
+ Container security-incident-manager-worker-1 Healthy 
+ Container security-incident-manager-frontend-1 Healthy 

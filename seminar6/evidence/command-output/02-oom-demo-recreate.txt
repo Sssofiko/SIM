@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-13 00:37:05 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl delete pod oom-demo --wait=true --request-timeout=20s
+
+pod "oom-demo" deleted from default namespace

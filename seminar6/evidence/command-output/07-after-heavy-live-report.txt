@@ -1,0 +1,102 @@
+[2J[0;0HRequests      [total, rate, throughput]         20154, 2000.09, 1999.91
+Duration      [total, attack, wait]             10.077s, 10.077s, 915.958µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  503.166µs, 2.406ms, 755.706µs, 1.1ms, 1.885ms, 93.546ms, 150.637ms
+Bytes In      [total, mean]                     18057984, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:20154  
+Error Set:
+[2J[0;0HRequests      [total, rate, throughput]         40152, 2000.05, 1999.97
+Duration      [total, attack, wait]             20.076s, 20.076s, 747.958µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  503.166µs, 1.624ms, 749.72µs, 1.009ms, 1.459ms, 10.44ms, 150.637ms
+Bytes In      [total, mean]                     35976192, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:40152  
+Error Set:
+[2J[0;0HRequests      [total, rate, throughput]         60155, 2000.03, 1999.97
+Duration      [total, attack, wait]             30.078s, 30.077s, 1.043ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  503.166µs, 1.36ms, 747.845µs, 991.027µs, 1.406ms, 5.908ms, 150.637ms
+Bytes In      [total, mean]                     53898880, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:60155  
+Error Set:
+[2J[0;0HRequests      [total, rate, throughput]         80153, 2000.02, 1999.99
+Duration      [total, attack, wait]             40.077s, 40.076s, 757.792µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  503.166µs, 1.613ms, 750.811µs, 1.028ms, 1.523ms, 9.954ms, 178.338ms
+Bytes In      [total, mean]                     71817088, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:80153  
+Error Set:
+[2J[0;0HRequests      [total, rate, throughput]         100154, 2000.02, 1999.99
+Duration      [total, attack, wait]             50.077s, 50.077s, 743.625µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  497.875µs, 1.466ms, 750.475µs, 1.022ms, 1.499ms, 7.474ms, 178.338ms
+Bytes In      [total, mean]                     89737984, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:100154  
+Error Set:
+[2J[0;0HRequests      [total, rate, throughput]         120152, 2000.02, 1999.98
+Duration      [total, attack, wait]             1m0s, 1m0s, 1.224ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  497.875µs, 1.37ms, 751.814µs, 1.035ms, 1.502ms, 5.951ms, 178.338ms
+Bytes In      [total, mean]                     107656192, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:120152  
+Error Set:
+[2J[0;0HRequests      [total, rate, throughput]         140152, 2000.01, 1999.98
+Duration      [total, attack, wait]             1m10s, 1m10s, 828.625µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  497.875µs, 1.66ms, 752.917µs, 1.059ms, 1.575ms, 13.152ms, 187.096ms
+Bytes In      [total, mean]                     125575377, 895.99
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:140151  503:1  
+Error Set:
+503 Service Unavailable
+[2J[0;0HRequests      [total, rate, throughput]         160153, 2000.01, 1999.98
+Duration      [total, attack, wait]             1m20s, 1m20s, 699.792µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  497.875µs, 1.559ms, 752.924µs, 1.046ms, 1.551ms, 10.136ms, 187.096ms
+Bytes In      [total, mean]                     143496273, 895.99
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:160152  503:1  
+Error Set:
+503 Service Unavailable
+[2J[0;0HRequests      [total, rate, throughput]         180153, 2000.01, 1999.98
+Duration      [total, attack, wait]             1m30s, 1m30s, 755.792µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  497.875µs, 1.486ms, 752.86µs, 1.044ms, 1.546ms, 8.116ms, 187.096ms
+Bytes In      [total, mean]                     161416273, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:180152  503:1  
+Error Set:
+503 Service Unavailable
+[2J[0;0HRequests      [total, rate, throughput]         200154, 2000.01, 1999.98
+Duration      [total, attack, wait]             1m40s, 1m40s, 743.25µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  497.875µs, 1.434ms, 753.17µs, 1.05ms, 1.552ms, 7.641ms, 187.096ms
+Bytes In      [total, mean]                     179337169, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:200153  503:1  
+Error Set:
+503 Service Unavailable
+[2J[0;0HRequests      [total, rate, throughput]         220152, 2000.01, 1999.98
+Duration      [total, attack, wait]             1m50s, 1m50s, 925.417µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  497.875µs, 1.477ms, 753.789µs, 1.055ms, 1.575ms, 8.403ms, 187.096ms
+Bytes In      [total, mean]                     197255377, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:220151  503:1  
+Error Set:
+503 Service Unavailable
+Requests      [total, rate, throughput]         240000, 2000.01, 1999.99
+Duration      [total, attack, wait]             2m0s, 2m0s, 707.292µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  497.875µs, 1.428ms, 753.454µs, 1.048ms, 1.562ms, 7.868ms, 187.096ms
+Bytes In      [total, mean]                     215039185, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:239999  503:1  
+Error Set:
+503 Service Unavailable

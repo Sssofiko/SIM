@@ -1,0 +1,30 @@
+Хост: sofiaberdus-osx
+Время (Москва): 2026-11-13 00:44:14 MSK
+
+$ kubectl get nodes --watch -o custom-columns=NAME:.metadata.name,MEMORY_PRESSURE:.status.conditions[?(@.type=="MemoryPressure")].status
+NAME           MEMORY_PRESSURE
+sim-seminar6   False
+sim-seminar6   True
+sim-seminar6   True
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

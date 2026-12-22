@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 22:20:29 MSK
+Хост: sofiaberdus-osx
+Команда: docker load -i /private/tmp/sim-istio-proxy.tar
+
+Loaded image: istio/proxyv2:1.32.0

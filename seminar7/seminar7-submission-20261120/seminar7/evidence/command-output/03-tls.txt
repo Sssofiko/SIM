@@ -1,0 +1,28 @@
+СЕМИНАР 7 — TLS и сертификат сервера
+
+$ openssl x509 -in certs/app.crt -noout -subject -ext subjectAltName
+subject=CN=app.local
+X509v3 Subject Alternative Name: 
+    DNS:app.local
+
+$ openssl s_client -connect localhost:8443 -servername app.local ... | openssl x509 -noout -subject -dates
+subject=CN=app.local
+notBefore=Nov 19 21:18:42 2026 GMT
+notAfter=Nov 19 21:18:42 2027 GMT
+
+$ curl -k https://localhost:8443/
+ok
+
+$ curl https://localhost:8443/ (ожидаем отказ самоподписанному сертификату)
+curl: (60) SSL certificate problem: self signed certificate
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+
+$ curl --noproxy "*" --resolve app.local:8443:127.0.0.1 --cacert certs/app.crt https://app.local:8443/
+ok
+
+ПРОВЕРКА ЗАВЕРШЕНА
+sofiaberdus@sofiaberdus-osx ~ % 

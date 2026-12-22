@@ -1,0 +1,11 @@
+NAME                   READY   STATUS    RESTARTS   AGE
+web-7b44ff4b65-58q56   2/2     Running   0          4m
+web-7b44ff4b65-76257   2/2     Running   0          4m4s
+web-7b44ff4b65-cqq8l   2/2     Running   0          4m4s
+web-7b44ff4b65-gr6t6   2/2     Running   0          4m4s
+web-7b44ff4b65-gvc62   2/2     Running   0          4m
+web-7b44ff4b65-h4z8g   2/2     Running   0          4m1s
+web-7b44ff4b65-lwslg   2/2     Running   0          4m1s
+web-7b44ff4b65-n2mtf   2/2     Running   0          4m4s
+web-7b44ff4b65-pgzq5   2/2     Running   0          4m4s
+web-7b44ff4b65-xp9jp   2/2     Running   0          4m1s

@@ -103,6 +103,14 @@ textarea:focus-visible, .skip-link:focus-visible {
 .service-status.ok::before { background: #26a56c; }
 .service-status.error { color: #af3e4a; border-color: #f0d7dc; background: #fff4f6; }
 .service-status.error::before { background: #cf5563; }
+.topbar-actions { display: flex; align-items: center; gap: 12px; }
+.topbar-actions .secondary { min-height: 34px; padding: 6px 12px; }
+.user-form { display: grid; grid-template-columns: 1fr 1fr 1fr auto; align-items: end; gap: 14px; padding: 20px; margin-bottom: 20px; border: 1px solid var(--line); border-radius: 13px; background: #fff; }
+.user-form label { display: grid; gap: 7px; color: var(--muted); font-size: 12px; font-weight: 650; }
+.user-form input, .user-form select { min-height: 43px; width: 100%; padding: 9px 12px; border: 1px solid var(--line); border-radius: 9px; background: #fff; color: var(--ink); }
+.user-form .primary { min-height: 43px; }
+.user-role { min-width: 130px; min-height: 37px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); }
+.login-modal p { margin: 0 0 18px; color: var(--muted); }
 
 .intro {
   display: flex;
@@ -398,6 +406,7 @@ tbody tr:hover { background: #f9fbff; }
 }
 
 @media (max-width: 850px) {
+  .user-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .shell { width: min(100% - 40px, 1180px); }
   .intro { padding-top: 42px; }
   .toolbar { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
@@ -446,6 +455,7 @@ tbody tr:hover { background: #f9fbff; }
 }
 
 @media (max-width: 620px) {
+  .user-form { grid-template-columns: 1fr; }
   .shell { width: min(100% - 32px, 1180px); }
   .topbar { align-items: flex-start; flex-direction: column; justify-content: center; gap: 9px; min-height: 104px; padding: 15px 0; }
   .brand { font-size: 14px; }

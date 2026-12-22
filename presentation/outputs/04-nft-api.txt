@@ -1,0 +1,21 @@
+table inet sim_firewall { # handle 3
+	chain output { # handle 1
+		type filter hook output priority filter; policy drop;
+		ip daddr 127.0.0.11 udp dport 53 counter packets 0 bytes 0 accept comment "docker-dns-udp" # handle 3
+		ip daddr 127.0.0.11 tcp dport 53 counter packets 0 bytes 0 accept comment "docker-dns-tcp" # handle 4
+		oifname "lo" counter packets 2596 bytes 191807 accept comment "loopback-health" # handle 5
+		ct state established,related counter packets 1559 bytes 726011 accept comment "existing-connections" # handle 6
+		ip daddr 172.20.0.2 tcp dport 5432 counter packets 62 bytes 3720 accept comment "api-to-postgres" # handle 7
+		ip daddr 172.19.0.2 tcp dport 6379 counter packets 34 bytes 2040 accept comment "api-to-redis" # handle 8
+		ip daddr 172.22.0.2 tcp dport 5672 counter packets 12 bytes 720 accept comment "api-to-rabbitmq" # handle 9
+		counter packets 2 bytes 120 drop comment "deny-other-egress" # handle 10
+	}
+
+	chain input { # handle 2
+		type filter hook input priority filter; policy drop;
+		iifname "lo" counter packets 2596 bytes 191807 accept comment "loopback-health" # handle 11
+		ct state established,related counter packets 1448 bytes 698435 accept comment "existing-connections" # handle 12
+		ip saddr 172.21.0.3 tcp dport 8000 counter packets 56 bytes 3360 accept comment "frontend-to-api" # handle 13
+		counter packets 0 bytes 0 drop comment "deny-other-ingress" # handle 14
+	}
+}

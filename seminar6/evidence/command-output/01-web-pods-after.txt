@@ -1,0 +1,15 @@
+Дата (Москва): 2026-11-12 22:49:12 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl get pods -l app=web -o wide
+
+NAME                  READY   STATUS    RESTARTS   AGE   IP            NODE           NOMINATED NODE   READINESS GATES
+web-6446575b9-26dqt   2/2     Running   0          78s   10.244.0.12   sim-seminar6   <none>           <none>
+web-6446575b9-5tjbs   2/2     Running   0          78s   10.244.0.11   sim-seminar6   <none>           <none>
+web-6446575b9-76vm6   2/2     Running   0          62s   10.244.0.14   sim-seminar6   <none>           <none>
+web-6446575b9-7g669   2/2     Running   0          47s   10.244.0.17   sim-seminar6   <none>           <none>
+web-6446575b9-88kdr   2/2     Running   0          47s   10.244.0.18   sim-seminar6   <none>           <none>
+web-6446575b9-9np8f   2/2     Running   0          15m   10.244.0.9    sim-seminar6   <none>           <none>
+web-6446575b9-g5pkp   2/2     Running   0          62s   10.244.0.16   sim-seminar6   <none>           <none>
+web-6446575b9-hxmmt   2/2     Running   0          63s   10.244.0.13   sim-seminar6   <none>           <none>
+web-6446575b9-jj5v4   2/2     Running   0          15m   10.244.0.10   sim-seminar6   <none>           <none>
+web-6446575b9-pn8g4   2/2     Running   0          62s   10.244.0.15   sim-seminar6   <none>           <none>

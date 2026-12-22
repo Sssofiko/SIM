@@ -1,0 +1,3 @@
+Temporary deny api -> postgres:5432 (172.20.0.2)
+Applied api firewall: postgres:5432@172.20.0.2, redis:6379@172.19.0.2, rabbitmq:5672@172.22.0.2
+PASS: DB-health 200 -> 503 -> 200; API firewall restored

@@ -1,0 +1,14 @@
+Requests      [total, rate, throughput]         240000, 2000.01, 57.38
+Duration      [total, attack, wait]             2m0s, 2m0s, 182.667µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  53.584µs, 2.748s, 241.824µs, 6.755s, 30.1s, 31.778s, 37.255s
+Bytes In      [total, mean]                     6169856, 25.71
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           2.87%
+Status Codes  [code:count]                      0:233114  200:6886  
+Error Set:
+Get "http://127.0.0.1:8080/": dial tcp 0.0.0.0:0->127.0.0.1:8080: bind: can't assign requested address
+Get "http://127.0.0.1:8080/": dial tcp 0.0.0.0:0->127.0.0.1:8080: connect: operation timed out
+Get "http://127.0.0.1:8080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+Get "http://127.0.0.1:8080/": dial tcp 0.0.0.0:0->127.0.0.1:8080: connect: connection reset by peer
+Get "http://127.0.0.1:8080/": dial tcp 0.0.0.0:0->127.0.0.1:8080: connect: connection refused
+Get "http://127.0.0.1:8080/": EOF

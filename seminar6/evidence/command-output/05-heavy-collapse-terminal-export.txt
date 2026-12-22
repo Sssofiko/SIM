@@ -1,0 +1,31 @@
+web-6fd74d8bf9-98vfp   2/2     Running     0          83s
+web-6fd74d8bf9-9r7jk   2/2     Running     0          52s
+web-6fd74d8bf9-9rfck   2/2     Running     0          52s
+web-6fd74d8bf9-crwqv   2/2     Running     0          52s
+web-6fd74d8bf9-hjv7p   2/2     Running     0          67s
+web-6fd74d8bf9-lgthm   2/2     Running     0          52s
+web-6fd74d8bf9-lj2nl   2/2     Running     0          52s
+web-6fd74d8bf9-lsh2k   0/2     Completed   0          6m29s
+web-6fd74d8bf9-n47bl   2/2     Running     0          52s
+web-6fd74d8bf9-sw56p   2/2     Running     0          52s
+web-6fd74d8bf9-t72cw   2/2     Running     0          67s
+web-6fd74d8bf9-tsm4v   2/2     Running     0          67s
+web-6fd74d8bf9-v2g6q   2/2     Running     0          83s
+web-6fd74d8bf9-zf5cn   2/2     Running     0          6m32s
+
+$ kubectl get node sim-seminar6 -o jsonpath=...
+sim-seminar6 Ready=True MemoryPressure=True
+
+$ vegeta report seminar6/evidence/05-before-heavy.bin
+Requests      [total, rate, throughput]         143567, 1336.00, 1234.34
+Duration      [total, attack, wait]             1m50s, 1m47s, 3.001s
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 173.877ms, 771.463µs, 139.753ms, 1.932s, 3.001s, 3.025s
+Bytes In      [total, mean]                     122172476, 850.98
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           94.97%
+Status Codes  [code:count]                      0:7168  200:136347  502:52  
+Error Set:
+502 Bad Gateway
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+
+

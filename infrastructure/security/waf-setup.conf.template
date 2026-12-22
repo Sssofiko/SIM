@@ -1,0 +1,8 @@
+Include /etc/modsecurity.d/modsecurity.conf
+Include /etc/modsecurity.d/modsecurity-override.conf
+Include /etc/modsecurity.d/owasp-crs/crs-setup.conf
+Include /opt/modsecurity/rules/before-crs/*.conf
+Include /etc/modsecurity.d/owasp-crs/plugins/*-config.conf
+Include /etc/modsecurity.d/owasp-crs/plugins/*-before.conf
+Include /etc/modsecurity.d/owasp-crs/rules/*.conf
+Include /etc/modsecurity.d/owasp-crs/plugins/*-after.conf

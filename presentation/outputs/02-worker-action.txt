@@ -1,0 +1,1 @@
+worker-1  | 2026-11-14 23:23:04,637 INFO Действие hello выполнено; task_id=2ef6ed9a-44cb-40ea-a611-9fe1b7c6174b

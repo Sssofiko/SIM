@@ -1,0 +1,11 @@
+СЕМИНАР 7 — алерт принят Alertmanager
+
+$ curl -s http://localhost:9093/api/v2/alerts | python3 -c ...
+HighErrorRate active seminar
+
+$ docker compose logs --tail=10 webhook
+webhook-1  | 21:35:48 firing HighErrorRate - Рост 5xx: открыть логи app
+webhook-1  | 21:40:48 resolved HighErrorRate - Рост 5xx: открыть логи app
+
+ПРОВЕРКА ЗАВЕРШЕНА
+sofiaberdus@sofiaberdus-osx ~ % 

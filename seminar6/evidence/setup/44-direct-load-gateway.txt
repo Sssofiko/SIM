@@ -1,0 +1,7 @@
+Дата (Москва): 2026-11-13 00:20:18 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/start-load-gateway.sh
+
+39fab4b8f162c09a422533eaa971ab1e05d3ae84f700a6ce7ccf793e838f34cd
+Istio Gateway NodePort: 30669
+Local test URL: http://127.0.0.1:18080/

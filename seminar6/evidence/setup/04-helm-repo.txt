@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 22:04:05 MSK
+Хост: sofiaberdus-osx
+Команда: helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
+
+"prometheus-community" has been added to your repositories

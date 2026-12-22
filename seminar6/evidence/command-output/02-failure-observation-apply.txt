@@ -1,0 +1,6 @@
+Дата (Москва): 2026-11-13 00:35:23 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl apply -f seminar6/manifests/failure-observation.yaml
+
+pod/pending-demo created
+pod/oom-demo created

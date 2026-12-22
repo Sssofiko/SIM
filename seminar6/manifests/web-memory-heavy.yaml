@@ -1,0 +1,44 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+  labels:
+    app: web
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: web
+  template:
+    metadata:
+      labels:
+        app: web
+      annotations:
+        seminar6.example/memory-heavy: "180Mi-per-web-pod"
+    spec:
+      containers:
+        - name: app
+          image: nginx:alpine
+          command:
+            - /bin/sh
+            - -c
+          args:
+            - |
+              dd if=/dev/zero of=/memory/ballast bs=1M count=180 2>/dev/null
+              exec nginx -g 'daemon off;'
+          ports:
+            - name: http
+              containerPort: 80
+          readinessProbe:
+            httpGet:
+              path: /
+              port: http
+            periodSeconds: 5
+          volumeMounts:
+            - name: ballast
+              mountPath: /memory
+      volumes:
+        - name: ballast
+          emptyDir:
+            medium: Memory
+            sizeLimit: 192Mi

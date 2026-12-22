@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 22:43:22 MSK
+Хост: sofiaberdus-osx
+Команда: bash -c for\ i\ in\ \$\(seq\ 1\ 30\)\;\ do\ curl\ -fsS\ -o\ /dev/null\ http://127.0.0.1:8080/\ \|\|\ exit\ 1\;\ done\;\ echo\ \"30\ HTTP\ 200\ responses\ via\ Istio\ Gateway\"
+
+30 HTTP 200 responses via Istio Gateway

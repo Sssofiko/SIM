@@ -1,0 +1,14 @@
+Дата (Москва): 2026-11-13 00:20:48 MSK
+Хост: sofiaberdus-osx
+Команда: curl -sS -D - -o /dev/null http://127.0.0.1:18080/
+
+HTTP/1.1 200 OK
+server: istio-envoy
+date: Thu, 12 Nov 2026 21:20:49 GMT
+content-type: text/html
+content-length: 896
+last-modified: Wed, 21 Oct 2026 17:54:45 GMT
+etag: "6ad8fc65-380"
+accept-ranges: bytes
+x-envoy-upstream-service-time: 10
+

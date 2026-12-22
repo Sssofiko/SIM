@@ -1,0 +1,8 @@
+api-1  | 2026-11-14 23:23:39,230 INFO CACHE INVALIDATED keys=incidents:list:v1,incidents:item:18:v1
+api-1  | 2026-11-14 23:23:39,247 INFO CACHE MISS key=incidents:item:18:v1
+api-1  | 2026-11-14 23:23:39,257 INFO CACHE HIT key=incidents:item:18:v1
+api-1  | 2026-11-14 23:23:39,258 INFO CACHE MISS key=incidents:list:v1
+api-1  | 2026-11-14 23:23:39,273 INFO CACHE INVALIDATED keys=incidents:list:v1,incidents:item:18:v1
+api-1  | 2026-11-14 23:23:39,285 INFO CACHE MISS key=incidents:item:18:v1
+api-1  | 2026-11-14 23:23:39,305 INFO CACHE INVALIDATED keys=incidents:list:v1,incidents:item:18:v1
+api-1  | 2026-11-14 23:23:39,316 INFO CACHE MISS key=incidents:item:18:v1

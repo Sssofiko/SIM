@@ -1,0 +1,521 @@
+
+===== 2026-11-13 02:15:39 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h29m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:15:45 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h29m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:15:50 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h29m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:15:55 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h29m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:16:00 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h29m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:16:05 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h29m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:16:11 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h29m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:16:16 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h29m
+PODS Pending 16
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:16:21 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h29m
+PODS Pending 16
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:16:26 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h29m
+PODS Pending 16
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:16:31 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h29m
+PODS Pending 16
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:16:37 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h29m
+PODS Pending 16
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:16:42 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h30m
+PODS Pending 16
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:16:47 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h30m
+PODS Pending 16
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:16:52 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h30m
+PODS Pending 16
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:16:57 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h30m
+PODS Pending 16
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:17:05 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h30m
+PODS Init:0/2 16
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:17:12 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h30m
+PODS PodInitializing 10
+PODS Completed 1
+PODS Init:1/2 6
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:17:18 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h30m
+RESTART web-77c8cf8984-2bll2   1/2   OOMKilled          1 (5s ago)   65s
+RESTART web-77c8cf8984-4t7cl   1/2   CrashLoopBackOff   1 (3s ago)   65s
+RESTART web-77c8cf8984-5dh62   1/2   OOMKilled          1 (5s ago)   65s
+RESTART web-77c8cf8984-62bk8   1/2   OOMKilled          1 (6s ago)   65s
+RESTART web-77c8cf8984-684bk   1/2   OOMKilled          1 (5s ago)   65s
+RESTART web-77c8cf8984-dstc2   1/2   OOMKilled          1 (6s ago)   65s
+RESTART web-77c8cf8984-dz4q5   1/2   OOMKilled          1 (6s ago)   65s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          1 (6s ago)   65s
+RESTART web-77c8cf8984-j87jj   1/2   OOMKilled          1 (5s ago)   65s
+RESTART web-77c8cf8984-k827x   1/2   OOMKilled          1 (5s ago)   65s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          1 (5s ago)   65s
+RESTART web-77c8cf8984-l8tw5   1/2   CrashLoopBackOff   1 (2s ago)   65s
+RESTART web-77c8cf8984-nx2h7   1/2   CrashLoopBackOff   1 (2s ago)   65s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          1 (6s ago)   65s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          1 (6s ago)   65s
+RESTART web-77c8cf8984-vfflj   1/2   CrashLoopBackOff   1 (3s ago)   65s
+PODS CrashLoopBackOff 4
+PODS OOMKilled 12
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:17:23 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h30m
+RESTART web-77c8cf8984-2bll2   1/2   CrashLoopBackOff   1 (8s ago)    70s
+RESTART web-77c8cf8984-4t7cl   1/2   CrashLoopBackOff   1 (8s ago)    70s
+RESTART web-77c8cf8984-5dh62   1/2   CrashLoopBackOff   1 (7s ago)    70s
+RESTART web-77c8cf8984-62bk8   1/2   OOMKilled          1 (11s ago)   70s
+RESTART web-77c8cf8984-684bk   1/2   CrashLoopBackOff   1 (6s ago)    70s
+RESTART web-77c8cf8984-dstc2   1/2   OOMKilled          1 (11s ago)   70s
+RESTART web-77c8cf8984-dz4q5   1/2   OOMKilled          1 (11s ago)   70s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          1 (11s ago)   70s
+RESTART web-77c8cf8984-j87jj   1/2   CrashLoopBackOff   1 (7s ago)    70s
+RESTART web-77c8cf8984-k827x   1/2   CrashLoopBackOff   1 (7s ago)    70s
+RESTART web-77c8cf8984-l75hr   1/2   CrashLoopBackOff   1 (7s ago)    70s
+RESTART web-77c8cf8984-l8tw5   1/2   CrashLoopBackOff   1 (7s ago)    70s
+RESTART web-77c8cf8984-nx2h7   1/2   CrashLoopBackOff   1 (7s ago)    70s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          1 (11s ago)   70s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          1 (11s ago)   70s
+RESTART web-77c8cf8984-vfflj   1/2   CrashLoopBackOff   1 (8s ago)    70s
+PODS CrashLoopBackOff 10
+PODS OOMKilled 6
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:17:28 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h30m
+RESTART web-77c8cf8984-2bll2   1/2   CrashLoopBackOff   1 (13s ago)   75s
+RESTART web-77c8cf8984-4t7cl   1/2   CrashLoopBackOff   1 (13s ago)   75s
+RESTART web-77c8cf8984-5dh62   1/2   Running            2 (12s ago)   75s
+RESTART web-77c8cf8984-62bk8   1/2   OOMKilled          1 (16s ago)   75s
+RESTART web-77c8cf8984-684bk   1/2   CrashLoopBackOff   1 (11s ago)   75s
+RESTART web-77c8cf8984-dstc2   1/2   OOMKilled          1 (16s ago)   75s
+RESTART web-77c8cf8984-dz4q5   1/2   Running            2 (13s ago)   75s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          2 (13s ago)   75s
+RESTART web-77c8cf8984-j87jj   1/2   OOMKilled          2 (12s ago)   75s
+RESTART web-77c8cf8984-k827x   1/2   CrashLoopBackOff   1 (12s ago)   75s
+RESTART web-77c8cf8984-l75hr   1/2   CrashLoopBackOff   1 (12s ago)   75s
+RESTART web-77c8cf8984-l8tw5   1/2   Running            2 (12s ago)   75s
+RESTART web-77c8cf8984-nx2h7   1/2   CrashLoopBackOff   1 (12s ago)   75s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          2 (13s ago)   75s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          2 (14s ago)   75s
+RESTART web-77c8cf8984-vfflj   1/2   CrashLoopBackOff   1 (13s ago)   75s
+PODS CrashLoopBackOff 7
+PODS OOMKilled 6
+PODS Running 3
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:17:33 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h30m
+RESTART web-77c8cf8984-2bll2   1/2   OOMKilled          2 (18s ago)   80s
+RESTART web-77c8cf8984-4t7cl   1/2   OOMKilled          2 (18s ago)   80s
+RESTART web-77c8cf8984-5dh62   1/2   CrashLoopBackOff   2 (5s ago)    80s
+RESTART web-77c8cf8984-62bk8   1/2   OOMKilled          2 (18s ago)   80s
+RESTART web-77c8cf8984-684bk   1/2   OOMKilled          2 (16s ago)   80s
+RESTART web-77c8cf8984-dstc2   1/2   OOMKilled          2 (18s ago)   80s
+RESTART web-77c8cf8984-dz4q5   1/2   OOMKilled          2 (18s ago)   80s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          2 (18s ago)   80s
+RESTART web-77c8cf8984-j87jj   1/2   CrashLoopBackOff   2 (5s ago)    80s
+RESTART web-77c8cf8984-k827x   1/2   OOMKilled          2 (17s ago)   80s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          2 (17s ago)   80s
+RESTART web-77c8cf8984-l8tw5   1/2   OOMKilled          2 (17s ago)   80s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          2 (17s ago)   80s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          2 (18s ago)   80s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          2 (19s ago)   80s
+RESTART web-77c8cf8984-vfflj   1/2   OOMKilled          2 (18s ago)   80s
+PODS CrashLoopBackOff 2
+PODS OOMKilled 14
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:17:38 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h31m
+RESTART web-77c8cf8984-2bll2   1/2   OOMKilled          2 (24s ago)   86s
+RESTART web-77c8cf8984-4t7cl   1/2   OOMKilled          2 (24s ago)   86s
+RESTART web-77c8cf8984-5dh62   1/2   CrashLoopBackOff   2 (11s ago)   86s
+RESTART web-77c8cf8984-62bk8   1/2   CrashLoopBackOff   2 (10s ago)   86s
+RESTART web-77c8cf8984-684bk   1/2   OOMKilled          2 (22s ago)   86s
+RESTART web-77c8cf8984-dstc2   1/2   OOMKilled          2 (24s ago)   86s
+RESTART web-77c8cf8984-dz4q5   1/2   OOMKilled          2 (24s ago)   86s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          2 (24s ago)   86s
+RESTART web-77c8cf8984-j87jj   1/2   CrashLoopBackOff   2 (11s ago)   86s
+RESTART web-77c8cf8984-k827x   1/2   OOMKilled          2 (23s ago)   86s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          2 (23s ago)   86s
+RESTART web-77c8cf8984-l8tw5   1/2   OOMKilled          2 (23s ago)   86s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          2 (23s ago)   86s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          2 (24s ago)   86s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          2 (25s ago)   86s
+RESTART web-77c8cf8984-vfflj   1/2   OOMKilled          2 (24s ago)   86s
+PODS CrashLoopBackOff 3
+PODS OOMKilled 13
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:17:44 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h31m
+RESTART web-77c8cf8984-2bll2   1/2   OOMKilled          2 (29s ago)   91s
+RESTART web-77c8cf8984-4t7cl   1/2   OOMKilled          2 (29s ago)   91s
+RESTART web-77c8cf8984-5dh62   1/2   CrashLoopBackOff   2 (16s ago)   91s
+RESTART web-77c8cf8984-62bk8   1/2   CrashLoopBackOff   2 (15s ago)   91s
+RESTART web-77c8cf8984-684bk   1/2   OOMKilled          2 (27s ago)   91s
+RESTART web-77c8cf8984-dstc2   1/2   OOMKilled          2 (29s ago)   91s
+RESTART web-77c8cf8984-dz4q5   1/2   OOMKilled          2 (29s ago)   91s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          2 (29s ago)   91s
+RESTART web-77c8cf8984-j87jj   1/2   CrashLoopBackOff   2 (16s ago)   91s
+RESTART web-77c8cf8984-k827x   1/2   OOMKilled          2 (28s ago)   91s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          2 (28s ago)   91s
+RESTART web-77c8cf8984-l8tw5   1/2   OOMKilled          2 (28s ago)   91s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          2 (28s ago)   91s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          2 (29s ago)   91s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          2 (30s ago)   91s
+RESTART web-77c8cf8984-vfflj   1/2   OOMKilled          2 (29s ago)   91s
+PODS CrashLoopBackOff 3
+PODS OOMKilled 13
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:17:49 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h31m
+RESTART web-77c8cf8984-2bll2   1/2   OOMKilled          2 (34s ago)   96s
+RESTART web-77c8cf8984-4t7cl   1/2   OOMKilled          2 (34s ago)   96s
+RESTART web-77c8cf8984-5dh62   1/2   CrashLoopBackOff   2 (21s ago)   96s
+RESTART web-77c8cf8984-62bk8   1/2   CrashLoopBackOff   2 (20s ago)   96s
+RESTART web-77c8cf8984-684bk   1/2   OOMKilled          2 (32s ago)   96s
+RESTART web-77c8cf8984-dstc2   1/2   OOMKilled          2 (34s ago)   96s
+RESTART web-77c8cf8984-dz4q5   1/2   OOMKilled          2 (34s ago)   96s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          2 (34s ago)   96s
+RESTART web-77c8cf8984-j87jj   1/2   CrashLoopBackOff   2 (21s ago)   96s
+RESTART web-77c8cf8984-k827x   1/2   OOMKilled          2 (33s ago)   96s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          2 (33s ago)   96s
+RESTART web-77c8cf8984-l8tw5   1/2   OOMKilled          2 (33s ago)   96s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          2 (33s ago)   96s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          2 (34s ago)   96s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          2 (35s ago)   96s
+RESTART web-77c8cf8984-vfflj   1/2   OOMKilled          2 (34s ago)   96s
+PODS CrashLoopBackOff 3
+PODS OOMKilled 13
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:17:54 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h31m
+RESTART web-77c8cf8984-2bll2   1/2   OOMKilled          3 (24s ago)   101s
+RESTART web-77c8cf8984-4t7cl   1/2   OOMKilled          2 (39s ago)   101s
+RESTART web-77c8cf8984-5dh62   1/2   OOMKilled          3 (26s ago)   101s
+RESTART web-77c8cf8984-62bk8   1/2   CrashLoopBackOff   2 (25s ago)   101s
+RESTART web-77c8cf8984-684bk   1/2   OOMKilled          2 (37s ago)   101s
+RESTART web-77c8cf8984-dstc2   1/2   OOMKilled          2 (39s ago)   101s
+RESTART web-77c8cf8984-dz4q5   1/2   CrashLoopBackOff   3 (5s ago)    101s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          3 (28s ago)   101s
+RESTART web-77c8cf8984-j87jj   1/2   OOMKilled          3 (26s ago)   101s
+RESTART web-77c8cf8984-k827x   1/2   OOMKilled          2 (38s ago)   101s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          3 (24s ago)   101s
+RESTART web-77c8cf8984-l8tw5   1/2   Running            3 (26s ago)   101s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          3 (24s ago)   101s
+RESTART web-77c8cf8984-qknzl   1/2   Running            3 (28s ago)   101s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          3 (28s ago)   101s
+RESTART web-77c8cf8984-vfflj   1/2   OOMKilled          2 (39s ago)   101s
+PODS CrashLoopBackOff 2
+PODS OOMKilled 12
+PODS Running 2
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:17:59 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h31m
+RESTART web-77c8cf8984-2bll2   1/2   CrashLoopBackOff   3 (7s ago)    106s
+RESTART web-77c8cf8984-4t7cl   1/2   CrashLoopBackOff   3 (2s ago)    106s
+RESTART web-77c8cf8984-5dh62   1/2   OOMKilled          3 (31s ago)   106s
+RESTART web-77c8cf8984-62bk8   1/2   CrashLoopBackOff   3 (2s ago)    106s
+RESTART web-77c8cf8984-684bk   1/2   Running            3 (29s ago)   106s
+RESTART web-77c8cf8984-dstc2   1/2   CrashLoopBackOff   3 (3s ago)    106s
+RESTART web-77c8cf8984-dz4q5   1/2   CrashLoopBackOff   3 (10s ago)   106s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          3 (33s ago)   106s
+RESTART web-77c8cf8984-j87jj   1/2   OOMKilled          3 (31s ago)   106s
+RESTART web-77c8cf8984-k827x   1/2   CrashLoopBackOff   3 (3s ago)    106s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          3 (29s ago)   106s
+RESTART web-77c8cf8984-l8tw5   1/2   OOMKilled          3 (31s ago)   106s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          3 (29s ago)   106s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          3 (33s ago)   106s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          3 (33s ago)   106s
+RESTART web-77c8cf8984-vfflj   1/2   OOMKilled          3 (30s ago)   106s
+PODS CrashLoopBackOff 6
+PODS OOMKilled 9
+PODS Running 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:18:05 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h31m
+RESTART web-77c8cf8984-2bll2   1/2   CrashLoopBackOff   3 (13s ago)   112s
+RESTART web-77c8cf8984-4t7cl   1/2   CrashLoopBackOff   3 (8s ago)    112s
+RESTART web-77c8cf8984-5dh62   1/2   OOMKilled          3 (37s ago)   112s
+RESTART web-77c8cf8984-62bk8   1/2   CrashLoopBackOff   3 (8s ago)    112s
+RESTART web-77c8cf8984-684bk   1/2   CrashLoopBackOff   3 (5s ago)    112s
+RESTART web-77c8cf8984-dstc2   1/2   CrashLoopBackOff   3 (9s ago)    112s
+RESTART web-77c8cf8984-dz4q5   1/2   CrashLoopBackOff   3 (16s ago)   112s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          3 (39s ago)   112s
+RESTART web-77c8cf8984-j87jj   1/2   OOMKilled          3 (37s ago)   112s
+RESTART web-77c8cf8984-k827x   1/2   CrashLoopBackOff   3 (9s ago)    112s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          3 (35s ago)   112s
+RESTART web-77c8cf8984-l8tw5   1/2   OOMKilled          3 (37s ago)   112s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          3 (35s ago)   112s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          3 (39s ago)   112s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          3 (39s ago)   112s
+RESTART web-77c8cf8984-vfflj   1/2   CrashLoopBackOff   3 (9s ago)    112s
+PODS CrashLoopBackOff 8
+PODS OOMKilled 8
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:18:10 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h31m
+RESTART web-77c8cf8984-2bll2   1/2   CrashLoopBackOff   3 (18s ago)   117s
+RESTART web-77c8cf8984-4t7cl   1/2   CrashLoopBackOff   3 (13s ago)   117s
+RESTART web-77c8cf8984-5dh62   1/2   OOMKilled          3 (42s ago)   117s
+RESTART web-77c8cf8984-62bk8   1/2   CrashLoopBackOff   3 (13s ago)   117s
+RESTART web-77c8cf8984-684bk   1/2   CrashLoopBackOff   3 (10s ago)   117s
+RESTART web-77c8cf8984-dstc2   1/2   CrashLoopBackOff   3 (14s ago)   117s
+RESTART web-77c8cf8984-dz4q5   1/2   CrashLoopBackOff   3 (21s ago)   117s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          3 (44s ago)   117s
+RESTART web-77c8cf8984-j87jj   1/2   OOMKilled          3 (42s ago)   117s
+RESTART web-77c8cf8984-k827x   1/2   CrashLoopBackOff   3 (14s ago)   117s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          3 (40s ago)   117s
+RESTART web-77c8cf8984-l8tw5   1/2   OOMKilled          3 (42s ago)   117s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          3 (40s ago)   117s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          3 (44s ago)   117s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          3 (44s ago)   117s
+RESTART web-77c8cf8984-vfflj   1/2   CrashLoopBackOff   3 (14s ago)   117s
+PODS CrashLoopBackOff 8
+PODS OOMKilled 8
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:18:15 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h31m
+RESTART web-77c8cf8984-2bll2   1/2   CrashLoopBackOff   3 (23s ago)   2m2s
+RESTART web-77c8cf8984-4t7cl   1/2   CrashLoopBackOff   3 (18s ago)   2m2s
+RESTART web-77c8cf8984-5dh62   1/2   OOMKilled          3 (47s ago)   2m2s
+RESTART web-77c8cf8984-62bk8   1/2   CrashLoopBackOff   3 (18s ago)   2m2s
+RESTART web-77c8cf8984-684bk   1/2   CrashLoopBackOff   3 (15s ago)   2m2s
+RESTART web-77c8cf8984-dstc2   1/2   CrashLoopBackOff   3 (19s ago)   2m2s
+RESTART web-77c8cf8984-dz4q5   1/2   CrashLoopBackOff   3 (26s ago)   2m2s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          3 (49s ago)   2m2s
+RESTART web-77c8cf8984-j87jj   1/2   OOMKilled          3 (47s ago)   2m2s
+RESTART web-77c8cf8984-k827x   1/2   CrashLoopBackOff   3 (19s ago)   2m2s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          3 (45s ago)   2m2s
+RESTART web-77c8cf8984-l8tw5   1/2   OOMKilled          3 (47s ago)   2m2s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          3 (45s ago)   2m2s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          3 (49s ago)   2m2s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          3 (49s ago)   2m2s
+RESTART web-77c8cf8984-vfflj   1/2   CrashLoopBackOff   3 (19s ago)   2m2s
+PODS CrashLoopBackOff 8
+PODS OOMKilled 8
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:18:20 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h31m
+RESTART web-77c8cf8984-2bll2   1/2   CrashLoopBackOff   3 (28s ago)   2m7s
+RESTART web-77c8cf8984-4t7cl   1/2   CrashLoopBackOff   3 (23s ago)   2m7s
+RESTART web-77c8cf8984-5dh62   1/2   OOMKilled          3 (52s ago)   2m7s
+RESTART web-77c8cf8984-62bk8   1/2   CrashLoopBackOff   3 (23s ago)   2m7s
+RESTART web-77c8cf8984-684bk   1/2   CrashLoopBackOff   3 (20s ago)   2m7s
+RESTART web-77c8cf8984-dstc2   1/2   CrashLoopBackOff   3 (24s ago)   2m7s
+RESTART web-77c8cf8984-dz4q5   1/2   CrashLoopBackOff   3 (31s ago)   2m7s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          3 (54s ago)   2m7s
+RESTART web-77c8cf8984-j87jj   1/2   OOMKilled          3 (52s ago)   2m7s
+RESTART web-77c8cf8984-k827x   1/2   CrashLoopBackOff   3 (24s ago)   2m7s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          3 (50s ago)   2m7s
+RESTART web-77c8cf8984-l8tw5   1/2   OOMKilled          3 (52s ago)   2m7s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          3 (50s ago)   2m7s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          3 (54s ago)   2m7s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          3 (54s ago)   2m7s
+RESTART web-77c8cf8984-vfflj   1/2   CrashLoopBackOff   3 (24s ago)   2m7s
+PODS CrashLoopBackOff 8
+PODS OOMKilled 8
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:18:25 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h31m
+RESTART web-77c8cf8984-2bll2   1/2   CrashLoopBackOff   3 (33s ago)   2m12s
+RESTART web-77c8cf8984-4t7cl   1/2   CrashLoopBackOff   3 (28s ago)   2m12s
+RESTART web-77c8cf8984-5dh62   1/2   OOMKilled          3 (57s ago)   2m12s
+RESTART web-77c8cf8984-62bk8   1/2   CrashLoopBackOff   3 (28s ago)   2m12s
+RESTART web-77c8cf8984-684bk   1/2   CrashLoopBackOff   3 (25s ago)   2m12s
+RESTART web-77c8cf8984-dstc2   1/2   CrashLoopBackOff   3 (29s ago)   2m12s
+RESTART web-77c8cf8984-dz4q5   1/2   CrashLoopBackOff   3 (36s ago)   2m12s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          3 (59s ago)   2m12s
+RESTART web-77c8cf8984-j87jj   1/2   OOMKilled          3 (57s ago)   2m12s
+RESTART web-77c8cf8984-k827x   1/2   CrashLoopBackOff   3 (29s ago)   2m12s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          3 (55s ago)   2m12s
+RESTART web-77c8cf8984-l8tw5   1/2   OOMKilled          3 (57s ago)   2m12s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          3 (55s ago)   2m12s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          3 (59s ago)   2m12s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          3 (59s ago)   2m12s
+RESTART web-77c8cf8984-vfflj   1/2   CrashLoopBackOff   3 (29s ago)   2m12s
+PODS CrashLoopBackOff 8
+PODS OOMKilled 8
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:18:31 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h31m
+RESTART web-77c8cf8984-2bll2   1/2   CrashLoopBackOff   3 (39s ago)   2m18s
+RESTART web-77c8cf8984-4t7cl   1/2   CrashLoopBackOff   3 (34s ago)   2m18s
+RESTART web-77c8cf8984-5dh62   1/2   OOMKilled          3 (63s ago)   2m18s
+RESTART web-77c8cf8984-62bk8   1/2   CrashLoopBackOff   3 (34s ago)   2m18s
+RESTART web-77c8cf8984-684bk   1/2   CrashLoopBackOff   3 (31s ago)   2m18s
+RESTART web-77c8cf8984-dstc2   1/2   CrashLoopBackOff   3 (35s ago)   2m18s
+RESTART web-77c8cf8984-dz4q5   1/2   CrashLoopBackOff   3 (42s ago)   2m18s
+RESTART web-77c8cf8984-h8wp6   1/2   OOMKilled          3 (65s ago)   2m18s
+RESTART web-77c8cf8984-j87jj   1/2   OOMKilled          3 (63s ago)   2m18s
+RESTART web-77c8cf8984-k827x   1/2   CrashLoopBackOff   3 (35s ago)   2m18s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          3 (61s ago)   2m18s
+RESTART web-77c8cf8984-l8tw5   1/2   OOMKilled          3 (63s ago)   2m18s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          3 (61s ago)   2m18s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          3 (65s ago)   2m18s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          3 (65s ago)   2m18s
+RESTART web-77c8cf8984-vfflj   1/2   CrashLoopBackOff   3 (35s ago)   2m18s
+PODS CrashLoopBackOff 8
+PODS OOMKilled 8
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:18:36 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h31m
+RESTART web-77c8cf8984-2bll2   1/2   CrashLoopBackOff   3 (44s ago)   2m23s
+RESTART web-77c8cf8984-4t7cl   1/2   CrashLoopBackOff   3 (39s ago)   2m23s
+RESTART web-77c8cf8984-5dh62   1/2   OOMKilled          3 (68s ago)   2m23s
+RESTART web-77c8cf8984-62bk8   1/2   CrashLoopBackOff   3 (39s ago)   2m23s
+RESTART web-77c8cf8984-684bk   1/2   CrashLoopBackOff   3 (36s ago)   2m23s
+RESTART web-77c8cf8984-dstc2   1/2   CrashLoopBackOff   3 (40s ago)   2m23s
+RESTART web-77c8cf8984-dz4q5   1/2   CrashLoopBackOff   3 (47s ago)   2m23s
+RESTART web-77c8cf8984-h8wp6   1/2   CrashLoopBackOff   4 (1s ago)    2m23s
+RESTART web-77c8cf8984-j87jj   1/2   OOMKilled          3 (68s ago)   2m23s
+RESTART web-77c8cf8984-k827x   1/2   CrashLoopBackOff   3 (40s ago)   2m23s
+RESTART web-77c8cf8984-l75hr   1/2   OOMKilled          3 (66s ago)   2m23s
+RESTART web-77c8cf8984-l8tw5   1/2   OOMKilled          3 (68s ago)   2m23s
+RESTART web-77c8cf8984-nx2h7   1/2   OOMKilled          3 (66s ago)   2m23s
+RESTART web-77c8cf8984-qknzl   1/2   OOMKilled          3 (70s ago)   2m23s
+RESTART web-77c8cf8984-rmbnm   1/2   OOMKilled          3 (70s ago)   2m23s
+RESTART web-77c8cf8984-vfflj   1/2   CrashLoopBackOff   3 (40s ago)   2m23s
+PODS CrashLoopBackOff 9
+PODS OOMKilled 7
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=False

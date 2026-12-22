@@ -1,0 +1,15 @@
+SERVICE     STATE     <no value>
+api         running   healthy
+etcd1       running   healthy
+etcd2       running   healthy
+etcd3       running   healthy
+frontend    running   healthy
+pg-router   running   healthy
+pg-tools    running   
+pg1         running   healthy
+pg2         running   healthy
+rabbit1     running   healthy
+rabbit2     running   healthy
+rabbit3     running   healthy
+redis       running   healthy
+worker      running   healthy

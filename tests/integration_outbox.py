@@ -1,5 +1,6 @@
 import os
 from pathlib import Path
+from shutil import which
 import subprocess
 import time
 from uuid import uuid4
@@ -8,7 +9,7 @@ import httpx
 
 
 ROOT = Path(__file__).resolve().parent.parent
-DOCKER = "/Applications/Docker.app/Contents/Resources/bin/docker"
+DOCKER = which("docker") or "/Applications/Docker.app/Contents/Resources/bin/docker"
 BASE_URL = os.environ.get("SIM_BASE_URL", "http://127.0.0.1:8080")
 
 

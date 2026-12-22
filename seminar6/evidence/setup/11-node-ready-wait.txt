@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 22:17:38 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl wait --for=condition=Ready node/sim-seminar6 --timeout=180s
+
+error: timed out waiting for the condition on nodes/sim-seminar6

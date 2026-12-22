@@ -1,0 +1,10 @@
+Дата (Москва): 2026-11-12 22:32:52 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl apply -f seminar6/manifests/prometheus.yaml
+
+serviceaccount/prometheus created
+configmap/prometheus created
+clusterrole.rbac.authorization.k8s.io/prometheus created
+clusterrolebinding.rbac.authorization.k8s.io/prometheus created
+service/prometheus created
+deployment.apps/prometheus created

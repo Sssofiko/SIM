@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 22:34:26 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl rollout status deployment/web --timeout=180s
+
+deployment "web" successfully rolled out

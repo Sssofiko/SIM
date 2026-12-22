@@ -1,0 +1,114 @@
+name: sim-siem
+
+services:
+  splunk:
+    profiles: [splunk]
+    image: splunk/splunk:10.0.2
+    platform: linux/amd64
+    environment:
+      SPLUNK_START_ARGS: --accept-license
+      SPLUNK_GENERAL_TERMS: --accept-sgt-current-at-splunk-com
+      SPLUNK_PASSWORD: ${SPLUNK_ADMIN_PASSWORD:?Run python3 scripts/create_env.py}
+      SPLUNK_HEC_TOKEN: ${SPLUNK_HEC_TOKEN:?Run python3 scripts/create_env.py}
+    volumes:
+      - splunk_data:/opt/splunk/var
+      - splunk_etc:/opt/splunk/etc
+    ports:
+      - 127.0.0.1:18000:8000
+      - 127.0.0.1:18088:8088
+      - 127.0.0.1:18089:8089
+
+  alert-receiver:
+    profiles: [splunk]
+    image: python:3.12-alpine
+    command: ["python", "/opt/sim/alert_receiver.py"]
+    volumes:
+      - ./scripts/alert_receiver.py:/opt/sim/alert_receiver.py:ro
+      - ./evidence/assignments-6-10/10:/opt/sim/evidence
+
+  elasticsearch:
+    profiles: [elk]
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.17.1
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      ES_JAVA_OPTS: -Xms512m -Xmx512m
+    volumes:
+      - elasticsearch_data:/usr/share/elasticsearch/data
+    ports:
+      - 127.0.0.1:19200:9200
+
+  logstash:
+    profiles: [elk]
+    image: docker.elastic.co/logstash/logstash:8.17.1
+    environment:
+      LS_JAVA_OPTS: -Xms384m -Xmx384m
+      XPACK_MONITORING_ENABLED: "false"
+    volumes:
+      - ./infrastructure/siem/logstash.conf:/usr/share/logstash/pipeline/logstash.conf:ro
+    ports:
+      - 127.0.0.1:18081:8080
+    depends_on: [elasticsearch]
+
+  kibana:
+    profiles: [elk]
+    image: docker.elastic.co/kibana/kibana:8.17.1
+    environment:
+      ELASTICSEARCH_HOSTS: http://elasticsearch:9200
+      XPACK_SECURITY_ENABLED: "false"
+    ports:
+      - 127.0.0.1:15601:5601
+    depends_on: [elasticsearch]
+
+  graylog-mongo:
+    profiles: [graylog]
+    image: mongo:7.0
+    volumes:
+      - graylog_mongo_data:/data/db
+
+  graylog-opensearch:
+    profiles: [graylog]
+    image: opensearchproject/opensearch:2.15.0
+    environment:
+      discovery.type: single-node
+      OPENSEARCH_INITIAL_ADMIN_PASSWORD: ${OPENSEARCH_ADMIN_PASSWORD:?Run python3 scripts/create_env.py}
+      OPENSEARCH_JAVA_OPTS: -Xms512m -Xmx512m
+      bootstrap.memory_lock: "true"
+    ulimits:
+      memlock: {soft: -1, hard: -1}
+      nofile: {soft: 65536, hard: 65536}
+    volumes:
+      - graylog_search_data:/usr/share/opensearch/data
+    networks:
+      default:
+        aliases: [node-0.example.com]
+
+  graylog:
+    profiles: [graylog]
+    image: graylog/graylog:7.2
+    entrypoint: ["/usr/bin/tini", "--", "/bin/sh", "-c"]
+    command: ["keytool -importcert -noprompt -trustcacerts -alias sim-opensearch -file /opt/sim/opensearch-root-ca.pem -keystore /tmp/sim-truststore.jks -storepass changeit >/dev/null 2>&1 && exec /docker-entrypoint.sh"]
+    environment:
+      GRAYLOG_PASSWORD_SECRET: ${GRAYLOG_PASSWORD_SECRET:?Run python3 scripts/create_env.py}
+      GRAYLOG_ROOT_PASSWORD_SHA2: ${GRAYLOG_ROOT_PASSWORD_SHA2:?Run python3 scripts/create_env.py}
+      GRAYLOG_HTTP_BIND_ADDRESS: 0.0.0.0:9000
+      GRAYLOG_HTTP_EXTERNAL_URI: http://127.0.0.1:19000/
+      GRAYLOG_MONGODB_URI: mongodb://graylog-mongo:27017/graylog
+      GRAYLOG_ELASTICSEARCH_HOSTS: https://admin:${OPENSEARCH_ADMIN_PASSWORD:?Run python3 scripts/create_env.py}@node-0.example.com:9200
+      GRAYLOG_SERVER_JAVA_OPTS: -Xms512m -Xmx512m
+      JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/tmp/sim-truststore.jks -Djavax.net.ssl.trustStorePassword=changeit
+    volumes:
+      - graylog_data:/usr/share/graylog/data
+      - ./infrastructure/siem/opensearch-root-ca.pem:/opt/sim/opensearch-root-ca.pem:ro
+    ports:
+      - 127.0.0.1:19000:9000
+      - 127.0.0.1:12202:12201
+    depends_on: [graylog-mongo, graylog-opensearch]
+
+volumes:
+  splunk_data:
+  splunk_etc:
+  elasticsearch_data:
+  graylog_mongo_data:
+  graylog_search_data:
+  graylog_data:

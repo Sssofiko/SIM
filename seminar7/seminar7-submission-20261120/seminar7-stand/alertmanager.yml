@@ -1,0 +1,9 @@
+route:
+  receiver: seminar
+  group_by: [alertname]
+  group_wait: 5s
+
+receivers:
+- name: seminar
+  webhook_configs:
+  - url: "http://webhook:5000/"

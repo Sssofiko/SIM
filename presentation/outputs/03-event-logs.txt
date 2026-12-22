@@ -1,0 +1,22 @@
+api-1     | 2026-11-14 23:18:50,000 INFO EVENT PUBLISHED type=incident.created event_id=91fc4a30-4f16-426a-971e-1ca847e09a33
+api-1     | 2026-11-14 23:19:16,470 INFO EVENT PUBLISHED type=incident.updated event_id=8ba937c1-d98a-4ac4-9bc8-492a87d1ee05
+api-1     | 2026-11-14 23:19:48,986 INFO EVENT PUBLISHED type=incident.deleted event_id=3121e521-9567-4514-8340-1242a2642a1c
+worker-1  | 2026-11-14 23:18:50,009 INFO EVENT PROCESSED type=incident.created event_id=91fc4a30-4f16-426a-971e-1ca847e09a33 incident_id=17
+worker-1  | 2026-11-14 23:19:16,476 INFO EVENT PROCESSED type=incident.updated event_id=8ba937c1-d98a-4ac4-9bc8-492a87d1ee05 incident_id=17
+worker-1  | 2026-11-14 23:19:48,995 INFO EVENT PROCESSED type=incident.deleted event_id=3121e521-9567-4514-8340-1242a2642a1c incident_id=17
+worker-1  | 2026-11-14 23:23:39,250 INFO EVENT PROCESSED type=incident.created event_id=76a3a2f7-d9f9-49a7-a868-8468283b1aab incident_id=18
+worker-1  | 2026-11-14 23:23:39,288 INFO EVENT PROCESSED type=incident.updated event_id=2aa19793-4e66-4b57-9171-ee0b9962d6a3 incident_id=18
+worker-1  | 2026-11-14 23:23:39,319 INFO EVENT PROCESSED type=incident.deleted event_id=26f4fffd-b018-40e3-9f20-e7f6308e3255 incident_id=18
+api-1     | 2026-11-14 23:23:39,243 INFO EVENT PUBLISHED type=incident.created event_id=76a3a2f7-d9f9-49a7-a868-8468283b1aab
+api-1     | 2026-11-14 23:23:39,283 INFO EVENT PUBLISHED type=incident.updated event_id=2aa19793-4e66-4b57-9171-ee0b9962d6a3
+worker-1  | 2026-11-14 23:23:54,493 INFO EVENT PUBLISHED type=incident.created event_id=c4438510-36bf-405a-b211-df42acbf730b
+api-1     | 2026-11-14 23:23:39,314 INFO EVENT PUBLISHED type=incident.deleted event_id=26f4fffd-b018-40e3-9f20-e7f6308e3255
+worker-1  | 2026-11-14 23:23:54,504 INFO EVENT PROCESSED type=incident.created event_id=c4438510-36bf-405a-b211-df42acbf730b incident_id=19
+worker-1  | 2026-11-14 23:23:54,880 INFO EVENT PROCESSED type=incident.deleted event_id=cbc9c93b-9ccd-4c9d-a150-47b4f70e6762 incident_id=19
+worker-1  | 2026-11-14 23:24:22,259 INFO EVENT PROCESSED type=incident.created event_id=5aeb6f7b-8556-47d2-9d0f-6542e9e21ca0 incident_id=20
+worker-1  | 2026-11-14 23:24:22,496 INFO EVENT PROCESSED type=incident.updated event_id=102db23b-c1b6-412b-9d41-172077af02ae incident_id=20
+worker-1  | 2026-11-14 23:24:22,610 INFO EVENT PROCESSED type=incident.deleted event_id=6a43bab0-bf0f-4c8c-a65f-7ed14afb5c50 incident_id=20
+api-1     | 2026-11-14 23:23:54,874 INFO EVENT PUBLISHED type=incident.deleted event_id=cbc9c93b-9ccd-4c9d-a150-47b4f70e6762
+api-1     | 2026-11-14 23:24:22,252 INFO EVENT PUBLISHED type=incident.created event_id=5aeb6f7b-8556-47d2-9d0f-6542e9e21ca0
+api-1     | 2026-11-14 23:24:22,491 INFO EVENT PUBLISHED type=incident.updated event_id=102db23b-c1b6-412b-9d41-172077af02ae
+api-1     | 2026-11-14 23:24:22,605 INFO EVENT PUBLISHED type=incident.deleted event_id=6a43bab0-bf0f-4c8c-a65f-7ed14afb5c50

@@ -1,0 +1,9 @@
+Requests      [total, rate, throughput]         1000, 50.05, 30.67
+Duration      [total, attack, wait]             23.348s, 19.982s, 3.367s
+Latencies     [min, mean, 50, 90, 95, 99, max]  2.675ms, 3.415s, 7.224ms, 12.008s, 12.009s, 12.017s, 12.109s
+Bytes In      [total, mean]                     515120, 515.12
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           71.60%
+Status Codes  [code:count]                      200:716  503:284  
+Error Set:
+503 Service Unavailable

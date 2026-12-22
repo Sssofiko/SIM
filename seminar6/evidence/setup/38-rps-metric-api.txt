@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 22:43:40 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl get --raw /apis/custom.metrics.k8s.io/v1beta1/namespaces/default/pods/\*/http_requests_per_second
+
+{"kind":"MetricValueList","apiVersion":"custom.metrics.k8s.io/v1beta1","metadata":{},"items":[{"describedObject":{"kind":"Pod","namespace":"default","name":"web-6446575b9-9np8f","apiVersion":"/v1"},"metricName":"http_requests_per_second","timestamp":"2026-11-12T19:43:40Z","value":"303m","selector":null}]}

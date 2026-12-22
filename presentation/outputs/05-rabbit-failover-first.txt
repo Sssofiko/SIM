@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<project>/tests/integration_ha_rabbit.py", line 121, in <module>
+    main()
+  File "<project>/tests/integration_ha_rabbit.py", line 104, in main
+    wait_audit(client, second_id)
+  File "<project>/tests/integration_ha_rabbit.py", line 57, in wait_audit
+    wait_for(audit_present, f"incident.created в журнале для #{incident_id}")
+  File "<project>/tests/integration_ha_rabbit.py", line 44, in wait_for
+    raise AssertionError(f"Не дождались: {description}")
+AssertionError: Не дождались: incident.created в журнале для #178

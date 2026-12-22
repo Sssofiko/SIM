@@ -1,0 +1,18 @@
+Дата (Москва): 2026-11-12 22:33:30 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl get pods -A -o wide
+
+NAMESPACE      NAME                                    READY   STATUS              RESTARTS   AGE     IP             NODE           NOMINATED NODE   READINESS GATES
+istio-system   istio-egressgateway-5d4667d79c-62lsc    1/1     Running             0          78s     10.244.0.5     sim-seminar6   <none>           <none>
+istio-system   istio-ingressgateway-6ff6d77b59-sk4xv   1/1     Running             0          78s     10.244.0.6     sim-seminar6   <none>           <none>
+istio-system   istiod-56f7bf6447-kdtgd                 1/1     Running             0          82s     10.244.0.4     sim-seminar6   <none>           <none>
+istio-system   prometheus-6447557fdc-vhn76             0/2     ContainerCreating   0          38s     <none>         sim-seminar6   <none>           <none>
+kube-system    coredns-559f6c778d-dghvt                1/1     Running             0          4m8s    10.244.0.2     sim-seminar6   <none>           <none>
+kube-system    etcd-sim-seminar6                       1/1     Running             0          4m14s   192.168.49.2   sim-seminar6   <none>           <none>
+kube-system    kube-apiserver-sim-seminar6             1/1     Running             0          4m15s   192.168.49.2   sim-seminar6   <none>           <none>
+kube-system    kube-controller-manager-sim-seminar6    1/1     Running             0          4m14s   192.168.49.2   sim-seminar6   <none>           <none>
+kube-system    kube-proxy-7vfpx                        1/1     Running             0          4m8s    192.168.49.2   sim-seminar6   <none>           <none>
+kube-system    kube-scheduler-sim-seminar6             1/1     Running             0          4m14s   192.168.49.2   sim-seminar6   <none>           <none>
+kube-system    metrics-server-768f9f6999-cr24p         0/1     ContainerCreating   0          3m      <none>         sim-seminar6   <none>           <none>
+kube-system    storage-provisioner                     1/1     Running             0          4m13s   192.168.49.2   sim-seminar6   <none>           <none>
+monitoring     prometheus-adapter-c9f6bddd6-5jpdv      0/1     ContainerCreating   0          18s     <none>         sim-seminar6   <none>           <none>

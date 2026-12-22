@@ -1,0 +1,31 @@
+СЕМИНАР 7 — mTLS: отказ без сертификата и успех с ним
+
+$ curl -ki https://localhost:8443/
+HTTP/1.1 400 Bad Request
+Server: nginx/1.31.9
+Date: Thu, 19 Nov 2026 21:28:49 GMT
+Content-Type: text/html
+Content-Length: 237
+Connection: close
+
+<html>
+<head><title>400 No required SSL certificate was sent</title></head>
+<body>
+<center><h1>400 Bad Request</h1></center>
+<center>No required SSL certificate was sent</center>
+<hr><center>nginx/1.31.9</center>
+</body>
+</html>
+
+$ curl -ki --cert certs/client.crt --key certs/client.key https://localhost:8443/
+HTTP/1.1 200 OK
+Server: nginx/1.31.9
+Date: Thu, 19 Nov 2026 21:28:49 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Length: 3
+Connection: keep-alive
+
+ok
+
+ПРОВЕРКА ЗАВЕРШЕНА
+sofiaberdus@sofiaberdus-osx ~ % 

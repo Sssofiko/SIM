@@ -1,0 +1,16 @@
+СЕМИНАР 7 — проверка прав app-sa
+
+$ kubectl --context seminar7 auth can-i list pods -n demo --as=system:serviceaccount:demo:app-sa
+yes
+
+$ kubectl --context seminar7 auth can-i delete pods -n demo --as=system:serviceaccount:demo:app-sa
+no
+
+$ kubectl --context seminar7 auth can-i list secrets -n demo --as=system:serviceaccount:demo:app-sa
+no
+
+$ kubectl --context seminar7 auth can-i list pods -n demo --as=system:serviceaccount:demo:default
+no
+
+ПРОВЕРКА ЗАВЕРШЕНА
+sofiaberdus@sofiaberdus-osx ~ % 

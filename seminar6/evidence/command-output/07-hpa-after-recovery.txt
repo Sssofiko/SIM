@@ -1,0 +1,61 @@
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"autoscaling/v2","kind":"HorizontalPodAutoscaler","metadata":{"annotations":{},"name":"web","namespace":"default"},"spec":{"maxReplicas":10,"metrics":[{"pods":{"metric":{"name":"http_requests_per_second"},"target":{"averageValue":"50","type":"AverageValue"}},"type":"Pods"}],"minReplicas":2,"scaleTargetRef":{"apiVersion":"apps/v1","kind":"Deployment","name":"web"}}}
+  creationTimestamp: "2026-11-12T19:46:39Z"
+  generation: 5
+  name: web
+  namespace: default
+  resourceVersion: "31274"
+  uid: d56f95e9-023d-4605-a9f7-c7aeffa1488b
+spec:
+  maxReplicas: 10
+  metrics:
+  - pods:
+      metric:
+        name: http_requests_per_second
+      target:
+        averageValue: "50"
+        type: AverageValue
+    type: Pods
+  minReplicas: 2
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: web
+status:
+  conditions:
+  - lastTransitionTime: "2026-11-12T19:46:39Z"
+    message: the HPA controller was able to update the target scale to 2
+    reason: SucceededRescale
+    status: "True"
+    type: AbleToScale
+  - lastTransitionTime: "2026-11-12T23:20:24Z"
+    message: the HPA was able to successfully calculate a replica count from pods
+      metric http_requests_per_second
+    reason: ValidMetricFound
+    status: "True"
+    type: ScalingActive
+  - lastTransitionTime: "2026-11-12T23:28:10Z"
+    message: the desired count is within the acceptable range
+    reason: DesiredWithinRange
+    status: "False"
+    type: ScalingLimited
+  - lastTransitionTime: "2026-11-12T19:47:54Z"
+    message: the HPA controller did not scale the workload to zero
+    reason: NotScaledToZero
+    status: "False"
+    type: ScaledToZero
+  currentMetrics:
+  - pods:
+      current:
+        averageValue: "0"
+      metric:
+        name: http_requests_per_second
+    type: Pods
+  currentReplicas: 10
+  desiredReplicas: 2
+  lastScaleTime: "2026-11-12T23:28:10Z"
+  observedGeneration: 5

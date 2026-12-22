@@ -1,0 +1,12 @@
+worker-1  | 2026-11-14 23:35:28,212 INFO EVENT PROCESSED type=incident.created event_id=84392f73-373b-45a9-96f7-3883d2a8d371 incident_id=179
+worker-1  | 2026-11-14 23:35:28,786 INFO EVENT PROCESSED type=incident.created event_id=0e8db4f4-5477-4c5c-87a6-8380255c0679 incident_id=180
+worker-1  | 2026-11-14 23:35:28,798 INFO Действие hello выполнено; task_id=e2abcdce-8b02-4c7b-93c2-be4cfadb1de5
+worker-1  | 2026-11-14 23:35:33,057 INFO EVENT PROCESSED type=incident.deleted event_id=cb2cb7cb-a97e-4f70-934d-b117735ef7f0 incident_id=179
+worker-1  | 2026-11-14 23:35:33,084 INFO EVENT PROCESSED type=incident.deleted event_id=80649d11-5682-4eaf-a579-a382ad7e0528 incident_id=180
+worker-1  | 2026-11-14 23:36:03,438 INFO EVENT PROCESSED type=incident.created event_id=85a9a37b-2c39-4a7b-98f7-a2d320c00488 incident_id=181
+worker-1  | 2026-11-14 23:36:06,534 INFO EVENT PROCESSED type=incident.created event_id=5524694f-9614-4e93-ae18-47b77fad0090 incident_id=182
+worker-1  | 2026-11-14 23:36:07,115 INFO Действие hello выполнено; task_id=3cccda3b-9d91-4d62-805a-a6b735b1d1c6
+worker-1  | 2026-11-14 23:36:10,983 INFO EVENT PROCESSED type=incident.deleted event_id=bd456c30-bc9a-4699-8e56-679801ecf98f incident_id=181
+worker-1  | 2026-11-14 23:36:10,999 INFO EVENT PROCESSED type=incident.deleted event_id=14b0a3c0-8c1c-4722-8008-25ab766e53f0 incident_id=182
+worker-1  | 2026-11-14 23:36:33,388 INFO EVENT PROCESSED type=incident.created event_id=0562428b-e6cf-41ad-a1b4-76bbe432537f incident_id=183
+worker-1  | 2026-11-14 23:36:33,782 INFO EVENT PROCESSED type=incident.deleted event_id=77b3e9ca-0cba-4daf-a93b-d99fa1d7bd3a incident_id=183

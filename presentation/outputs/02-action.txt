@@ -1,0 +1,8 @@
+HTTP/1.1 202 Accepted
+Server: nginx/1.30.6
+Date: Sat, 14 Nov 2026 23:23:04 GMT
+Content-Type: application/json
+Content-Length: 68
+Connection: keep-alive
+
+{"task_id":"2ef6ed9a-44cb-40ea-a611-9fe1b7c6174b","status":"queued"}

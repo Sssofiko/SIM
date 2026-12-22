@@ -1,0 +1,10 @@
+SERVICE             STATE     <no value>
+api                 running   healthy
+firewall_api        running   healthy
+firewall_frontend   running   healthy
+firewall_worker     running   healthy
+frontend            running   healthy
+postgres            running   healthy
+rabbitmq            running   healthy
+redis               running   healthy
+worker              running   healthy

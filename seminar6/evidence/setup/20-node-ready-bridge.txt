@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 22:30:12 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl wait --for=condition=Ready node/sim-seminar6 --timeout=180s
+
+node/sim-seminar6 condition met

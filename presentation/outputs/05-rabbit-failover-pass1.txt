@@ -1,0 +1,1 @@
+PASS: quorum queue rabbit2 -> rabbit1; инцидент и hello обработаны после SIGKILL; leader-election=0.5s; kill-to-audit-and-hello=0.6s

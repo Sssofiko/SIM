@@ -1,0 +1,31 @@
+Хост: sofiaberdus-osx
+Время (Москва): 2026-11-12 22:39:44 MSK
+
+$ kubectl get nodes
+NAME           STATUS   ROLES           AGE   VERSION
+sim-seminar6   Ready    control-plane   10m   v1.37.0
+
+$ kubectl get pods -l app=web
+NAME                  READY   STATUS    RESTARTS   AGE
+web-6446575b9-9np8f   2/2     Running   0          5m57s
+web-6446575b9-jj5v4   2/2     Running   0          5m57s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

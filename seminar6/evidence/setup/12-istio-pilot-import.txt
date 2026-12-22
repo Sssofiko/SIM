@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 22:18:19 MSK
+Хост: sofiaberdus-osx
+Команда: docker load -i /private/tmp/sim-istio-pilot.tar
+
+Loaded image: istio/pilot:1.32.0

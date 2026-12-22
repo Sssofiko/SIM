@@ -1,0 +1,1 @@
+PASS: CRUD, cache read/invalidation, broker→worker→audit; incident_id=18; events=3

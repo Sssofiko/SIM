@@ -1,0 +1,31 @@
+Хост: sofiaberdus-osx  Время: 2026-11-13 00:54:50 MSK
+
+$ kubectl get pods -l app=web
+NAME                 READY   STATUS    RESTARTS   AGE
+web-8979b579-7srzb   2/2     Running   0          82s
+web-8979b579-9tx27   2/2     Running   0          67s
+web-8979b579-bn857   2/2     Running   0          82s
+web-8979b579-cj62h   2/2     Running   0          18m
+web-8979b579-h64dk   2/2     Running   0          97s
+web-8979b579-hk2hq   2/2     Running   0          97s
+web-8979b579-lqs9k   2/2     Running   0          82s
+web-8979b579-p8vcf   2/2     Running   0          67s
+web-8979b579-t8qtd   2/2     Running   0          82s
+web-8979b579-wvxmq   2/2     Running   0          18m
+
+$ kubectl get node sim-seminar6 -o jsonpath=...
+sim-seminar6 Ready=True MemoryPressure=False
+
+$ vegeta report seminar6/evidence/results_after.bin
+Requests      [total, rate, throughput]         240000, 2000.01, 1999.77
+Duration      [total, attack, wait]             2m0s, 2m0s, 681µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  442.125µs, 1.131ms, 704.625µs, 914.082µs, 1.324ms, 9.723ms, 120.216ms
+Bytes In      [total, mean]                     215017995, 895.91
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           99.99%
+Status Codes  [code:count]                      200:239973  503:27  
+Error Set:
+503 Service Unavailable
+
+
+

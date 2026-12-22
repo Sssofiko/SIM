@@ -1,0 +1,114 @@
+Дата (Москва): 2026-11-13 00:48:13 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl describe node sim-seminar6
+
+Name:               sim-seminar6
+Roles:              control-plane
+Labels:             beta.kubernetes.io/arch=arm64
+                    beta.kubernetes.io/os=linux
+                    kubernetes.io/arch=arm64
+                    kubernetes.io/hostname=sim-seminar6
+                    kubernetes.io/os=linux
+                    minikube.k8s.io/commit=7a9f6a841470a207de8cf4bafcccee0969d8ba10
+                    minikube.k8s.io/name=sim-seminar6
+                    minikube.k8s.io/primary=true
+                    minikube.k8s.io/updated_at=2026_11_12T22_29_16_0700
+                    minikube.k8s.io/version=v1.39.0
+                    node-role.kubernetes.io/control-plane=
+                    node.kubernetes.io/exclude-from-external-load-balancers=
+Annotations:        node.alpha.kubernetes.io/ttl: 0
+                    volumes.kubernetes.io/controller-managed-attach-detach: true
+CreationTimestamp:  Thu, 12 Nov 2026 22:29:13 +0300
+Taints:             node.kubernetes.io/memory-pressure:NoSchedule
+Unschedulable:      false
+Lease:
+  HolderIdentity:  sim-seminar6
+  AcquireTime:     <unset>
+  RenewTime:       Fri, 13 Nov 2026 00:48:09 +0300
+Conditions:
+  Type             Status  LastHeartbeatTime                 LastTransitionTime                Reason                         Message
+  ----             ------  -----------------                 ------------------                ------                         -------
+  MemoryPressure   True    Fri, 13 Nov 2026 00:45:37 +0300   Fri, 13 Nov 2026 00:45:37 +0300   KubeletHasInsufficientMemory   kubelet has insufficient memory available
+  DiskPressure     False   Fri, 13 Nov 2026 00:45:37 +0300   Thu, 12 Nov 2026 22:29:12 +0300   KubeletHasNoDiskPressure       kubelet has no disk pressure
+  PIDPressure      False   Fri, 13 Nov 2026 00:45:37 +0300   Thu, 12 Nov 2026 22:29:12 +0300   KubeletHasSufficientPID        kubelet has sufficient PID available
+  Ready            True    Fri, 13 Nov 2026 00:45:37 +0300   Fri, 13 Nov 2026 00:34:24 +0300   KubeletReady                   kubelet is posting ready status
+Addresses:
+  InternalIP:  192.168.49.2
+  Hostname:    sim-seminar6
+Capacity:
+  cpu:                8
+  ephemeral-storage:  485473984512
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  hugepages-32Mi:     0
+  hugepages-64Ki:     0
+  memory:             10172700Ki
+  pods:               110
+Allocatable:
+  cpu:                8
+  ephemeral-storage:  485473984512
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  hugepages-32Mi:     0
+  hugepages-64Ki:     0
+  memory:             5978396Ki
+  pods:               110
+System Info:
+  Machine ID:                 c7552358bf1aab9f1f21b3de6a971616
+  System UUID:                c7552358bf1aab9f1f21b3de6a971616
+  Boot ID:                    8bc8f48c-4d14-495d-a2ec-35aedd5edca7
+  Kernel Version:             7.0.14-linuxkit
+  OS Image:                   Debian GNU/Linux 12 (bookworm)
+  Operating System:           linux
+  Architecture:               arm64
+  Container Runtime Version:  containerd://2.3.4
+  Kubelet Version:            v1.37.0
+PodCIDR:                      10.244.0.0/24
+PodCIDRs:                     10.244.0.0/24
+Non-terminated Pods:          (23 in total)
+  Namespace                   Name                                     CPU Requests  CPU Limits   Memory Requests  Memory Limits  Age
+  ---------                   ----                                     ------------  ----------   ---------------  -------------  ---
+  default                     web-8979b579-4ddpd                       110m (1%)     2500m (31%)  168Mi (2%)       1280Mi (21%)   11m
+  default                     web-8979b579-6wwbr                       110m (1%)     2500m (31%)  168Mi (2%)       1280Mi (21%)   11m
+  default                     web-8979b579-8rgzb                       110m (1%)     2500m (31%)  168Mi (2%)       1280Mi (21%)   11m
+  default                     web-8979b579-9sjgj                       110m (1%)     2500m (31%)  168Mi (2%)       1280Mi (21%)   11m
+  default                     web-8979b579-cj62h                       110m (1%)     2500m (31%)  168Mi (2%)       1280Mi (21%)   11m
+  default                     web-8979b579-fhtv7                       110m (1%)     2500m (31%)  168Mi (2%)       1280Mi (21%)   11m
+  default                     web-8979b579-klj8l                       110m (1%)     2500m (31%)  168Mi (2%)       1280Mi (21%)   3m15s
+  default                     web-8979b579-wvxmq                       110m (1%)     2500m (31%)  168Mi (2%)       1280Mi (21%)   11m
+  default                     web-8979b579-xfx9g                       110m (1%)     2500m (31%)  168Mi (2%)       1280Mi (21%)   11m
+  default                     web-8979b579-zbs7s                       110m (1%)     2500m (31%)  168Mi (2%)       1280Mi (21%)   11m
+  istio-system                istio-egressgateway-5d4667d79c-62lsc     10m (0%)      2 (25%)      40Mi (0%)        1Gi (17%)      136m
+  istio-system                istio-ingressgateway-6ff6d77b59-sk4xv    10m (0%)      2 (25%)      40Mi (0%)        1Gi (17%)      136m
+  istio-system                istiod-56f7bf6447-kdtgd                  10m (0%)      0 (0%)       100Mi (1%)       0 (0%)         136m
+  istio-system                prometheus-6447557fdc-vhn76              0 (0%)        0 (0%)       0 (0%)           0 (0%)         135m
+  kube-system                 coredns-559f6c778d-dghvt                 100m (1%)     0 (0%)       70Mi (1%)        170Mi (2%)     138m
+  kube-system                 etcd-sim-seminar6                        100m (1%)     0 (0%)       100Mi (1%)       0 (0%)         138m
+  kube-system                 kube-apiserver-sim-seminar6              250m (3%)     0 (0%)       0 (0%)           0 (0%)         138m
+  kube-system                 kube-controller-manager-sim-seminar6     200m (2%)     0 (0%)       0 (0%)           0 (0%)         138m
+  kube-system                 kube-proxy-7vfpx                         0 (0%)        0 (0%)       0 (0%)           0 (0%)         138m
+  kube-system                 kube-scheduler-sim-seminar6              100m (1%)     0 (0%)       0 (0%)           0 (0%)         138m
+  kube-system                 metrics-server-768f9f6999-cr24p          100m (1%)     0 (0%)       200Mi (3%)       0 (0%)         137m
+  kube-system                 storage-provisioner                      0 (0%)        0 (0%)       0 (0%)           0 (0%)         138m
+  monitoring                  prometheus-adapter-c9f6bddd6-5jpdv       0 (0%)        0 (0%)       0 (0%)           0 (0%)         135m
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests      Limits
+  --------           --------      ------
+  cpu                1980m (24%)   29 (362%)
+  memory             2230Mi (38%)  15018Mi (257%)
+  ephemeral-storage  0 (0%)        0 (0%)
+  hugepages-1Gi      0 (0%)        0 (0%)
+  hugepages-2Mi      0 (0%)        0 (0%)
+  hugepages-32Mi     0 (0%)        0 (0%)
+  hugepages-64Ki     0 (0%)        0 (0%)
+Events:
+  Type    Reason                     Age                 From     Message
+  ----    ------                     ----                ----     -------
+  Normal  NodeNotReady               14m                 kubelet  Node sim-seminar6 status is now: NodeNotReady
+  Normal  NodeReady                  13m (x2 over 138m)  kubelet  Node sim-seminar6 status is now: NodeReady
+  Normal  Starting                   6m32s               kubelet  Starting kubelet.
+  Normal  NodeHasSufficientMemory    6m32s               kubelet  Node sim-seminar6 status is now: NodeHasSufficientMemory
+  Normal  NodeHasNoDiskPressure      6m32s               kubelet  Node sim-seminar6 status is now: NodeHasNoDiskPressure
+  Normal  NodeHasSufficientPID       6m32s               kubelet  Node sim-seminar6 status is now: NodeHasSufficientPID
+  Normal  NodeHasInsufficientMemory  2m36s               kubelet  Node sim-seminar6 status is now: NodeHasInsufficientMemory

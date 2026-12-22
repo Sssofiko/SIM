@@ -1,0 +1,10 @@
+groups:
+- name: seminar
+  rules:
+  - alert: HighErrorRate
+    expr: sum(rate(http_requests_total{status=~"5.."}[1m])) > 0.5
+    for: 30s
+    labels:
+      severity: critical
+    annotations:
+      summary: "Рост 5xx: открыть логи app"

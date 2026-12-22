@@ -1,0 +1,18 @@
+Дата (Москва): 2026-11-12 22:36:33 MSK
+Хост: sofiaberdus-osx
+Команда: python3 seminar6/tools/pull_dockerhub_parallel.py prom/prometheus v3.10.0 /private/tmp/sim-prometheus-oci.tar
+
+downloading sha256:5ccfaca220fcb8f8144d7eedd9899246f4ad8273ccfe6eb079264a612df15f92 (5477 bytes, 24 connections)
+  1/1 parts in 9s
+verified sha256:5ccfaca220fcb8f8144d7eedd9899246f4ad8273ccfe6eb079264a612df15f92
+downloading sha256:e6acbf2f9247305fcd8bdf8de801fab4a1b75c0e51fc4d4ba92417595527fdae (845602 bytes, 24 connections)
+  1/1 parts in 15s
+verified sha256:e6acbf2f9247305fcd8bdf8de801fab4a1b75c0e51fc4d4ba92417595527fdae
+downloading sha256:1584b6c7c52e56998699a4285967122aa602f579786001039cfa395104558baa (324582 bytes, 24 connections)
+  1/1 parts in 3s
+verified sha256:1584b6c7c52e56998699a4285967122aa602f579786001039cfa395104558baa
+downloading sha256:2374d088e85cbf2a482a9f150a7b7962941365cf7bcee736a109585adbd3fb50 (70905487 bytes, 24 connections)
+  12/17 parts in 130s
+  17/17 parts in 205s
+verified sha256:2374d088e85cbf2a482a9f150a7b7962941365cf7bcee736a109585adbd3fb50
+downloading sha256:4aad0334b4a58f348cffb6b37260356a60d84839af3ffd0883925550f218790a (60729900 bytes, 24 connections)

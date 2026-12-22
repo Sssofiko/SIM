@@ -1,0 +1,250 @@
+
+===== 2026-11-13 02:10:29 MSK
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   0/50      2         50        2          3h23m
+PODS Running 2
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:10:35 MSK
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   0/50      2         50        2          3h23m
+PODS Running 2
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:10:40 MSK
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   0/50      2         50        2          3h24m
+PODS Running 2
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:10:45 MSK
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   0/50      2         50        2          3h24m
+PODS Running 2
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:10:50 MSK
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   0/50      2         50        2          3h24m
+PODS Running 2
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:10:55 MSK
+NAME   REFERENCE        TARGETS      MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   104444m/50   2         50        2          3h24m
+PODS Running 2
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:11:01 MSK
+NAME   REFERENCE        TARGETS      MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   104444m/50   2         50        2          3h24m
+PODS Running 2
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:11:06 MSK
+NAME   REFERENCE        TARGETS      MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   104444m/50   2         50        2          3h24m
+PODS Running 2
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:11:11 MSK
+NAME   REFERENCE        TARGETS      MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   388848m/50   2         50        2          3h24m
+PODS Running 4
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:11:16 MSK
+NAME   REFERENCE        TARGETS      MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   388848m/50   2         50        2          3h24m
+PODS Running 4
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:11:21 MSK
+NAME   REFERENCE        TARGETS      MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   388848m/50   2         50        2          3h24m
+PODS Running 4
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:11:26 MSK
+NAME   REFERENCE        TARGETS      MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   584230m/50   2         50        4          3h24m
+PODS Running 8
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:11:32 MSK
+NAME   REFERENCE        TARGETS      MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   584230m/50   2         50        4          3h24m
+PODS Running 8
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:11:37 MSK
+NAME   REFERENCE        TARGETS      MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   584230m/50   2         50        4          3h24m
+PODS Running 8
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:11:42 MSK
+NAME   REFERENCE        TARGETS      MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   707681m/50   2         50        8          3h25m
+PODS Running 12
+PODS PodInitializing 3
+PODS Init:1/2 1
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:11:47 MSK
+NAME   REFERENCE        TARGETS      MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   707681m/50   2         50        8          3h25m
+PODS Running 16
+sim-seminar6 Ready=True MemoryPressure=False
+
+===== 2026-11-13 02:11:53 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h25m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:11:58 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h25m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:12:03 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h25m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:12:08 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h25m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:12:13 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h25m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:12:19 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h25m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:12:24 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h25m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:12:29 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h25m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:12:34 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h25m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:12:39 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h26m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:12:45 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h26m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:12:50 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h26m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:12:55 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h26m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:13:00 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h26m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:13:05 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h26m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:13:10 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h26m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:13:16 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h26m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:13:21 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h26m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True
+
+===== 2026-11-13 02:13:26 MSK
+NAME   REFERENCE        TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   <unknown>/50   2         50        16         3h26m
+PODS Running 15
+PODS Pending 1
+PODS Completed 1
+sim-seminar6 Ready=True MemoryPressure=True

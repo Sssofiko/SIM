@@ -1,0 +1,120 @@
+[2J[0;0HRequests      [total, rate, throughput]         2049, 170.57, 0.00
+Duration      [total, attack, wait]             15.013s, 12.013s, 3s
+Latencies     [min, mean, 50, 90, 95, 99, max]  3s, 3s, 3s, 3s, 3.001s, 3.003s, 3.005s
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           0.00%
+Status Codes  [code:count]                      0:2049  
+Error Set:
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+[2J[0;0HRequests      [total, rate, throughput]         3585, 170.57, 0.00
+Duration      [total, attack, wait]             24.019s, 21.018s, 3.001s
+Latencies     [min, mean, 50, 90, 95, 99, max]  3s, 3s, 3s, 3.001s, 3.001s, 3.003s, 3.005s
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           0.00%
+Status Codes  [code:count]                      0:3585  
+Error Set:
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+[2J[0;0HRequests      [total, rate, throughput]         5121, 170.56, 0.00
+Duration      [total, attack, wait]             33.026s, 30.025s, 3.001s
+Latencies     [min, mean, 50, 90, 95, 99, max]  3s, 3s, 3s, 3.001s, 3.001s, 3.003s, 3.006s
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           0.00%
+Status Codes  [code:count]                      0:5121  
+Error Set:
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+[2J[0;0HRequests      [total, rate, throughput]         7169, 170.56, 0.00
+Duration      [total, attack, wait]             45.034s, 42.032s, 3.003s
+Latencies     [min, mean, 50, 90, 95, 99, max]  3s, 3s, 3s, 3.001s, 3.002s, 3.006s, 3.016s
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           0.00%
+Status Codes  [code:count]                      0:7169  
+Error Set:
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+[2J[0;0HRequests      [total, rate, throughput]         8705, 170.55, 0.00
+Duration      [total, attack, wait]             54.041s, 51.041s, 3s
+Latencies     [min, mean, 50, 90, 95, 99, max]  3s, 3.001s, 3s, 3.001s, 3.002s, 3.005s, 3.016s
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           0.00%
+Status Codes  [code:count]                      0:8705  
+Error Set:
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+[2J[0;0HRequests      [total, rate, throughput]         14693, 233.42, 0.00
+Duration      [total, attack, wait]             1m3s, 1m3s, 60.28ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  9.771ms, 2.131s, 3s, 3.001s, 3.002s, 3.004s, 3.016s
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           0.00%
+Status Codes  [code:count]                      0:14693  
+Error Set:
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+Get "http://127.0.0.1:18080/": EOF
+[2J[0;0HRequests      [total, rate, throughput]         28643, 395.00, 0.00
+Duration      [total, attack, wait]             1m13s, 1m13s, 517.425ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  9.771ms, 1.296s, 417.208ms, 3.001s, 3.001s, 3.003s, 3.016s
+Bytes In      [total, mean]                     0, 0.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           0.00%
+Status Codes  [code:count]                      0:28643  
+Error Set:
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+Get "http://127.0.0.1:18080/": EOF
+[2J[0;0HRequests      [total, rate, throughput]         34241, 412.56, 0.00
+Duration      [total, attack, wait]             1m23s, 1m23s, 14.643ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  2.047ms, 1.218s, 419.018ms, 3.001s, 3.001s, 3.003s, 3.016s
+Bytes In      [total, mean]                     14896, 0.44
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           0.00%
+Status Codes  [code:count]                      0:33457  503:784  
+Error Set:
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+Get "http://127.0.0.1:18080/": EOF
+503 Service Unavailable
+[2J[0;0HRequests      [total, rate, throughput]         186008, 1999.92, 0.00
+Duration      [total, attack, wait]             1m33s, 1m33s, 659.875µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  316.333µs, 254.183ms, 31.133ms, 395.054ms, 3s, 3.001s, 3.016s
+Bytes In      [total, mean]                     2894422, 15.56
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           0.00%
+Status Codes  [code:count]                      0:33670  503:152338  
+Error Set:
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+Get "http://127.0.0.1:18080/": EOF
+503 Service Unavailable
+[2J[0;0HRequests      [total, rate, throughput]         206017, 2000.01, 0.00
+Duration      [total, attack, wait]             1m43s, 1m43s, 397.958µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  263.792µs, 231.602ms, 28.564ms, 362.149ms, 3s, 3.001s, 3.016s
+Bytes In      [total, mean]                     3274593, 15.89
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           0.00%
+Status Codes  [code:count]                      0:33670  503:172347  
+Error Set:
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+Get "http://127.0.0.1:18080/": EOF
+503 Service Unavailable
+[2J[0;0HRequests      [total, rate, throughput]         226017, 2000.01, 0.00
+Duration      [total, attack, wait]             1m53s, 1m53s, 535.125µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  263.792µs, 211.152ms, 25.611ms, 337.192ms, 2.704s, 3.001s, 3.016s
+Bytes In      [total, mean]                     3654593, 16.17
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           0.00%
+Status Codes  [code:count]                      0:33670  503:192347  
+Error Set:
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+Get "http://127.0.0.1:18080/": EOF
+503 Service Unavailable
+Requests      [total, rate, throughput]         240000, 2000.00, 0.00
+Duration      [total, attack, wait]             2m0s, 2m0s, 1.169ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  263.792µs, 198.935ms, 23.761ms, 317.63ms, 1.596s, 3.001s, 3.016s
+Bytes In      [total, mean]                     3920270, 16.33
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           0.00%
+Status Codes  [code:count]                      0:33670  503:206330  
+Error Set:
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+Get "http://127.0.0.1:18080/": EOF
+503 Service Unavailable

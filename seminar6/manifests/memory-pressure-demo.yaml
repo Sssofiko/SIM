@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: memory-pressure-demo
+  labels:
+    demo: seminar6-failure
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      demo: memory-pressure
+  template:
+    metadata:
+      labels:
+        demo: memory-pressure
+      annotations:
+        sidecar.istio.io/inject: "false"
+    spec:
+      containers:
+        - name: ballast
+          image: nginx:alpine
+          command:
+            - sh
+            - -c
+            - |
+              i=0
+              while [ "$i" -lt 30 ]; do
+                dd if=/dev/zero of="/memory/chunk-$i" bs=1M count=100 2>/dev/null || break
+                i=$((i+1))
+                echo "allocated ${i}00 MiB"
+                sleep 2
+              done
+              sleep 600
+          resources:
+            requests:
+              cpu: 10m
+              memory: 512Mi
+          volumeMounts:
+            - name: memory
+              mountPath: /memory
+      volumes:
+        - name: memory
+          emptyDir:
+            medium: Memory
+            sizeLimit: 3000Mi

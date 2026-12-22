@@ -1,0 +1,40 @@
+Хост: sofiaberdus-osx  Время: 2026-11-13 00:50:14 MSK
+
+$ kubectl get destinationrule web -o yaml
+apiVersion: networking.istio.io/v1
+kind: DestinationRule
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"networking.istio.io/v1","kind":"DestinationRule","metadata":{"annotations":{},"name":"web","namespace":"default"},"spec":{"host":"web.default.svc.cluster.local","trafficPolicy":{"connectionPool":{"http":{"http1MaxPendingRequests":50},"tcp":{"maxConnections":100}},"outlierDetection":{"baseEjectionTime":"30s","consecutive5xxErrors":5,"interval":"10s","maxEjectionPercent":50}}}}
+  creationTimestamp: "2026-11-12T21:49:21Z"
+  generation: 1
+  name: web
+  namespace: default
+  resourceVersion: "18228"
+  uid: 1d7d1ade-c59b-48c0-8cdf-91d582950d7a
+spec:
+  host: web.default.svc.cluster.local
+  trafficPolicy:
+    connectionPool:
+      http:
+        http1MaxPendingRequests: 50
+      tcp:
+        maxConnections: 100
+    outlierDetection:
+      baseEjectionTime: 30s
+      consecutive5xxErrors: 5
+      interval: 10s
+      maxEjectionPercent: 50
+
+
+
+
+
+
+
+
+
+
+
+

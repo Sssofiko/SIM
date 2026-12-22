@@ -1,0 +1,30 @@
+Хост: sofiaberdus-osx  Время: 2026-11-13 00:40:18 MSK
+
+$ kubectl get pods -l demo=seminar6-failure
+NAME           READY   STATUS      RESTARTS   AGE
+oom-demo       0/1     OOMKilled   0          78s
+pending-demo   0/1     Pending     0          4m38s
+
+$ kubectl get pod oom-demo -o jsonpath=...
+OOMKilled (exit=137)
+
+$ kubectl get events --field-selector involvedObject.name=pending-demo
+LAST SEEN   TYPE      REASON             OBJECT             MESSAGE
+2m          Warning   FailedScheduling   pod/pending-demo   0/1 nodes are available: 1 Insufficient memory. preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+
+$ kubectl get node -o jsonpath=...
+sim-seminar6 Ready=True MemoryPressure=False
+
+$ vegeta report seminar6/evidence/results_before_pressure.bin
+Requests      [total, rate, throughput]         149421, 1244.68, 1231.66
+Duration      [total, attack, wait]             2m1s, 2m0s, 1.269s
+Latencies     [min, mean, 50, 90, 95, 99, max]  492.417µs, 180.278ms, 878.286µs, 92.548ms, 933.595ms, 2.976s, 24.604s
+Bytes In      [total, mean]                     133881216, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:149421  
+Error Set:
+
+
+
+

@@ -1,0 +1,11 @@
+NAME                 READY   STATUS    RESTARTS   AGE
+web-8979b579-7srzb   2/2     Running   0          82s
+web-8979b579-9tx27   2/2     Running   0          67s
+web-8979b579-bn857   2/2     Running   0          82s
+web-8979b579-cj62h   2/2     Running   0          18m
+web-8979b579-h64dk   2/2     Running   0          97s
+web-8979b579-hk2hq   2/2     Running   0          97s
+web-8979b579-lqs9k   2/2     Running   0          82s
+web-8979b579-p8vcf   2/2     Running   0          67s
+web-8979b579-t8qtd   2/2     Running   0          82s
+web-8979b579-wvxmq   2/2     Running   0          18m

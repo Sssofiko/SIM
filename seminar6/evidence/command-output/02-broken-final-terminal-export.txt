@@ -1,0 +1,31 @@
+Хост: sofiaberdus-osx  Время: 2026-11-13 00:47:33 MSK
+
+$ kubectl get pods -l demo=seminar6-failure
+NAME           READY   STATUS      RESTARTS   AGE
+oom-demo       0/1     OOMKilled   0          8m33s
+pending-demo   0/1     Pending     0          11m
+
+$ kubectl get pods -l demo=memory-pressure
+NAME                                    READY   STATUS    RESTARTS   AGE
+memory-pressure-demo-55bc8c4f98-2hzdw   0/1     Error     0          2m57s
+memory-pressure-demo-55bc8c4f98-2nkfp   0/1     Error     0          119s
+memory-pressure-demo-55bc8c4f98-9cvm8   0/1     Pending   0          65s
+
+$ kubectl get node sim-seminar6 -o jsonpath=...
+sim-seminar6 Ready=True MemoryPressure=True
+
+$ vegeta report seminar6/evidence/results_memorypressure.bin
+Requests      [total, rate, throughput]         240000, 2000.01, 1999.99
+Duration      [total, attack, wait]             2m0s, 2m0s, 774.834µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  464.917µs, 1.6ms, 755.426µs, 1.237ms, 2.256ms, 22.21ms, 184.581ms
+Bytes In      [total, mean]                     215040000, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:240000  
+Error Set:
+
+
+
+
+
+

@@ -1,0 +1,118 @@
+[2J[0;0HRequests      [total, rate, throughput]         20097, 2000.09, 1999.93
+Duration      [total, attack, wait]             10.049s, 10.048s, 815.042µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  458.625µs, 1.42ms, 702.42µs, 878.501µs, 1.263ms, 24.659ms, 108.028ms
+Bytes In      [total, mean]                     18006912, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:20097  
+Error Set:
+[2J[0;0HRequests      [total, rate, throughput]         40096, 2000.04, 1999.85
+Duration      [total, attack, wait]             20.049s, 20.048s, 1.858ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 1.116ms, 704.526µs, 873.918µs, 1.16ms, 9.471ms, 108.028ms
+Bytes In      [total, mean]                     35926016, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:40096  
+Error Set:
+[2J[0;0HRequests      [total, rate, throughput]         59994, 1999.56, 1994.36
+Duration      [total, attack, wait]             30.082s, 30.004s, 78.325ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 1.355ms, 715.338µs, 1.047ms, 1.757ms, 20.038ms, 108.028ms
+Bytes In      [total, mean]                     53754624, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:59994  
+Error Set:
+[2J[0;0HRequests      [total, rate, throughput]         79682, 1992.70, 1989.49
+Duration      [total, attack, wait]             40.051s, 39.987s, 64.512ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 2.356ms, 726.536µs, 1.24ms, 2.219ms, 40.966ms, 324.772ms
+Bytes In      [total, mean]                     71395072, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:79682  
+Error Set:
+[2J[0;0HRequests      [total, rate, throughput]         100097, 2000.02, 1999.99
+Duration      [total, attack, wait]             50.049s, 50.048s, 786.917µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 7.303ms, 738.122µs, 2.225ms, 15.51ms, 190.525ms, 684.989ms
+Bytes In      [total, mean]                     89686912, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:100097  
+Error Set:
+[2J[0;0HRequests      [total, rate, throughput]         120097, 2000.02, 1999.99
+Duration      [total, attack, wait]             1m0s, 1m0s, 709.75µs
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 10.162ms, 746.167µs, 3.822ms, 42.491ms, 274.755ms, 684.989ms
+Bytes In      [total, mean]                     107606912, 896.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:120097  
+Error Set:
+[2J[0;0HRequests      [total, rate, throughput]         136400, 2000.01, 1915.01
+Duration      [total, attack, wait]             1m11s, 1m8s, 3s
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 25.357ms, 762.336µs, 57.524ms, 148.885ms, 510.321ms, 3.001s
+Bytes In      [total, mean]                     122172476, 895.69
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           99.96%
+Status Codes  [code:count]                      0:1  200:136347  502:52  
+Error Set:
+502 Bad Gateway
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+[2J[0;0HRequests      [total, rate, throughput]         137936, 1786.66, 1700.00
+Duration      [total, attack, wait]             1m20s, 1m17s, 3.001s
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 58.484ms, 764.211µs, 74.766ms, 190.845ms, 2.698s, 3.004s
+Bytes In      [total, mean]                     122172476, 885.72
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           98.85%
+Status Codes  [code:count]                      0:1537  200:136347  502:52  
+Error Set:
+502 Bad Gateway
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+[2J[0;0HRequests      [total, rate, throughput]         139984, 1569.17, 1478.68
+Duration      [total, attack, wait]             1m32s, 1m29s, 3s
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 101.523ms, 766.693µs, 94.788ms, 312.954ms, 3s, 3.005s
+Bytes In      [total, mean]                     122172476, 872.76
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           97.40%
+Status Codes  [code:count]                      0:3585  200:136347  502:52  
+Error Set:
+502 Bad Gateway
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+[2J[0;0HRequests      [total, rate, throughput]         141520, 1440.93, 1347.11
+Duration      [total, attack, wait]             1m41s, 1m38s, 3s
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 132.987ms, 768.704µs, 109.003ms, 437.524ms, 3s, 3.015s
+Bytes In      [total, mean]                     122172476, 863.29
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           96.34%
+Status Codes  [code:count]                      0:5121  200:136347  502:52  
+Error Set:
+502 Bad Gateway
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+[2J[0;0HRequests      [total, rate, throughput]         143056, 1334.21, 1237.02
+Duration      [total, attack, wait]             1m50s, 1m47s, 3.001s
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 163.776ms, 770.775µs, 131.807ms, 736.932ms, 3s, 3.015s
+Bytes In      [total, mean]                     122172476, 854.02
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           95.31%
+Status Codes  [code:count]                      0:6657  200:136347  502:52  
+Error Set:
+502 Bad Gateway
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+[2J[0;0HRequests      [total, rate, throughput]         145104, 1217.05, 1115.53
+Duration      [total, attack, wait]             2m2s, 1m59s, 3s
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 203.821ms, 773.633µs, 174.993ms, 3s, 3.001s, 3.025s
+Bytes In      [total, mean]                     122172476, 841.96
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           93.97%
+Status Codes  [code:count]                      0:8705  200:136347  502:52  
+Error Set:
+502 Bad Gateway
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+Requests      [total, rate, throughput]         145616, 1191.37, 1088.80
+Duration      [total, attack, wait]             2m5s, 2m2s, 3.001s
+Latencies     [min, mean, 50, 90, 95, 99, max]  454.958µs, 213.654ms, 774.366µs, 192.878ms, 3s, 3.001s, 3.025s
+Bytes In      [total, mean]                     122172476, 839.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           93.63%
+Status Codes  [code:count]                      0:9217  200:136347  502:52  
+Error Set:
+502 Bad Gateway
+Get "http://127.0.0.1:18080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)

@@ -1,0 +1,20 @@
+Дата (Москва): 2026-11-12 22:08:58 MSK
+Хост: sofiaberdus-osx
+Команда: python3 seminar6/tools/pull_dockerhub_parallel.py istio/pilot 1.32.0 /private/tmp/sim-istio-pilot.tar
+
+downloading sha256:141a784eb6e11394b06f3546e4b3dfbd8f9f7119d219111166e9211cea395027 (3330 bytes, 24 connections)
+  1/1 parts in 1s
+verified sha256:141a784eb6e11394b06f3546e4b3dfbd8f9f7119d219111166e9211cea395027
+downloading sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 (28940126 bytes, 24 connections)
+  7/7 parts in 124s
+verified sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607
+downloading sha256:db5c3de43d81f7b5c367b66551a0a939ee4a9684ecc3c4d8686d0da9ac74d8c5 (11743926 bytes, 24 connections)
+  3/3 parts in 104s
+verified sha256:db5c3de43d81f7b5c367b66551a0a939ee4a9684ecc3c4d8686d0da9ac74d8c5
+downloading sha256:7bb5c7d9a1bd7071a57bcf6f35c71af2a3492464ff02b80a0d559949c853fa73 (4491 bytes, 24 connections)
+  1/1 parts in 4s
+verified sha256:7bb5c7d9a1bd7071a57bcf6f35c71af2a3492464ff02b80a0d559949c853fa73
+downloading sha256:c5e63030bdeabc6c3a101b1c309cdf886f445555be094657c80f295b82545497 (31233377 bytes, 24 connections)
+  8/8 parts in 114s
+verified sha256:c5e63030bdeabc6c3a101b1c309cdf886f445555be094657c80f295b82545497
+ready: /private/tmp/sim-istio-pilot.tar (71946240 bytes)

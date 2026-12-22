@@ -1,0 +1,10 @@
+СЕМИНАР 7 — создаём 5xx через mTLS для срабатывания алерта
+
+$ curl "http://localhost:8000/fail?mode=on"
+fail_mode=true
+
+$ 120 запросов HTTPS с клиентским сертификатом, пауза 0.5 с
+HTTP 500: 120 из 120; другие ответы: 0
+
+ПРОВЕРКА ЗАВЕРШЕНА
+sofiaberdus@sofiaberdus-osx ~ % 

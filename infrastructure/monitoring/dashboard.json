@@ -1,0 +1,34 @@
+{
+  "title": "Security Incident Manager",
+  "uid": "sim-overview",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "5s",
+  "time": {"from": "now-15m", "to": "now"},
+  "panels": [
+    {
+      "id": 1,
+      "title": "Доступность компонентов",
+      "type": "stat",
+      "gridPos": {"x": 0, "y": 0, "w": 24, "h": 7},
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "targets": [{"expr": "up", "refId": "A", "legendFormat": "{{job}}"}]
+    },
+    {
+      "id": 2,
+      "title": "Запросы API в секунду",
+      "type": "timeseries",
+      "gridPos": {"x": 0, "y": 7, "w": 12, "h": 8},
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "targets": [{"expr": "sum(rate(sim_http_requests_total[1m]))", "refId": "A"}]
+    },
+    {
+      "id": 3,
+      "title": "Решения WAF",
+      "type": "timeseries",
+      "gridPos": {"x": 12, "y": 7, "w": 12, "h": 8},
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "targets": [{"expr": "sum by (result) (rate(sim_waf_rate_checks_total[1m]))", "refId": "A", "legendFormat": "{{result}}"}]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-13 00:48:29 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl delete -f seminar6/manifests/memory-pressure-demo.yaml --wait=false
+
+deployment.apps "memory-pressure-demo" deleted from default namespace

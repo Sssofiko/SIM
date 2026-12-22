@@ -1,0 +1,25 @@
+apiVersion: networking.istio.io/v1
+kind: DestinationRule
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"networking.istio.io/v1","kind":"DestinationRule","metadata":{"annotations":{},"name":"web","namespace":"default"},"spec":{"host":"web.default.svc.cluster.local","trafficPolicy":{"connectionPool":{"http":{"http1MaxPendingRequests":50},"tcp":{"maxConnections":100}},"outlierDetection":{"baseEjectionTime":"30s","consecutive5xxErrors":5,"interval":"10s","maxEjectionPercent":50}}}}
+  creationTimestamp: "2026-11-12T23:19:21Z"
+  generation: 1
+  name: web
+  namespace: default
+  resourceVersion: "30393"
+  uid: 9e2d4261-ef7a-4068-84c8-6645475fc7f8
+spec:
+  host: web.default.svc.cluster.local
+  trafficPolicy:
+    connectionPool:
+      http:
+        http1MaxPendingRequests: 50
+      tcp:
+        maxConnections: 100
+    outlierDetection:
+      baseEjectionTime: 30s
+      consecutive5xxErrors: 5
+      interval: 10s
+      maxEjectionPercent: 50

@@ -1,0 +1,13 @@
+Дата (Москва): 2026-11-13 01:09:29 MSK
+Хост: sofiaberdus-osx
+Команда: wrk -t4 -c100 -d60s http://127.0.0.1:18080/
+
+Running 1m test @ http://127.0.0.1:18080/
+  4 threads and 100 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    11.93ms   16.94ms 330.76ms   90.03%
+    Req/Sec     3.29k   728.76     5.87k    72.46%
+  785124 requests in 1.00m, 635.09MB read
+  Non-2xx or 3xx responses: 258406
+Requests/sec:  13075.03
+Transfer/sec:     10.58MB

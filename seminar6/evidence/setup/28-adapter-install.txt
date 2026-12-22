@@ -1,0 +1,16 @@
+Дата (Москва): 2026-11-12 22:33:11 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh helm install prometheus-adapter prometheus-community/prometheus-adapter -n monitoring --create-namespace -f seminar6/manifests/adapter-values.yaml
+
+NAME: prometheus-adapter
+LAST DEPLOYED: Thu Nov 12 22:33:11 2026
+NAMESPACE: monitoring
+STATUS: deployed
+REVISION: 1
+DESCRIPTION: Install complete
+TEST SUITE: None
+NOTES:
+prometheus-adapter has been deployed.
+In a few minutes you should be able to list metrics using the following command(s):
+
+  kubectl get --raw /apis/custom.metrics.k8s.io/v1beta1

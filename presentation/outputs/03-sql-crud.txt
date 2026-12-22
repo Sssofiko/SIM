@@ -1,0 +1,14 @@
+INSERT через POST /api/incidents -> HTTP 201, id=20
+SELECT id, title, status FROM incidents WHERE id=20
+20|Проверка SQL 4d790576|new
+SELECT через GET /api/incidents/20 -> HTTP 200, status=new
+UPDATE через PATCH /api/incidents/20 -> HTTP 200
+20|Проверка SQL 4d790576|in_progress
+DELETE через DELETE /api/incidents/20 -> HTTP 204
+SELECT count(*) FROM incidents WHERE id=20
+0
+SELECT event_type FROM audit_events WHERE incident_id=20 ORDER BY id
+incident.created
+incident.updated
+incident.deleted
+PASS: INSERT / SELECT / UPDATE / DELETE и три события аудита

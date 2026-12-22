@@ -1,0 +1,6 @@
+Дата (Москва): 2026-11-12 22:33:47 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl apply -f seminar6/manifests/web.yaml
+
+deployment.apps/web created
+service/web created

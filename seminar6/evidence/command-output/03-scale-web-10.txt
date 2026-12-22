@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-13 00:36:34 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl scale deployment web --replicas=10
+
+deployment.apps/web scaled

@@ -1,0 +1,6 @@
+Дата (Москва): 2026-11-12 22:45:59 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl top nodes
+
+NAME           CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+sim-seminar6   1482m        18%      1694Mi          17%         

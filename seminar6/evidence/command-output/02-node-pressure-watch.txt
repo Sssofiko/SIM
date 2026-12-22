@@ -1,0 +1,4 @@
+NAME           MEMORY_PRESSURE
+sim-seminar6   False
+sim-seminar6   True
+sim-seminar6   True

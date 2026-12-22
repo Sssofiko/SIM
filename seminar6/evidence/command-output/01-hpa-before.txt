@@ -1,0 +1,6 @@
+Дата (Москва): 2026-11-12 22:46:53 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl get hpa web
+
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   0/50      2         10        2          14s

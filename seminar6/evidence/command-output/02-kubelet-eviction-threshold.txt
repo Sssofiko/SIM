@@ -1,0 +1,10 @@
+Дата (Москва): 2026-11-13 00:48:13 MSK
+Хост: sofiaberdus-osx
+Команда: docker exec sim-seminar6 sh -c grep\ -n\ -A\ 5\ \'\^evictionHard:\'\ /var/lib/kubelet/config.yaml
+
+22:evictionHard:
+23-  memory.available: 4Gi
+24-  imagefs.available: 0%
+25-  nodefs.available: 0%
+26-  nodefs.inodesFree: 0%
+27-evictionPressureTransitionPeriod: 0s

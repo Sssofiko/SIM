@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 22:44:22 MSK
+Хост: sofiaberdus-osx
+Команда: curl -fsSG --data-urlencode query=sum\ by\ \(pod\)\ \(rate\(istio_requests_total\{reporter=\"destination\"\,destination_workload=\"web\"\}\[1m\]\)\) http://127.0.0.1:9090/api/v1/query
+
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"pod":"web-6446575b9-9np8f"},"value":[1794512662.256,"0"]},{"metric":{"pod":"web-6446575b9-jj5v4"},"value":[1794512662.256,"0"]}]}}

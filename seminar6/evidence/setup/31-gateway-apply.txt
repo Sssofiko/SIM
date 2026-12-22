@@ -1,0 +1,6 @@
+Дата (Москва): 2026-11-12 22:34:05 MSK
+Хост: sofiaberdus-osx
+Команда: seminar6/tools/kube.sh kubectl apply -f seminar6/manifests/gateway.yaml
+
+gateway.networking.istio.io/web created
+virtualservice.networking.istio.io/web created

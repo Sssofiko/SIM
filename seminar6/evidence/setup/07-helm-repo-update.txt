@@ -1,0 +1,7 @@
+Дата (Москва): 2026-11-12 22:06:25 MSK
+Хост: sofiaberdus-osx
+Команда: helm repo update prometheus-community
+
+Hang tight while we grab the latest from your chart repositories...
+...Successfully got an update from the "prometheus-community" chart repository
+Update Complete. ⎈Happy Helming!⎈

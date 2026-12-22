@@ -1,0 +1,5 @@
+Дата (Москва): 2026-11-12 21:47:47 MSK
+Хост: sofiaberdus-osx
+Команда: docker load -i /private/tmp/sim-nginx-oci.tar
+
+Loaded image: nginx:alpine

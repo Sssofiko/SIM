@@ -1,0 +1,20 @@
+Дата (Москва): 2026-11-12 21:48:00 MSK
+Хост: sofiaberdus-osx
+Команда: python3 seminar6/tools/pull_dockerhub_parallel.py kicbase/stable v0.0.51 /private/tmp/sim-kicbase-oci.tar
+
+downloading sha256:fb0addc45ef9e48907bb99caa91b2a31968b4097ee86de1fe093ff8cfc53efea (1128 bytes, 24 connections)
+  1/1 parts in 2s
+verified sha256:fb0addc45ef9e48907bb99caa91b2a31968b4097ee86de1fe093ff8cfc53efea
+downloading sha256:95d74345066f614f8b9589abc72d5ed98fd41402440e97772407f00660d6b60e (493381645 bytes, 24 connections)
+  12/118 parts in 396s
+  24/118 parts in 473s
+  36/118 parts in 540s
+  48/118 parts in 601s
+  60/118 parts in 636s
+  72/118 parts in 688s
+  84/118 parts in 725s
+  96/118 parts in 792s
+  108/118 parts in 819s
+  118/118 parts in 970s
+verified sha256:95d74345066f614f8b9589abc72d5ed98fd41402440e97772407f00660d6b60e
+ready: /private/tmp/sim-kicbase-oci.tar (493404160 bytes)

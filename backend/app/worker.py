@@ -8,6 +8,7 @@ from uuid import UUID
 
 import pika
 import psycopg
+from prometheus_client import Counter, start_http_server
 from psycopg.types.json import Jsonb
 
 from .database import connect
@@ -19,6 +20,10 @@ logging.getLogger("pika").setLevel(logging.WARNING)
 logger = logging.getLogger(__name__)
 HEARTBEAT = Path("/tmp/sim-worker-heartbeat")
 EVENT_TYPES = {"incident.created", "incident.updated", "incident.deleted"}
+WORKER_EVENTS = Counter("sim_worker_events_total", "Worker event handling", ["type", "result"])
+for event_type in EVENT_TYPES:
+    for result in ("processed", "duplicate"):
+        WORKER_EVENTS.labels(event_type, result)
 
 
 def process_message(channel, method, properties, body: bytes) -> None:
@@ -67,12 +72,15 @@ def process_event(channel, method, properties, body: bytes) -> None:
 
     if result is None:
         logger.info("EVENT DUPLICATE event_id=%s", event_id)
+        WORKER_EVENTS.labels(event["event_type"], "duplicate").inc()
     else:
         logger.info("EVENT PROCESSED type=%s event_id=%s incident_id=%s", event["event_type"], event_id, incident_id)
+        WORKER_EVENTS.labels(event["event_type"], "processed").inc()
     channel.basic_ack(delivery_tag=method.delivery_tag)
 
 
 def run() -> None:
+    start_http_server(8001, addr="0.0.0.0")
     def stop(_signum, _frame) -> None:
         logger.info("Worker получил SIGTERM и завершает текущий цикл")
         raise SystemExit(0)
@@ -101,6 +109,9 @@ def run() -> None:
                     connection.close()
         except (pika.exceptions.AMQPError, OSError) as exc:
             logger.warning("Соединение с RabbitMQ потеряно: %s; повтор через 3 с", exc)
+            time.sleep(3)
+        except Exception:
+            logger.exception("Сбой worker при подключении или обработке; повтор через 3 с")
             time.sleep(3)
 
 

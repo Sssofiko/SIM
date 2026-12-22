@@ -1,0 +1,76 @@
+name: security-incident-manager-secure
+
+services:
+  frontend:
+    ports: !override []
+    networks:
+      default:
+      secure_clients:
+        ipv4_address: 172.30.90.11
+
+  api:
+    environment:
+      SIM_AUTH_REQUIRED: "1"
+      SIM_ADMIN_USER: ${SIM_ADMIN_USER:-admin}
+      SIM_ADMIN_PASSWORD: ${SIM_ADMIN_PASSWORD:?Run python3 scripts/create_env.py}
+
+  rate-guard:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    command: ["uvicorn", "app.rate_guard:app", "--host", "0.0.0.0", "--port", "8088"]
+    environment:
+      REDIS_HOST: redis
+      SIM_TRUSTED_WAF_IP: 172.30.90.10
+    networks:
+      default:
+      secure_clients:
+        ipv4_address: 172.30.90.12
+    depends_on:
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8088/health', timeout=2).read()"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  waf:
+    image: owasp/modsecurity-crs:nginx
+    environment:
+      BACKEND: http://frontend:80
+      SERVER_NAME: localhost
+      SSL_PORT: "8443"
+      SSL_CERT_FILE: /etc/nginx/ssl/server.crt
+      SSL_KEY_FILE: /etc/nginx/ssl/server.key
+      MODSEC_RULE_ENGINE: "On"
+      MODSEC_AUDIT_ENGINE: "Off"
+      NGINX_WORKER_PROCESSES: "1"
+    ports:
+      - "127.0.0.1:8443:8443"
+    volumes:
+      - ./infrastructure/security/waf-default.conf.template:/etc/nginx/templates/conf.d/default.conf.template:ro
+      - ./infrastructure/security/waf-setup.conf.template:/etc/nginx/templates/modsecurity.d/setup.conf.template:ro
+      - ./infrastructure/security/waf-rules.conf:/opt/modsecurity/rules/before-crs/sim-rules.conf:ro
+      - ./infrastructure/security/certs/server.crt:/etc/nginx/ssl/server.crt:ro
+      - ./infrastructure/security/certs/server.key:/etc/nginx/ssl/server.key:ro
+    networks:
+      secure_clients:
+        ipv4_address: 172.30.90.10
+    depends_on:
+      frontend:
+        condition: service_healthy
+      rate-guard:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "--silent", "--fail", "--cacert", "/etc/nginx/ssl/server.crt", "https://localhost:8443/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 8
+      start_period: 30s
+
+networks:
+  secure_clients:
+    ipam:
+      config:
+        - subnet: 172.30.90.0/24

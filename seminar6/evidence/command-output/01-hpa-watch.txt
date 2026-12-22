@@ -1,0 +1,10 @@
+NAME   REFERENCE        TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+web    Deployment/web   0/50      2         10        2          32s
+web    Deployment/web   603218m/50   2         10        2          75s
+web    Deployment/web   2166425m/50   2         10        4          90s
+web    Deployment/web   2219104m/50   2         10        8          106s
+web    Deployment/web   1142525m/50   2         10        10         2m1s
+web    Deployment/web   732433m/50    2         10        10         2m16s
+web    Deployment/web   353224m/50    2         10        10         2m31s
+web    Deployment/web   120421m/50    2         10        10         2m46s
+web    Deployment/web   0/50          2         10        10         3m1s
